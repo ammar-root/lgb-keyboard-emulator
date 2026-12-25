@@ -29,6 +29,11 @@ mkdir -p work/gboard work/engsrc work/engcls
 if [ -f gboard-base.apk ]; then
   cp gboard-base.apk work/gboard/base.apk
   echo "base: gboard-base.apk from the repo ($(md5sum gboard-base.apk | cut -d' ' -f1))" > "$OUT/build.txt"
+elif [ -f gboard-base.zip ]; then
+  # A Play install is a base APK plus splits; the engine takes the whole directory and merges it.
+  unzip -o -q gboard-base.zip -d work/gboard
+  echo "base: gboard-base.zip from the repo ($(md5sum gboard-base.zip | cut -d' ' -f1))" > "$OUT/build.txt"
+  ls -l work/gboard >> "$OUT/build.txt" 2>&1
 else
   echo "base: pulled from the emulator ($GAPK)" > "$OUT/build.txt"
   adb pull "$GAPK" work/gboard/base.apk >> "$OUT/build.txt" 2>&1
