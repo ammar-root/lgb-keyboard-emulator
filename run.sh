@@ -111,16 +111,41 @@ if [ -n "$APK" ]; then
   {
     echo "installing $APK"
     adb install -r "$APK"
+    adb shell appops set com.liquidgboard.installer REQUEST_INSTALL_PACKAGES allow
     adb shell am start -n com.liquidgboard.installer/.MainActivity
   } > "$OUT/installer.txt" 2>&1
-  sleep 12
+  sleep 10
   adb exec-out screencap -p > "$OUT/03-installer-top-$L.png"
 
-  # scroll down until a build/patch button shows up, dumping the UI at each step
-  tap_button() {
-    adb shell uiautomator dump /sdcard/inst.xml > /dev/null 2>&1
-    adb shell cat /sdcard/inst.xml > "$OUT/installer-ui-$1.xml" 2>/dev/null
-    python3 - "$OUT/installer-ui-$1.xml" >> "$OUT/installer-buttons.txt" 2>&1 <<'PY2'
+  find_tap() {   # $1 = keyword, $2 = dump name ; prints nothing, taps if found, returns 0
+    adb shell uiautomator dump /sdcard/i.xml > /dev/null 2>&1
+    adb shell cat /sdcard/i.xml > "$OUT/installer-ui-$2.xml" 2>/dev/null
+    python3 - "$OUT/installer-ui-$2.xml" "$1" >> "$OUT/installer-buttons.txt" 2>&1 <<'PY4'
+import re,sys
+try: x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
+except Exception: sys.exit(1)
+k=sys.argv[2].lower()
+for m in re.finditer(r'<node[^>]*>',x):
+    t=m.group(0)
+    if 'clickable="true"' not in t: continue
+    tx=re.search(r'text="([^"]*)"',t)
+    txt=(tx.group(1) if tx else '').strip()
+    b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+    if not b: continue
+    print('clickable',repr(txt),b.groups())
+    if k and k in txt.lower():
+        a,c,d,e=map(int,b.groups()); print('TAP',(a+d)//2,(c+e)//2); sys.exit(0)
+sys.exit(1)
+PY4
+    C=$(tail -1 "$OUT/installer-ui-$2.xml" 2>/dev/null | grep -o 'TAP [0-9]* [0-9]*' | head -1)
+  }
+
+  # the real build button on our installer is "Install LiquidGboard"
+  T=""
+  for step in 1 2 3 4 5 6; do
+    adb shell uiautomator dump /sdcard/i.xml > /dev/null 2>&1
+    adb shell cat /sdcard/i.xml > "$OUT/installer-ui-$step.xml" 2>/dev/null
+    python3 - "$OUT/installer-ui-$step.xml" >> "$OUT/installer-buttons.txt" 2>&1 <<'PY5'
 import re,sys
 try: x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
 except Exception: sys.exit(0)
@@ -128,43 +153,56 @@ for m in re.finditer(r'<node[^>]*>',x):
     t=m.group(0)
     if 'clickable="true"' not in t: continue
     tx=re.search(r'text="([^"]*)"',t); b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
-    if b: print('clickable', repr(tx.group(1) if tx else ''), b.groups())
-PY2
-    python3 - "$OUT/installer-ui-$1.xml" <<'PY3'
+    if b: print('clickable',repr((tx.group(1) if tx else '')),b.groups())
+PY5
+    T=$(python3 - "$OUT/installer-ui-$step.xml" <<'PY6'
 import re,sys
-x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
-kw=['build','patch','start','install','liquidgboard','continue','create','apply']
-best=None
+try: x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
+except Exception: sys.exit(0)
 for m in re.finditer(r'<node[^>]*>',x):
     t=m.group(0)
     if 'clickable="true"' not in t: continue
-    tx=re.search(r'text="([^"]*)"',t)
-    txt=(tx.group(1) if tx else '').strip().lower()
-    b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
-    if not b or not txt: continue
-    if any(k in txt for k in kw):
-        a,c,d,e=map(int,b.groups())
-        if e-c<400 and d-a>200:
-            print((a+d)//2,(c+e)//2); sys.exit(0)
-PY3
-  }
-
-  for step in 1 2 3 4; do
-    C=$(tap_button "$step")
-    if [ -n "$C" ]; then echo "step $step tap=$C" >> "$OUT/tap.txt"; break; fi
+    tx=re.search(r'text="([^"]*)"',t); b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+    if not b or not tx: continue
+    txt=tx.group(1).strip().lower()
+    if ('install liquidgboard' in txt) or txt in ('install','build','patch','start'):
+        a,c,d,e=map(int,b.groups()); print((a+d)//2,(c+e)//2); break
+PY6
+)
+    if [ -n "$T" ]; then echo "build button step $step tap=$T" >> "$OUT/tap.txt"; break; fi
     adb shell input swipe $((W/2)) $((H*7/10)) $((W/2)) $((H*3/10)) 400
     sleep 2
   done
-  if [ -n "$C" ]; then
-    set -- $C
+  if [ -n "$T" ]; then
+    set -- $T
     adb shell input tap "$1" "$2"
-    sleep 20
-    adb exec-out screencap -p > "$OUT/04-installer-after-tap-$L.png"
+    sleep 25
+    adb exec-out screencap -p > "$OUT/04-after-build-tap-$L.png"
+    # the system installer may ask once more
+    for step in 1 2 3; do
+      adb shell uiautomator dump /sdcard/p.xml > /dev/null 2>&1
+      adb shell cat /sdcard/p.xml > "$OUT/installer-ui-p$step.xml" 2>/dev/null
+      P=$(python3 - "$OUT/installer-ui-p$step.xml" <<'PY7'
+import re,sys
+try: x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
+except Exception: sys.exit(0)
+for m in re.finditer(r'<node[^>]*>',x):
+    t=m.group(0)
+    if 'clickable="true"' not in t: continue
+    tx=re.search(r'text="([^"]*)"',t); b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+    if not b or not tx: continue
+    txt=tx.group(1).strip().lower()
+    if txt in ('install','update','continue','allow'):
+        a,c,d,e=map(int,b.groups()); print((a+d)//2,(c+e)//2); break
+PY7
+)
+      if [ -n "$P" ]; then echo "system dialog tap=$P" >> "$OUT/tap.txt"; set -- $P; adb shell input tap "$1" "$2"; sleep 12; fi
+    done
   fi
-  sleep 200
+  sleep 180
   adb exec-out screencap -p > "$OUT/05-installer-done-$L.png"
-  adb shell uiautomator dump /sdcard/inst2.xml > /dev/null 2>&1
-  adb shell cat /sdcard/inst2.xml > "$OUT/installer-ui-final-$L.xml" 2>&1
+  adb shell uiautomator dump /sdcard/i2.xml > /dev/null 2>&1
+  adb shell cat /sdcard/i2.xml > "$OUT/installer-ui-final-$L.xml" 2>&1
   adb shell ime list -a -s > "$OUT/ime-after.txt" 2>&1
   adb shell pm list packages | grep -i liquidgboard >> "$OUT/ime-after.txt" 2>&1
   adb shell dumpsys package com.liquidgboard.keyboard | grep -E 'versionName|codePath' >> "$OUT/ime-after.txt" 2>&1
