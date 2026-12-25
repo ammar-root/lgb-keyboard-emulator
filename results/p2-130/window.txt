@@ -1,20 +1,11 @@
-  Window #8 Window{2a2fcdd u0 InputMethod}:
-    mOwnerUid=10135 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
-      mLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0x9ed88f7 mAnimationType=insets_animation
-        ControlAdapter mCapturedLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0x9ed88f7
-    WindowStateAnimator{4fbd9cd InputMethod}:
-  mInputMethodWindow=Window{2a2fcdd u0 InputMethod}
-  mCurrentFocus=Window{6837ac4 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
-        mControl=InsetsSourceControl type=ITYPE_IME mLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0x9ed88f7 mInitiallyVisible=false mSurfacePosition=Point(0, 63) mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} mSkipAnimationOnce=false
-        mWindowContainer=Window{2a2fcdd u0 InputMethod}
-        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0x9ed88f7
-      Window #6: WindowStateAnimator{4fbd9cd InputMethod}
+      Window #6: WindowStateAnimator{ca9f87c InputMethod}
     mPackageName=com.google.android.inputmethod.latin
-  mCurrentFocus=Window{c364027 u0 Application Not Responding: com.google.android.apps.nexuslauncher}
-        mControl=InsetsSourceControl type=ITYPE_IME mLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0xf461a8b mInitiallyVisible=false mSurfacePosition=Point(0, 63) mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} mSkipAnimationOnce=false
-        mWindowContainer=Window{2a2fcdd u0 InputMethod}
-        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0xf461a8b
-  Window #9 Window{2a2fcdd u0 InputMethod}:
-    mOwnerUid=10135 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
-      mLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0xf461a8b mAnimationType=insets_animation
-        ControlAdapter mCapturedLeash=Surface(name=Surface(name=2a2fcdd InputMethod)/@0xef05202 - animation-leash of insets_animation)/@0xf461a8b
+  mCurrentFocus=Window{3789baf u0 com.android.settings/com.android.settings.Settings}
+        mControl=InsetsSourceControl type=ITYPE_IME mLeash=Surface(name=Surface(name=84a84fb InputMethod)/@0xb419f71 - animation-leash of insets_animation)/@0x495b7f1 mInitiallyVisible=false mSurfacePosition=Point(0, 63) mInsetsHint=Insets{left=0, top=0, right=0, bottom=872} mSkipAnimationOnce=false
+        mWindowContainer=Window{84a84fb u0 InputMethod}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=84a84fb InputMethod)/@0xb419f71 - animation-leash of insets_animation)/@0x495b7f1
+  Window #8 Window{84a84fb u0 InputMethod}:
+    mOwnerUid=10134 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
+      mLeash=Surface(name=Surface(name=84a84fb InputMethod)/@0xb419f71 - animation-leash of insets_animation)/@0x495b7f1 mAnimationType=insets_animation
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=84a84fb InputMethod)/@0xb419f71 - animation-leash of insets_animation)/@0x495b7f1
+    WindowStateAnimator{ca9f87c InputMethod}:

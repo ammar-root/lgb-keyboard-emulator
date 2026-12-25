@@ -1,60 +1,60 @@
-12-25 20:39:33.504  1544  2603 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.inputmethod.latin
-12-25 20:39:34.505  4192  4515 W SQLiteLog: (28) double-quoted string literal: "com.google.android.inputmethod.latin"
-12-25 20:39:34.663  3023  3610 I CarrierServices: [63] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
-12-25 20:39:35.356  4192  4515 W IndexDataConverter: Skipping index for null-key item IndexData.Builder {title: Time to take action,package: com.android.settings}
-12-25 20:39:35.901  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.901  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.902  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.902  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.902  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.902  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.903  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.903  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.903  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.903  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.903  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.904  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.904  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.904  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.910  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.910  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.910  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.911  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.911  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.911  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.911  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.911  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.912  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.912  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onFailure():869 Fail load entries [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.912  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():739 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
-12-25 20:39:35.912  1544  1544 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():826 update loading task with resetImplicitlyEnabledEntries is false
-12-25 20:39:35.961  1544  1785 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214027 -> 0_resource_name_obfuscated : WaitTime = 8 ms : RunTime = 1 ms
-12-25 20:39:35.962  1544  1544 I InputMethodEntryManager: InputMethodEntryManager$5.onSuccess():845 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false
-12-25 20:39:35.966  1544  1786 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214028 -> 0_resource_name_obfuscated : WaitTime = 13 ms : RunTime = 1 ms
-12-25 20:39:35.968  1544  1544 I DictionarySuperpacksManager: DictionarySuperpacksManager$1.onEnabledInputMethodEntriesChanged():61 onEnabledInputMethodEntriesChanged
-12-25 20:39:35.970  1544  1786 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214034 -> 0_resource_name_obfuscated : WaitTime = 5 ms : RunTime = 2 ms
-12-25 20:39:35.971  1544  1786 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():88 parseKeyboardGroupDef() 2132214033 -> 0_resource_name_obfuscated : WaitTime = 3 ms : RunTime = 0 ms
-12-25 20:39:35.974  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff2f0f4-ffb2c5ff-4dcb274d24a97050f1ef9dca14616c3a_port
-12-25 20:39:36.142  1544  1555 I putmethod.latin: Background young concurrent copying GC freed 31736(1685KB) AllocSpace objects, 5(224KB) LOS objects, 33% free, 10MB/15MB, paused 6.027ms,1.035ms total 177.885ms
-12-25 20:39:36.146  4192  4515 W IndexDataConverter: Skipping index for null-key item IndexData.Builder {title: Select time zone,package: com.android.settings}
-12-25 20:39:37.959  1544  1555 I putmethod.latin: Background concurrent copying GC freed 178267(5970KB) AllocSpace objects, 14(780KB) LOS objects, 49% free, 11MB/22MB, paused 15.292ms,47us total 314.314ms
-12-25 20:39:38.457  1544  1544 I putmethod.latin: Explicit concurrent copying GC freed 125415(5549KB) AllocSpace objects, 30(1924KB) LOS objects, 49% free, 8605KB/16MB, paused 49us,21us total 204.031ms
-12-25 20:39:38.720  1544  1544 I GoogleInputMethodService: GoogleInputMethodService.onTrimMemory():4406 onTrimMemory(): 15
-12-25 20:39:38.798  1544  1554 I putmethod.latin: JIT allocated 106KB for compiled code of boolean drz.a(ikb, java.lang.Object[])
-12-25 20:39:38.813  1544  1554 I putmethod.latin: Compiler allocated 5216KB to compile boolean drz.a(ikb, java.lang.Object[])
-12-25 20:39:38.973  4825  4825 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 115525, Startup latency (ms): 107, Is system user: true
-12-25 20:39:38.981  1544  1544 I putmethod.latin: Explicit concurrent copying GC freed 40629(1597KB) AllocSpace objects, 10(256KB) LOS objects, 24% free, 8835KB/11MB, paused 18us,20us total 40.125ms
-12-25 20:39:39.121   480   686 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10135; uidState: IMPB; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:ACTIVITY_STARTER; tempAllowListReason:<null>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null]
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
-12-25 20:39:39.183  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
-12-25 20:39:39.258  4876  4876 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 115820, Startup latency (ms): 97, Is system user: true
-12-25 20:39:39.532  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
-12-25 20:39:39.532  1544  4898 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
-12-25 20:39:40.088  4876  4943 I NearbySharing: Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
-12-25 20:39:40.324  5006  5006 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 116862, Startup latency (ms): 120, Is system user: true
+12-25 21:45:29.414  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-25 21:45:29.543  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
+12-25 21:45:29.543  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-25 21:45:29.937  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
+12-25 21:45:29.937  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-25 21:45:32.839  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241 
+12-25 21:45:32.849  1484  1484 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-25 21:45:33.031  1085  5062 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.GameControllerPreferenceController
+12-25 21:45:33.035  1085  5062 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.SpellCheckerForWorkPreferenceController
+12-25 21:45:33.035  1085  5062 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
+12-25 21:45:33.299  1085  1149 D BatteryInfo: time for getStats: 0ms
+12-25 21:45:33.300  1085  1149 D BatteryInfo: time for regular BatteryInfo: 1ms
+12-25 21:45:33.300  1085  1149 D BatteryInfo: time for getBatteryInfo: 0ms
+12-25 21:45:33.508  1085  1085 D BatteryInfo: time for callback: 0ms
+12-25 21:45:34.680  1484  1484 I putmethod.latin: Waiting for a blocking GC Explicit
+12-25 21:45:34.723  1085  1105 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.GameControllerPreferenceController
+12-25 21:45:34.723  1085  1105 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.SpellCheckerForWorkPreferenceController
+12-25 21:45:34.724  1085  1105 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
+12-25 21:45:34.773  1484  1511 I putmethod.latin: Background young concurrent copying GC freed 261153(10MB) AllocSpace objects, 30(2220KB) LOS objects, 47% free, 13MB/25MB, paused 1.037ms,30us total 156.872ms
+12-25 21:45:34.774  1484  1484 I putmethod.latin: WaitForGcToComplete blocked Explicit on Background for 93.526ms
+12-25 21:45:34.810  1484  1484 I putmethod.latin: Explicit concurrent copying GC freed 44130(1686KB) AllocSpace objects, 1(20KB) LOS objects, 49% free, 11MB/23MB, paused 13us,22us total 35.933ms
+12-25 21:45:34.837  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-25 21:45:34.838  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-25 21:45:34.838  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.android.settings fieldId=-1 fieldName=null extras=null}, false)
+12-25 21:45:34.838  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-25 21:45:34.838  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-25 21:45:34.979   426  5964 D CCodec  :   string mime = "audio/vorbis"
+12-25 21:45:34.979   426  5964 D CCodec  :   string mime = "audio/raw"
+12-25 21:45:35.038   426  5962 D AudioTrack: getTimestamp_l(16): device stall time corrected using current time 87300433536
+12-25 21:45:35.320  1484  1484 I putmethod.latin: Explicit concurrent copying GC freed 189555(8049KB) AllocSpace objects, 22(1724KB) LOS objects, 49% free, 11MB/23MB, paused 21us,102us total 275.690ms
+12-25 21:45:35.633  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
+12-25 21:45:35.640  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-25 21:45:35.640  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.android.settings fieldId=2131559143 fieldName=null extras=null}, false)
+12-25 21:45:35.640  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-25 21:45:35.683  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-25 21:45:38.867  1484  2637 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.inputmethod.latin
+12-25 21:45:38.889  1484  2637 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.clearcut_client#com.google.android.inputmethod.latin
+12-25 21:45:38.891  1484  2637 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.performance.primes#com.google.android.inputmethod.latin
+12-25 21:45:38.891  1484  1484 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.learning#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-25 21:45:38.892  1484  1484 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-25 21:45:38.892  1484  1484 I PhenotypeBackgroundRecv: Skipping com.google.android.inputmethod.latin#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.053  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
+12-25 21:45:39.156  1484  1575 I SuperDelight: SuperDelightUnpacker$UnpackCancellableTask.execute():102 UnpackCancellableTask#execute(): fst-decompress /data/user/0/com.google.android.inputmethod.latin/files/superpacks/delight/main_en_840_2022102600_1.staged
+12-25 21:45:39.252  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.252  1484  3187 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
+12-25 21:45:39.413  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.413  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.413  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
+12-25 21:45:39.413  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.413  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.413  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
+12-25 21:45:39.414  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+12-25 21:45:39.414  1484  6030 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
