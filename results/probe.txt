@@ -1,6 +1,6 @@
-https://www.apkmirror.com/apk/google-inc/gboard/gboard-the-google-keyboard-18-8-4-1022711984-release/                              200 427024 text/html; charset=UTF-8
+https://www.apkmirror.com/apk/google-inc/gboard/gboard-the-google-keyboard-18-8-4-1022711984-release/                              200 427023 text/html; charset=UTF-8
 https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17947426&key=4400c2f980be7804268a76ae704110bda8f9599e        302 0 text/html; charset=UTF-8
-https://apkpure.com/gboard-the-google-keyboard/com.google.android.inputmethod.latin/download                                       403 5466 text/html; charset=UTF-8
-https://apkcombo.com/gboard/com.google.android.inputmethod.latin/download/apk                                                      403 5483 text/html; charset=UTF-8
+https://apkpure.com/gboard-the-google-keyboard/com.google.android.inputmethod.latin/download                                       403 5468 text/html; charset=UTF-8
+https://apkcombo.com/gboard/com.google.android.inputmethod.latin/download/apk                                                      403 5493 text/html; charset=UTF-8
 https://archive.org/metadata/gboard-the-google-keyboard                                                                            200 2323 application/json
 https://github.com/SuperSaveGroup/GBoardAPK/releases                                                                               200 167275 text/html; charset=utf-8
