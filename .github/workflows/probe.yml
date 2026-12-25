@@ -3,13 +3,18 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: Can the runner reach the APK mirrors?
         run: |
+          mkdir -p results
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36'
+          : > results/probe.txt
           for u in \
             'https://www.apkmirror.com/apk/google-inc/gboard/gboard-the-google-keyboard-18-8-4-1022711984-release/' \
             'https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17947426&key=4400c2f980be7804268a76ae704110bda8f9599e' \
@@ -17,6 +22,19 @@ jobs:
             'https://apkcombo.com/gboard/com.google.android.inputmethod.latin/download/apk' \
             'https://archive.org/metadata/gboard-the-google-keyboard' \
             'https://github.com/SuperSaveGroup/GBoardAPK/releases' ; do
-            printf '%-120s ' "$u"
-            curl -sS -m 25 -A "$UA" -H 'Accept-Language: en-US,en;q=0.9' -o /dev/null -w '%{http_code} %{size_download} %{content_type}\n' "$u" || echo FAILED
+            printf '%-130s ' "$u" >> results/probe.txt
+            curl -sS -m 25 -A "$UA" -H 'Accept-Language: en-US,en;q=0.9' -o /dev/null -w '%{http_code} %{size_download} %{content_type}\n' "$u" >> results/probe.txt 2>&1 || echo FAILED >> results/probe.txt
+          done
+          cat results/probe.txt
+      - name: Publish
+        if: always()
+        run: |
+          git config user.name "emu-bot"
+          git config user.email "emu-bot@users.noreply.github.com"
+          git add -A results
+          git commit -m "probe results" || echo "nothing to commit"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash || true
+            if git push; then echo "pushed on attempt $i"; break; fi
+            sleep $((i*5))
           done
