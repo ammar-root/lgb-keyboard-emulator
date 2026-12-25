@@ -1,6 +1,6 @@
 gboard apk: /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
-/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 91.4 MB/s (88672959 bytes in 0.925s)
--rw-r--r-- 1 runner runner 7607369 Dec 25 21:10 work/APKEditor.jar
+/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 70.6 MB/s (88672959 bytes in 1.197s)
+-rw-r--r-- 1 runner runner 7607369 Dec 25 21:26 work/APKEditor.jar
 [0] finding Gboard's internals by fingerprint, one code file at a time
   · drag
   · key
@@ -20,7 +20,7 @@ gboard apk: /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
   1 popup types, no download queue (skipped), no Rambler widget (skipped)
 patched Gboard classes -> classes4.dex (89 KB)
 LiquidGboard helper -> classes5.dex (429 KB)
-merged com.google.android.inputmethod.latin in 45613 ms
+merged com.google.android.inputmethod.latin in 80330 ms
 [9] package com.liquidgboard.keyboard, settings screen, privacy
   keyboard service: com.android.inputmethod.latin.LatinIME  (permission android.permission.BIND_INPUT_METHOD)
   12 telemetry / debug components off
@@ -29,8 +29,8 @@ merged com.google.android.inputmethod.latin in 45613 ms
   (settings: Gboard's header preference changed, entry skipped; open LiquidGboard settings from its icon)
 patches applied
 Rambler: dictation library missing (pass a dictation split / .apkm to enable voice typing)
-done in 50424 ms: 47 MB
--rw-r--r-- 1 runner runner 49712481 Dec 25 21:11 work/lgb.apk
+done in 88105 ms: 47 MB
+-rw-r--r-- 1 runner runner 49712481 Dec 25 21:27 work/lgb.apk
 build-tools: /usr/local/lib/android/sdk/build-tools/37.0.0
 Generating 2048-bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 365 days
 	for: CN=LiquidGboard Test
@@ -45,13 +45,12 @@ WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers i
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
 V3.0 Signer: certificate DN: CN=LiquidGboard Test
-V3.0 Signer: certificate SHA-256 digest: 9e70b01e5601a76d9a7da1a9984b35e0d92d1566c219633ffe157efe146915d7
-V3.0 Signer: certificate SHA-1 digest: c862cd6f5e2f20621a70daaef3d6a262dc144687
-V3.0 Signer: certificate MD5 digest: 6eca2d9dcec6c2163616edfa2496c216
+V3.0 Signer: certificate SHA-256 digest: 29507ff4a490646ab9fc2a5877fb21e6d5bcc46c50f06ef0f9d00b512519eb88
+V3.0 Signer: certificate SHA-1 digest: 1a66ae75172328629ac11d94120fa92b27d90fe6
+V3.0 Signer: certificate MD5 digest: 91b283a6a4e678d9fc580901c0498d56
 WARNING: META-INF/services/com.google.android.libraries.inputmethod.module.IModuleProvider not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
 WARNING: META-INF/services/com.google.protobuf.GeneratedExtensionRegistryLoader not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
 Serving...
-All files should be loaded. Notifying the device.
 Performing Incremental Install
 Failure [INSTALL_FAILED_INTERNAL_ERROR: INSTALL_FAILED_INTERNAL_ERROR: Failed to extract native libraries, res=-110]
 Performing Streamed Install
