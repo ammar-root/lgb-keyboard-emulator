@@ -1,4 +1,4 @@
-/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 44.9 MB/s (88672959 bytes in 1.882s)
+/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 171.0 MB/s (88672959 bytes in 0.494s)
 [0] finding Gboard's internals by fingerprint, one code file at a time
   · drag
   · key
@@ -18,7 +18,7 @@
   1 popup types, no download queue (skipped), no Rambler widget (skipped)
 patched Gboard classes -> classes4.dex (89 KB)
 LiquidGboard helper -> classes5.dex (429 KB)
-merged com.google.android.inputmethod.latin in 86755 ms
+merged com.google.android.inputmethod.latin in 56223 ms
 [9] package com.liquidgboard.keyboard, settings screen, privacy
   keyboard service: com.android.inputmethod.latin.LatinIME  (permission android.permission.BIND_INPUT_METHOD)
   12 telemetry / debug components off
@@ -27,8 +27,17 @@ merged com.google.android.inputmethod.latin in 86755 ms
   (settings: Gboard's header preference changed, entry skipped; open LiquidGboard settings from its icon)
 patches applied
 Rambler: dictation library missing (pass a dictation split / .apkm to enable voice typing)
-done in 96137 ms: 47 MB
--rw-r--r-- 1 runner runner 49712481 Dec 25 20:41 work/lgb.apk
+done in 62002 ms: 47 MB
+-rw-r--r-- 1 runner runner 49712481 Dec 25 20:56 work/lgb.apk
+-rw-r--r-- 1 runner runner 72127965 Dec 25 20:56 work/lgb.apk
+ Length   Method    Size  Cmpr    Date    Time   CRC-32   Name
+       0  Stored        0   0% 2026-12-25 20:56 00000000  lib/
+       0  Stored        0   0% 2026-12-25 20:56 00000000  lib/x86_64/
+    6416  Stored     6416   0% 1981-01-01 01:01 330b50f9  lib/x86_64/libogg_opus_encoder.so
+50736296  Stored 50736296   0% 1981-01-01 01:01 360dd560  lib/x86_64/libintegrated_shared_object.so
+    6416  Stored     6416   0% 1981-01-01 01:01 e854f3b3  lib/x86_64/libgrammar-checker_jni.so
+    6416  Stored     6416   0% 1981-01-01 01:01 1b47adf3  lib/x86_64/libtensorflow_jni.so
+    6416  Stored     6416   0% 1981-01-01 01:01 fb2fa5af  lib/x86_64/libexpressive_concepts_model_less_predictor_jni_native.so
 Generating 2048-bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 365 days
 	for: CN=LiquidGboard Test
 WARNING: A restricted method in java.lang.System has been called
@@ -36,11 +45,28 @@ WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLi
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
-Serving...
-Performing Incremental Install
-Failure [INSTALL_FAILED_INTERNAL_ERROR: INSTALL_FAILED_INTERNAL_ERROR: Failed to extract native libraries, res=-110]
-Performing Streamed Install
-adb: failed to install work/lgb.apk: Failure [INSTALL_FAILED_INVALID_APK: INSTALL_FAILED_INVALID_APK: Failed to extract native libraries, res=-2]
-
+work/lgb.apk: 1 file pushed, 0 skipped. 308.8 MB/s (72739354 bytes in 0.225s)
+Performing Push Install
+Failure [-124: Failed parse during installPackageLI: Targeting R+ (version 30 and above) requires the resources.arsc of installed APKs to be stored uncompressed and aligned on a 4-byte boundary]
+12-25 20:56:03.180  6127  6227 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3068)
+12-25 20:56:03.311   482   844 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 20:56:03.311   482   844 D PackageManager: Clear ephemeral installer activity
+12-25 20:56:03.924   482  1649 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 20:56:03.925   482  1649 D PackageManager: Clear ephemeral installer activity
+12-25 20:56:03.926   482  1649 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 20:56:03.926   482  1649 D PackageManager: Clear ephemeral installer activity
+12-25 20:56:03.941   482  1649 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 20:56:03.941   482  1649 D PackageManager: Clear ephemeral installer activity
+12-25 20:56:03.946  6127  6215 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:5916)
+12-25 20:56:03.946  6127  6215 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3068)
+12-25 20:56:04.095   482   562 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 20:56:04.095   482   562 D PackageManager: Clear ephemeral installer activity
+12-25 20:56:04.097   482   562 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 20:56:04.097   482   562 D PackageManager: Clear ephemeral installer activity
+12-25 20:56:09.812   482   595 W AppIntegrityManagerServiceImpl: com.android.server.pm.PackageManagerException: Targeting R+ (version 30 and above) requires the resources.arsc of installed APKs to be stored uncompressed and aligned on a 4-byte boundary
+12-25 20:56:09.815   482   543 I PackageManager: Integrity check passed for file:///data/app/vmdl444835944.tmp
+12-25 20:56:09.895   482   543 W PackageManager: Failed parse during installPackageLI: Targeting R+ (version 30 and above) requires the resources.arsc of installed APKs to be stored uncompressed and aligned on a 4-byte boundary
+12-25 20:56:09.899   422   422 E installd: Couldn't opendir /data/app/vmdl444835944.tmp: No such file or directory
+12-25 20:56:09.899   422   422 E installd: Failed to delete /data/app/vmdl444835944.tmp: No such file or directory
 Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be enabled for user #0
 Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be selected for user #0

@@ -1,6 +1,40 @@
-12-25 20:39:40.391   287   287 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
-12-25 20:39:40.395   287   287 I AndroidRuntime: Using default boot image
-12-25 20:39:40.395   287   287 I AndroidRuntime: Leaving lock profiling enabled
-12-25 20:39:59.879   895   895 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:41:58.089   485   892 E InputMethodManagerService: "ime enable com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
-12-25 20:41:58.105   485   892 E InputMethodManagerService: "ime set com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
+12-25 20:54:41.661   883   883 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:29.008  4261  4261 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:29.422  4926  4926 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:44.104  5163  5163 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:46.253  5368  5368 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:48.488  5414  5414 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:49.952  5438  5438 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:51.161  5465  5465 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:52.208  5535  5535 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:52.691  5581  5581 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:53.303  5607  5607 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:53.586  5625  5625 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:53.871  5642  5642 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:54.065  5661  5661 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:54.233  5679  5679 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:54.474  5696  5696 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:54.620  5720  5720 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:54.736  5737  5737 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:54.827  5755  5755 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:54.928  5772  5772 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.029  5789  5789 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.104  5808  5808 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.162  5825  5825 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.220  5842  5842 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.272  5859  5859 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.348  5879  5879 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.409  5896  5896 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.459  5913  5913 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.518  5930  5930 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.574  5947  5947 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.619  5964  5964 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:55:55.663  5981  5981 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:56:09.813   482   595 W AppIntegrityManagerServiceImpl: Cannot parse package com.liquidgboard.keyboard
+12-25 20:56:10.119   482   560 E InputMethodManagerService: "ime enable com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
+12-25 20:56:10.139   482   560 E InputMethodManagerService: "ime set com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
+12-25 20:56:12.828  6522  6522 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:56:13.105  6542  6542 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:56:13.373  6565  6565 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:56:17.659  6646  6646 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:56:17.721  6663  6663 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
