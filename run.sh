@@ -17,6 +17,16 @@ OUT="results/$L"; mkdir -p "$OUT"
   adb shell id
 } > "$OUT/device.txt" 2>&1
 
+# one-off: pull Gboard's own APK splits off the device, so the patch can be built here
+if [ -f pull-gboard.flag ]; then
+  mkdir -p "$OUT/gboard"
+  adb shell pm path com.google.android.inputmethod.latin | tr -d '\r' | sed 's/package://' > "$OUT/gboard-paths.txt"
+  for gpath in $(cat "$OUT/gboard-paths.txt"); do adb pull "$gpath" "$OUT/gboard/" >> "$OUT/gboard-pull.txt" 2>&1; done
+  adb shell 'ls -la /system/app /system/priv-app /product/app /product/priv-app 2>/dev/null' | grep -i -E 'inputmethod|latin' >> "$OUT/gboard-pull.txt" 2>&1
+  ( cd "$OUT/gboard" && zip -q -r "../gboard-base-$L.zip" . ) >> "$OUT/gboard-pull.txt" 2>&1
+  ls -l "$OUT/gboard" >> "$OUT/gboard-pull.txt" 2>&1
+fi
+
 adb shell settings put system font_scale "$FS"
 adb shell settings get system font_scale > "$OUT/font-scale.txt" 2>&1
 adb shell pm list packages > "$OUT/all-packages.txt" 2>&1
