@@ -48,8 +48,21 @@ keytool -genkeypair -keystore work/k.jks -storepass lgbpass -keypass lgbpass -al
 "$BT/apksigner" sign --ks work/k.jks --ks-pass pass:lgbpass --key-pass pass:lgbpass --ks-key-alias k work/lgb.apk >> "$OUT/build.txt" 2>&1
 adb install -r --no-streaming work/lgb.apk >> "$OUT/build.txt" 2>&1
 adb shell logcat -d | grep -i -E 'PackageManager|installd|extract native' | tail -20 >> "$OUT/build.txt" 2>&1
-adb shell ime enable com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME >> "$OUT/build.txt" 2>&1
-adb shell ime set com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME >> "$OUT/build.txt" 2>&1
+IME=com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME
+# The package is not visible to the input method manager until installd has finished dex2oat, which
+# takes a few seconds after "Success"; asking too early answers "Unknown input method".
+for i in $(seq 1 40); do
+  if adb shell ime list -a -s | grep -q com.liquidgboard.keyboard; then
+    echo "ime visible after $((i*2))s" >> "$OUT/build.txt"
+    break
+  fi
+  sleep 2
+done
+adb shell pm list packages | grep -i liquidgboard >> "$OUT/build.txt" 2>&1
+adb shell ime enable "$IME" >> "$OUT/build.txt" 2>&1
+adb shell ime set "$IME" >> "$OUT/build.txt" 2>&1
+adb shell settings put secure default_input_method "$IME" >> "$OUT/build.txt" 2>&1
+sleep 3
 adb shell ime list -a -s > "$OUT/ime.txt" 2>&1
 adb shell am start -n com.android.settings/.Settings > /dev/null 2>&1
 sleep 8
@@ -59,6 +72,11 @@ adb exec-out screencap -p > "$OUT/keyboard-empty.png"
 adb shell input text "hello"
 sleep 4
 adb exec-out screencap -p > "$OUT/keyboard.png"
+adb shell cmd uimode night yes
+sleep 5
+adb exec-out screencap -p > "$OUT/keyboard-dark.png"
+adb shell cmd uimode night no
+sleep 3
 adb shell dumpsys input_method | grep -E 'mCurMethodId|mInputShown' > "$OUT/state.txt" 2>&1
 adb shell logcat -d | grep -i -E 'liquidgboard|AndroidRuntime' | tail -80 > "$OUT/logcat.txt" 2>&1
 echo done > "$OUT/done.txt"
