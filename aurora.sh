@@ -59,8 +59,12 @@ tap_if() {
   return 0
 }
 
-adb shell monkey -p com.aurora.store -c android.intent.category.LAUNCHER 1 > "$OUT/launch.txt" 2>&1
+adb install -r aurora.apk >> "$OUT/env.txt" 2>&1
+ACT=$(adb shell cmd package resolve-activity --brief com.aurora.store | tr -d '\r' | tail -1)
+echo "activity=$ACT" >> "$OUT/env.txt"
+adb shell am start -n "$ACT" > "$OUT/launch.txt" 2>&1
 sleep 15
+adb shell dumpsys window | grep -E 'mCurrentFocus|mFocusedApp' >> "$OUT/launch.txt" 2>&1
 tap_if 01-skip "skip" "next"
 tap_if 02-next "next" "skip"
 tap_if 03-anon "anonymous" "continue" "ok"
