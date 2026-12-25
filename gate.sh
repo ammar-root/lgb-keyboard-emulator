@@ -34,10 +34,12 @@ BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
 # Gboard's own APK keeps its native libraries stored uncompressed and page aligned (its manifest says
 # extractNativeLibs=false). A repack that compresses them makes the installer fail with
 # "Failed to extract native libraries", so put them back the way Gboard has them before signing.
+# resources.arsc must also be stored, not deflated, or Android 13 refuses the package outright.
 mkdir -p work/repack
 ( cd work/repack && unzip -q -o ../lgb.apk && rm -f ../lgb.apk \
+  && zip -q -X -0 ../lgb.apk resources.arsc \
   && zip -q -r -X -0 ../lgb.apk lib \
-  && zip -q -r -X -9 ../lgb.apk $(ls -A | grep -v -E '^(lib|META-INF)$') ) >> "$OUT/build.txt" 2>&1
+  && zip -q -r -X -9 ../lgb.apk $(ls -A | grep -v -E '^(lib|META-INF|resources.arsc)$') ) >> "$OUT/build.txt" 2>&1
 "$BT/zipalign" -f -p 4 work/lgb.apk work/lgb-z.apk >> "$OUT/build.txt" 2>&1
 mv work/lgb-z.apk work/lgb.apk
 ls -l work/lgb.apk >> "$OUT/build.txt" 2>&1
