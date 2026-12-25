@@ -1,0 +1,46 @@
+/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 44.9 MB/s (88672959 bytes in 1.882s)
+[0] finding Gboard's internals by fingerprint, one code file at a time
+  · drag
+  · key
+[3] keys: glass + background gate
+  · ime
+[4] held-delete ticks
+  · flag
+[5] Rambler voice + AI Writing Tools flags
+    Optional feature flags unavailable on this Gboard version. Keeping Gboard's own flags.
+  · prefs
+[5b] Pure mode: settings reader
+  · signature
+[7] signature check (Gboard refuses to run when not signed by Google)
+  (signature verifier missing: bench continues)
+  (bench: key press effects (haptics) not found, continuing)
+  (bench: keyboard view not found, continuing)
+  1 popup types, no download queue (skipped), no Rambler widget (skipped)
+patched Gboard classes -> classes4.dex (89 KB)
+LiquidGboard helper -> classes5.dex (429 KB)
+merged com.google.android.inputmethod.latin in 86755 ms
+[9] package com.liquidgboard.keyboard, settings screen, privacy
+  keyboard service: com.android.inputmethod.latin.LatinIME  (permission android.permission.BIND_INPUT_METHOD)
+  12 telemetry / debug components off
+  resource package renamed (1)
+[10] LiquidGboard entry in Gboard's settings, Theme entry removed
+  (settings: Gboard's header preference changed, entry skipped; open LiquidGboard settings from its icon)
+patches applied
+Rambler: dictation library missing (pass a dictation split / .apkm to enable voice typing)
+done in 96137 ms: 47 MB
+-rw-r--r-- 1 runner runner 49712481 Dec 25 20:41 work/lgb.apk
+Generating 2048-bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 365 days
+	for: CN=LiquidGboard Test
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Serving...
+Performing Incremental Install
+Failure [INSTALL_FAILED_INTERNAL_ERROR: INSTALL_FAILED_INTERNAL_ERROR: Failed to extract native libraries, res=-110]
+Performing Streamed Install
+adb: failed to install work/lgb.apk: Failure [INSTALL_FAILED_INVALID_APK: INSTALL_FAILED_INVALID_APK: Failed to extract native libraries, res=-2]
+
+Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be enabled for user #0
+Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be selected for user #0
