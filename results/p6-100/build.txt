@@ -1,36 +1,23 @@
 gboard apk: /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
-/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 73.4 MB/s (88672959 bytes in 1.152s)
--rw-r--r-- 1 runner runner 7607369 Dec 25 21:45 work/APKEditor.jar
+[ 59%] /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
+-rw-r--r-- 1 runner runner 7607369 Dec 25 22:05 work/APKEditor.jar
 [0] finding Gboard's internals by fingerprint, one code file at a time
-  · drag
-  · key
-[3] keys: glass + background gate
-  · ime
-[4] held-delete ticks
-  · flag
-[5] Rambler voice + AI Writing Tools flags
-    Optional feature flags unavailable on this Gboard version. Keeping Gboard's own flags.
-  · prefs
-[5b] Pure mode: settings reader
-  · signature
-[7] signature check (Gboard refuses to run when not signed by Google)
-  (signature verifier missing: bench continues)
-  (bench: key press effects (haptics) not found, continuing)
-  (bench: keyboard view not found, continuing)
-  1 popup types, no download queue (skipped), no Rambler widget (skipped)
-patched Gboard classes -> classes4.dex (89 KB)
-LiquidGboard helper -> classes5.dex (429 KB)
-merged com.google.android.inputmethod.latin in 49417 ms
-[9] package com.liquidgboard.keyboard, settings screen, privacy
-  keyboard service: com.android.inputmethod.latin.LatinIME  (permission android.permission.BIND_INPUT_METHOD)
-  12 telemetry / debug components off
-  resource package renamed (1)
-[10] LiquidGboard entry in Gboard's settings, Theme entry removed
-  (settings: Gboard's header preference changed, entry skipped; open LiquidGboard settings from its icon)
-patches applied
-Rambler: dictation library missing (pass a dictation split / .apkm to enable voice typing)
-done in 54717 ms: 47 MB
--rw-r--r-- 1 runner runner 49712481 Dec 25 21:46 work/lgb.apk
+Exception in thread "main" java.nio.file.NoSuchFileException: work/gboard/base.apk
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+	at java.base/sun.nio.fs.UnixFileAttributeViews$Basic.readAttributes(UnixFileAttributeViews.java:57)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.readAttributes(UnixFileSystemProvider.java:161)
+	at java.base/sun.nio.fs.LinuxFileSystemProvider.readAttributes(LinuxFileSystemProvider.java:99)
+	at java.base/java.nio.file.Files.readAttributes(Files.java:1702)
+	at java.base/java.util.zip.ZipFile$Source.get(ZipFile.java:1493)
+	at java.base/java.util.zip.ZipFile$CleanableResource.<init>(ZipFile.java:704)
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:204)
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:150)
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:164)
+	at com.liquidgboard.engine.Patcher.patchCode(Patcher.java:104)
+	at com.liquidgboard.engine.Main.main(Main.java:23)
+ls: cannot access 'work/lgb.apk': No such file or directory
 build-tools: /usr/local/lib/android/sdk/build-tools/37.0.0
 Generating 2048-bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 365 days
 	for: CN=LiquidGboard Test
@@ -39,23 +26,28 @@ WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLi
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
+Exception in thread "main" java.io.FileNotFoundException: work/lgb.apk (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.android.apksig.ApkSigner.sign(ApkSigner.java:217)
+	at com.android.apksigner.ApkSignerTool.sign(ApkSignerTool.java:499)
+	at com.android.apksigner.ApkSignerTool.main(ApkSignerTool.java:94)
 WARNING: A restricted method in java.lang.System has been called
 WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
-V3.0 Signer: certificate DN: CN=LiquidGboard Test
-V3.0 Signer: certificate SHA-256 digest: 94a91ca1d4c94aa75e660f678513aba47aad1f6f30acc7cc6658c7f2786df294
-V3.0 Signer: certificate SHA-1 digest: 23a562b240a0914b0630c9f2dde4a2baa76eeb89
-V3.0 Signer: certificate MD5 digest: 48318a51d4dce0e6a0cff916db9e6e3a
-WARNING: META-INF/services/com.google.android.libraries.inputmethod.module.IModuleProvider not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
-WARNING: META-INF/services/com.google.protobuf.GeneratedExtensionRegistryLoader not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
-Serving...
-All files should be loaded. Notifying the device.
-Performing Incremental Install
-Failure [INSTALL_FAILED_INTERNAL_ERROR: INSTALL_FAILED_INTERNAL_ERROR: Failed to extract native libraries, res=-110]
+Exception in thread "main" java.io.FileNotFoundException: work/lgb.apk (No such file or directory)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:338)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:257)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:211)
+	at com.android.apksig.ApkVerifier.verify(ApkVerifier.java:160)
+	at com.android.apksigner.ApkSignerTool.verify(ApkSignerTool.java:678)
+	at com.android.apksigner.ApkSignerTool.main(ApkSignerTool.java:97)
 Performing Streamed Install
-adb: failed to install work/lgb.apk: Failure [INSTALL_FAILED_INVALID_APK: INSTALL_FAILED_INVALID_APK: Failed to extract native libraries, res=-2]
-
+adb: failed to stat work/lgb.apk: No such file or directory
 Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be enabled for user #0
 Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be selected for user #0
