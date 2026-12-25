@@ -66,22 +66,26 @@ adb shell am start -n "$ACT" > "$OUT/launch.txt" 2>&1
 sleep 18
 dump 01-welcome
 tap_if 02-skip "skip" "next"
-sleep 10
-dump 03-after-skip
-# the session screen or the store; back out of anything modal and land on the store home
-adb shell input keyevent 4
-sleep 4
-dump 04-after-back
-tap_if 05-search "search" "search apps" "search for apps"
+sleep 8
+dump 03-login
+tap_if 04-anon "anonymous"
+for i in 1 2 3 4 5 6; do
+  sleep 5
+  dump "05-session-$i"
+done
+tap_if 06-continue "continue" "got it" "allow" "ok"
+sleep 5
+dump 07-home
+tap_if 08-search "search"
 sleep 4
 adb shell input text "gboard"
 sleep 4
 adb shell input keyevent 66
-sleep 10
-dump 06-results
-tap_if 07-open "gboard" "google llc"
-sleep 10
-dump 08-app
-adb shell logcat -d | grep -i -E 'aurora|FATAL|error' | tail -30 > "$OUT/logcat.txt" 2>&1
+sleep 12
+dump 09-results
+tap_if 10-open "gboard - the google keyboard" "gboard"
+sleep 12
+dump 11-app
+adb shell logcat -d | grep -i -E 'aurora|FATAL|error' | tail -40 > "$OUT/logcat.txt" 2>&1
 echo done > "$OUT/done.txt"
 exit 0
