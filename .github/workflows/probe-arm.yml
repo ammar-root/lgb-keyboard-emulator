@@ -24,6 +24,24 @@ jobs:
           ls -l /dev/kvm
           echo "kvm probe finished"
           exit 0
+      - name: SDK check
+        run: |
+          set +e
+          mkdir -p results
+          {
+            uname -m
+            echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
+            echo "ANDROID_HOME=$ANDROID_HOME"
+            ls "$ANDROID_SDK_ROOT"
+            ls "$ANDROID_SDK_ROOT/system-images" 2>/dev/null
+            ls "$ANDROID_SDK_ROOT/system-images/android-33" 2>/dev/null
+            ls "$ANDROID_SDK_ROOT/emulator" 2>/dev/null | head -5
+            "$ANDROID_SDK_ROOT/emulator/emulator" -version 2>&1 | head -3
+            ls -l /dev/kvm
+            nproc
+          } > results/arm-prep.txt 2>&1
+          cat results/arm-prep.txt
+          exit 0
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 33
