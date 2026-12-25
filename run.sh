@@ -114,24 +114,60 @@ if [ -n "$APK" ]; then
     adb shell am start -n com.liquidgboard.installer/.MainActivity
   } > "$OUT/installer.txt" 2>&1
   sleep 12
-  adb exec-out screencap -p > "$OUT/03-installer-ui-$L.png"
-  adb shell uiautomator dump /sdcard/inst.xml > /dev/null 2>&1
-  adb shell cat /sdcard/inst.xml > "$OUT/installer-ui.xml" 2>&1
-  T=""
-  for kw in 'Build' 'Start' 'Patch' 'Install' 'Create' 'Continue'; do
-    T=$(centre_of "$OUT/installer-ui.xml" "$kw")
-    [ -n "$T" ] && break
+  adb exec-out screencap -p > "$OUT/03-installer-top-$L.png"
+
+  # scroll down until a build/patch button shows up, dumping the UI at each step
+  tap_button() {
+    adb shell uiautomator dump /sdcard/inst.xml > /dev/null 2>&1
+    adb shell cat /sdcard/inst.xml > "$OUT/installer-ui-$1.xml" 2>/dev/null
+    python3 - "$OUT/installer-ui-$1.xml" >> "$OUT/installer-buttons.txt" 2>&1 <<'PY2'
+import re,sys
+try: x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
+except Exception: sys.exit(0)
+for m in re.finditer(r'<node[^>]*>',x):
+    t=m.group(0)
+    if 'clickable="true"' not in t: continue
+    tx=re.search(r'text="([^"]*)"',t); b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+    if b: print('clickable', repr(tx.group(1) if tx else ''), b.groups())
+PY2
+    python3 - "$OUT/installer-ui-$1.xml" <<'PY3'
+import re,sys
+x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
+kw=['build','patch','start','install','liquidgboard','continue','create','apply']
+best=None
+for m in re.finditer(r'<node[^>]*>',x):
+    t=m.group(0)
+    if 'clickable="true"' not in t: continue
+    tx=re.search(r'text="([^"]*)"',t)
+    txt=(tx.group(1) if tx else '').strip().lower()
+    b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+    if not b or not txt: continue
+    if any(k in txt for k in kw):
+        a,c,d,e=map(int,b.groups())
+        if e-c<400 and d-a>200:
+            print((a+d)//2,(c+e)//2); sys.exit(0)
+PY3
+  }
+
+  for step in 1 2 3 4; do
+    C=$(tap_button "$step")
+    if [ -n "$C" ]; then echo "step $step tap=$C" >> "$OUT/tap.txt"; break; fi
+    adb shell input swipe $((W/2)) $((H*7/10)) $((W/2)) $((H*3/10)) 400
+    sleep 2
   done
-  [ -z "$T" ] && T="$((W/2)) $((H*58/100))"
-  echo "installer tap=$T" >> "$OUT/tap.txt"
-  set -- $T
-  adb shell input tap "$1" "$2"
-  sleep 30
-  adb exec-out screencap -p > "$OUT/04-installer-running-$L.png"
-  sleep 210
+  if [ -n "$C" ]; then
+    set -- $C
+    adb shell input tap "$1" "$2"
+    sleep 20
+    adb exec-out screencap -p > "$OUT/04-installer-after-tap-$L.png"
+  fi
+  sleep 200
   adb exec-out screencap -p > "$OUT/05-installer-done-$L.png"
+  adb shell uiautomator dump /sdcard/inst2.xml > /dev/null 2>&1
+  adb shell cat /sdcard/inst2.xml > "$OUT/installer-ui-final-$L.xml" 2>&1
   adb shell ime list -a -s > "$OUT/ime-after.txt" 2>&1
   adb shell pm list packages | grep -i liquidgboard >> "$OUT/ime-after.txt" 2>&1
+  adb shell dumpsys package com.liquidgboard.keyboard | grep -E 'versionName|codePath' >> "$OUT/ime-after.txt" 2>&1
 fi
 adb shell ime list -a -s > "$OUT/ime-final.txt" 2>&1
 adb shell dumpsys input_method | grep -E 'mCurMethodId|mInputShown' > "$OUT/ime-final-state.txt" 2>&1
