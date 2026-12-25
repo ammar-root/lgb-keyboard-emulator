@@ -1,0 +1,8 @@
+clickable 'Close app' ('70', '943', '1010', '1069')
+clickable 'Wait' ('70', '1069', '1010', '1195')
+clickable 'Close app' ('70', '943', '1010', '1069')
+clickable 'Wait' ('70', '1069', '1010', '1195')
+clickable 'Close app' ('70', '943', '1010', '1069')
+clickable 'Wait' ('70', '1069', '1010', '1195')
+clickable 'Close app' ('70', '943', '1010', '1069')
+clickable 'Wait' ('70', '1069', '1010', '1195')

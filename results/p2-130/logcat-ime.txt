@@ -1,60 +1,60 @@
-12-25 18:34:29.708  1519  2389 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:29.708  1519  2389 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:29.708  1519  2389 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
-12-25 18:34:29.708  1519  2389 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:29.709  1519  2389 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
-12-25 18:34:29.747  1519  2389 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:29.747  1519  2389 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
-12-25 18:34:29.834  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
-12-25 18:34:29.834  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
-12-25 18:34:35.556  1113  1130 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.GameControllerPreferenceController
-12-25 18:34:35.557  1113  1130 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.SpellCheckerForWorkPreferenceController
-12-25 18:34:35.661  1113  1130 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
-12-25 18:34:35.858  1519  5235 W AutoCloseableTracker: 	at com.android.inputmethod.latin.spellcheck.AndroidSpellCheckerService.createSession(PG:14)
-12-25 18:34:35.913  1113  1140 D BatteryInfo: time for getStats: 0ms
-12-25 18:34:35.945  1519  1527 I putmethod.latin: JIT allocated 85KB for compiled code of boolean dsd.a(ikb, java.lang.Object[])
-12-25 18:34:35.945  1519  1527 I putmethod.latin: Compiler allocated 4232KB to compile boolean dsd.a(ikb, java.lang.Object[])
-12-25 18:34:35.957  1113  1140 D BatteryInfo: time for regular BatteryInfo: 44ms
-12-25 18:34:35.958  1113  1140 D BatteryInfo: time for getBatteryInfo: 1ms
-12-25 18:34:35.992  1519  1985 I FetchBundledResourceTask: FetchBundledResourceTask.execute():64 Successfully copied file from /data/user/0/com.google.android.inputmethod.latin/files/emoji_search_en_us.zip to /data/user/0/com.google.android.inputmethod.latin/files/superpacks/bundled_emoji/7b9ddb0b8c001e17cee03b1edf554b20.zip.fetched.
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:36.044  1519  5423 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
-12-25 18:34:36.180  1519  1519 I putmethod.latin: Explicit concurrent copying GC freed 13924(612KB) AllocSpace objects, 0(0B) LOS objects, 24% free, 10061KB/13MB, paused 16us,17us total 45.549ms
-12-25 18:34:36.254  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241 
-12-25 18:34:36.271  1519  1519 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
-12-25 18:34:36.441  1342  5285 I Checkin : [EventLogChimeraService] Accumulating logs since 1798223650174
-12-25 18:34:36.530  1113  1113 D BatteryInfo: time for callback: 0ms
-12-25 18:34:37.437  1519  1519 I putmethod.latin: Explicit concurrent copying GC freed 48757(1728KB) AllocSpace objects, 13(924KB) LOS objects, 49% free, 10094KB/19MB, paused 15us,15us total 56.873ms
-12-25 18:34:37.478  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
-12-25 18:34:37.479  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-25 18:34:37.479  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.android.settings fieldId=-1 fieldName=null extras=null}, false)
-12-25 18:34:37.479  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-25 18:34:37.480  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-25 18:34:37.572   484  2404 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@70bfcd7e
-12-25 18:34:37.692  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227 
-12-25 18:34:37.692  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
-12-25 18:34:37.693  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.android.settings fieldId=2131559143 fieldName=null extras=null}, false)
-12-25 18:34:37.693  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
-12-25 18:34:37.693  1519  1519 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setUseSessionTickets(Z)V (max-target-q, reflection, denied)
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/ConscryptEngineSocket;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setHostname(Ljava/lang/String;)V (max-target-q, reflection, denied)
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:38.274  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->setAlpnProtocols([B)V (max-target-q, reflection, denied)
-12-25 18:34:38.798  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
-12-25 18:34:38.798  1519  5488 W putmethod.latin: Accessing hidden method Lcom/android/org/conscrypt/AbstractConscryptSocket;->getAlpnSelectedProtocol()[B (max-target-q, reflection, denied)
-12-25 18:34:39.040  1342  5164 I NearbySharing: Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
-12-25 18:34:40.041  1113  1129 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.GameControllerPreferenceController
-12-25 18:34:40.042  1113  1129 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.SpellCheckerForWorkPreferenceController
-12-25 18:34:40.053  1113  1129 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
-12-25 18:34:40.298  1342  5285 I Checkin : [CheckinOperation] Starting Checkin: Default Task Reason : 1 Force : false UserId : 0 Start time : 111258
-12-25 18:34:41.443  1519  1919 I SuperDelight: SuperDelightUnpacker$UnpackCancellableTask.execute():102 UnpackCancellableTask#execute(): fst-decompress /data/user/0/com.google.android.inputmethod.latin/files/superpacks/delight/main_en_us_2022101700_1.staged
+12-25 18:59:10.169  3069  3087 I CarrierServices: [37] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.170  3069  3470 I CarrierServices: [65] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.219  3069  3452 I CarrierServices: [60] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.364  3069  3465 I CarrierServices: [64] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.476  3069  3462 I CarrierServices: [61] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.486  3069  3470 I CarrierServices: [65] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.509  3069  3465 I CarrierServices: [64] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.758  3069  3087 I CarrierServices: [37] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.776  3069  3452 I CarrierServices: [60] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:10.868  3069  3462 I CarrierServices: [61] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:11.013  3069  3408 I CarrierServices: [52] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:11.346  3069  3080 I CarrierServices: [36] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:11.458  3069  3452 I CarrierServices: [60] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:11.493  3069  3171 I CarrierServices: [41] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:11.531  3069  3470 I CarrierServices: [65] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:11.603  3069  3977 I CarrierServices: [76] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:13.552  1076  1878 W DroidguardProvider: droidguard took a lot of time : 32539 millis [CONTEXT service_id=257 ]
+12-25 18:59:14.138  3069  3452 I CarrierServices: [60] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:16.895  1484  1484 I putmethod.latin: Explicit concurrent copying GC freed 51934(2622KB) AllocSpace objects, 41(964KB) LOS objects, 24% free, 8208KB/10MB, paused 27us,108us total 40.070ms
+12-25 18:59:17.395  1484  1484 I putmethod.latin: Waiting for a blocking GC Explicit
+12-25 18:59:17.428  1484  1484 I putmethod.latin: Explicit concurrent copying GC freed 2033(125KB) AllocSpace objects, 3(236KB) LOS objects, 24% free, 8221KB/10MB, paused 13us,24us total 29.963ms
+12-25 18:59:17.862  3069  3977 I CarrierServices: [76] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:18.224   485   519 W ActivityTaskManager: Tried to set launchTime (0) < mLastActivityLaunchTime (32992)
+12-25 18:59:18.633  1294  3127 I Checkin : [CheckinOperation] Starting Checkin: Default Task Reason : 5 Force : false UserId : 0 Start time : 89491
+12-25 18:59:19.879  1114  1149 D BatteryInfo: time for getStats: 0ms
+12-25 18:59:19.880  1114  1149 D BatteryInfo: time for regular BatteryInfo: 1ms
+12-25 18:59:19.880  1114  1149 D BatteryInfo: time for getBatteryInfo: 0ms
+12-25 18:59:20.159  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onTrimMemory():4406 onTrimMemory(): 15
+12-25 18:59:20.451  1114  1114 W UnsafeUtil: platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+12-25 18:59:20.478  1114  1114 D BatteryInfo: time for callback: 0ms
+12-25 18:59:20.731  3069  3977 I CarrierServices: [76] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:21.009  1781  2238 I A       : Device Compliance Fetch time taken = 47050ms
+12-25 18:59:21.870  1781  2476 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.googlequicksearchbox/shared_prefs/GEL.GSAPrefs.xml: [<1: 0, <2: 2, <4: 0, <8: 0, <16: 0, <32: 0, <64: 1, <128: 0, <256: 3, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel sms_send 
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_send 
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_download 
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_send 
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_upload 
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_download 
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_send 
+12-25 18:59:23.287  3222  3387 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_attachment_download 
+12-25 18:59:24.827  4329  4329 D app_process: Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+12-25 18:59:29.455  3069  3408 I CarrierServices: [52] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:29.623  1294  3127 I Checkin : [EventLogChimeraService] Accumulating logs since 1798225149234
+12-25 18:59:30.346  1294  3127 I Checkin : [CheckinOperation] Starting Checkin: Default Task Reason : 1 Force : false UserId : 0 Start time : 101205
+12-25 18:59:31.193  3069  3087 I CarrierServices: [37] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:36.005  3069  3977 I CarrierServices: [76] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:36.447  3069  3977 I CarrierServices: [76] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:36.700  3069  3442 I CarrierServices: [58] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:36.824  3069  3977 I CarrierServices: [76] fhf.b: RcsAvailabilityManager: Calculating Rcs Availability
+12-25 18:59:37.091  1484  2157 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.inputmethod.latin
+12-25 18:59:37.886  1484  1484 I putmethod.latin: Explicit concurrent copying GC freed 24509(1065KB) AllocSpace objects, 5(140KB) LOS objects, 24% free, 7623KB/10164KB, paused 17us,20us total 35.108ms
+12-25 18:59:38.109  1484  1484 I putmethod.latin: Explicit concurrent copying GC freed 13468(643KB) AllocSpace objects, 8(456KB) LOS objects, 24% free, 7621KB/10162KB, paused 16us,20us total 26.699ms
+12-25 18:59:38.288   485  1736 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@70bfcd7e
+12-25 18:59:38.645  1114  1451 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
+12-25 18:59:38.954  1114  1451 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.GameControllerPreferenceController
+12-25 18:59:38.954  1114  1451 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.SpellCheckerForWorkPreferenceController
+12-25 18:59:39.876   485  2040 D RecoverableKeyStoreMgr: Root of trust for recovery agent + 10120 is assigned for the first time to GoogleCloudKeyVaultServiceV1
+12-25 18:59:41.131  4644  4644 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 111730, Startup latency (ms): 260, Is system user: true
+12-25 18:59:41.349  1076  3287 W DroidguardProvider: droidguard took a lot of time : 1906 millis [CONTEXT service_id=257 ]

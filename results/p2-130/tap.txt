@@ -1,3 +1,2 @@
 size=1080x1920 W=1080 H=1920
-settings tap=429 594
-installer tap=540 1122
+settings tap=540 518
