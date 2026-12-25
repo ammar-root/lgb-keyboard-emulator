@@ -1,5 +1,5 @@
 base: pulled from the emulator (/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk)
-/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 87.2 MB/s (88672959 bytes in 0.970s)
+/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 260.9 MB/s (88672959 bytes in 0.324s)
 [0] finding Gboard's internals by fingerprint, one code file at a time
   · drag
   · key
@@ -19,7 +19,7 @@ base: pulled from the emulator (/product/app/LatinIMEGooglePrebuilt/LatinIMEGoog
   1 popup types, no download queue (skipped), no Rambler widget (skipped)
 patched Gboard classes -> classes4.dex (89 KB)
 LiquidGboard helper -> classes5.dex (429 KB)
-merged com.google.android.inputmethod.latin in 80064 ms
+merged com.google.android.inputmethod.latin in 61531 ms
 [9] package com.liquidgboard.keyboard, settings screen, privacy
   keyboard service: com.android.inputmethod.latin.LatinIME  (permission android.permission.BIND_INPUT_METHOD)
   12 telemetry / debug components off
@@ -28,17 +28,17 @@ merged com.google.android.inputmethod.latin in 80064 ms
   (settings: Gboard's header preference changed, entry skipped; open LiquidGboard settings from its icon)
 patches applied
 Rambler: dictation library missing (pass a dictation split / .apkm to enable voice typing)
-done in 88354 ms: 47 MB
--rw-r--r-- 1 runner runner 49712609 Dec 25 23:11 work/lgb.apk
--rw-r--r-- 1 runner runner 82001989 Dec 25 23:11 work/lgb.apk
+done in 66001 ms: 47 MB
+-rw-r--r-- 1 runner runner 49712609 Dec 25 23:25 work/lgb.apk
+-rw-r--r-- 1 runner runner 82001576 Dec 25 23:25 work/lgb.apk
  Length   Method    Size  Cmpr    Date    Time   CRC-32   Name
-       0  Stored        0   0% 2026-12-25 23:11 00000000  lib/
-       0  Stored        0   0% 2026-12-25 23:11 00000000  lib/x86_64/
+       0  Stored        0   0% 2026-12-25 23:25 00000000  lib/
+       0  Stored        0   0% 2026-12-25 23:25 00000000  lib/x86_64/
     6416  Stored     6416   0% 1981-01-01 01:01 330b50f9  lib/x86_64/libogg_opus_encoder.so
-50736296  Stored 50736296   0% 1981-01-01 01:01 360dd560  lib/x86_64/libintegrated_shared_object.so
-    6416  Stored     6416   0% 1981-01-01 01:01 e854f3b3  lib/x86_64/libgrammar-checker_jni.so
-    6416  Stored     6416   0% 1981-01-01 01:01 1b47adf3  lib/x86_64/libtensorflow_jni.so
+   10888  Stored    10888   0% 1981-01-01 01:01 68d393ff  lib/x86_64/libnative_crash_handler_jni.so
     6416  Stored     6416   0% 1981-01-01 01:01 fb2fa5af  lib/x86_64/libexpressive_concepts_model_less_predictor_jni_native.so
+    6416  Stored     6416   0% 1981-01-01 01:01 1b47adf3  lib/x86_64/libtensorflow_jni.so
+50736296  Stored 50736296   0% 1981-01-01 01:01 360dd560  lib/x86_64/libintegrated_shared_object.so
 Generating 2048-bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 365 days
 	for: CN=LiquidGboard Test
 WARNING: A restricted method in java.lang.System has been called
@@ -46,30 +46,30 @@ WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLi
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
-work/lgb.apk: 1 file pushed, 0 skipped. 177.5 MB/s (82606618 bytes in 0.444s)
+work/lgb.apk: 1 file pushed, 0 skipped. 270.7 MB/s (82602522 bytes in 0.291s)
 Performing Push Install
 Success
-12-25 23:11:42.675   481  1052 D PackageManager: Clear ephemeral installer activity
-12-25 23:11:42.769  6346  6586 W PeoplePU: 	at android.content.pm.IPackageManager$Stub$Proxy.getComponentEnabledSetting(IPackageManager.java:5916)
-12-25 23:11:42.769  6346  6586 W PeoplePU: 	at android.app.ApplicationPackageManager.getComponentEnabledSetting(ApplicationPackageManager.java:3068)
-12-25 23:11:42.769  6346  6586 W PeoplePU: 	at com.android.server.pm.IPackageManagerBase.getComponentEnabledSetting(IPackageManagerBase.java:387)
-12-25 23:11:42.769  6346  6586 W PeoplePU: 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:2953)
-12-25 23:11:42.769  6346  6586 W PeoplePU: 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:5980)
-12-25 23:11:44.429   481  2385 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-25 23:11:44.429   481  2385 D PackageManager: Clear ephemeral installer activity
-12-25 23:11:44.430   481  1827 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-25 23:11:44.430   481  1827 D PackageManager: Clear ephemeral installer activity
-12-25 23:11:48.713   481   538 I PackageManager: Integrity check passed for file:///data/app/vmdl1181546998.tmp
-12-25 23:11:48.766   481   538 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-25 23:11:48.766   481   538 D PackageManager: Clear ephemeral installer activity
-12-25 23:11:48.797   423   428 V installd: DexInv: --- BEGIN '/data/app/~~8oETHyCgms1hGYH8rTXazw==/com.liquidgboard.keyboard-fkCHw4baYKsawTTg31BiKg==/base.apk' ---
-12-25 23:11:48.797   423   428 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~8oETHyCgms1hGYH8rTXazw==/com.liquidgboard.keyboard-fkCHw4baYKsawTTg31BiKg==/oat/x86_64/base.odex
-12-25 23:11:48.925   481   499 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
-12-25 23:11:48.925   481   499 D PackageManager: Clear ephemeral installer activity
-12-25 23:11:51.887   423   428 V installd: DexInv: --- END '/data/app/~~8oETHyCgms1hGYH8rTXazw==/com.liquidgboard.keyboard-fkCHw4baYKsawTTg31BiKg==/base.apk' (success) ---
-12-25 23:11:51.974   423   428 E installd: Couldn't opendir /data/app/vmdl1181546998.tmp: No such file or directory
-12-25 23:11:51.974   423   428 E installd: Failed to delete /data/app/vmdl1181546998.tmp: No such file or directory
-ime visible after 2s
+12-25 23:25:30.395   488  1053 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 23:25:30.395   488  1053 D PackageManager: Clear ephemeral installer activity
+12-25 23:25:30.479   488  2341 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 23:25:30.480   488  2341 D PackageManager: Clear ephemeral installer activity
+12-25 23:25:30.482   488  1525 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 23:25:30.482   488  1525 D PackageManager: Clear ephemeral installer activity
+12-25 23:25:32.353   488  1660 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 23:25:32.354   488  1660 D PackageManager: Clear ephemeral installer activity
+12-25 23:25:32.521   488  1647 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 23:25:32.522   488  1647 D PackageManager: Clear ephemeral installer activity
+12-25 23:25:32.523   488  1647 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 23:25:32.523   488  1647 D PackageManager: Clear ephemeral installer activity
+12-25 23:25:38.851   488   545 I PackageManager: Integrity check passed for file:///data/app/vmdl2079510830.tmp
+12-25 23:25:38.894   488   545 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 23:25:38.894   488   545 D PackageManager: Clear ephemeral installer activity
+12-25 23:25:38.918   427   427 V installd: DexInv: --- BEGIN '/data/app/~~nb5pV__3S5dz-JmkSOe_hg==/com.liquidgboard.keyboard-cda7WasDc4Xw5F4gwiUVhw==/base.apk' ---
+12-25 23:25:38.918   427   427 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~nb5pV__3S5dz-JmkSOe_hg==/com.liquidgboard.keyboard-cda7WasDc4Xw5F4gwiUVhw==/oat/x86_64/base.odex
+12-25 23:25:39.810   427   427 V installd: DexInv: --- END '/data/app/~~nb5pV__3S5dz-JmkSOe_hg==/com.liquidgboard.keyboard-cda7WasDc4Xw5F4gwiUVhw==/base.apk' (success) ---
+12-25 23:25:39.856   427   427 E installd: Couldn't opendir /data/app/vmdl2079510830.tmp: No such file or directory
+12-25 23:25:39.856   427   427 E installd: Failed to delete /data/app/vmdl2079510830.tmp: No such file or directory
+ime visible after 4s
 package:com.liquidgboard.keyboard
 Input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME: now enabled for user #0
 Input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME selected for user #0
