@@ -63,26 +63,25 @@ adb install -r aurora.apk >> "$OUT/env.txt" 2>&1
 ACT=$(adb shell cmd package resolve-activity --brief com.aurora.store | tr -d '\r' | tail -1)
 echo "activity=$ACT" >> "$OUT/env.txt"
 adb shell am start -n "$ACT" > "$OUT/launch.txt" 2>&1
-sleep 15
-adb shell dumpsys window | grep -E 'mCurrentFocus|mFocusedApp' >> "$OUT/launch.txt" 2>&1
-tap_if 01-skip "skip" "next"
-tap_if 02-next "next" "skip"
-tap_if 03-anon "anonymous" "continue" "ok"
+sleep 18
+dump 01-welcome
+tap_if 02-skip "skip" "next"
 sleep 10
-tap_if 04-continue "continue" "got it" "ok" "allow"
-sleep 10
-dump 05-home
-tap_if 06-search "search" "search apps"
-sleep 3
+dump 03-after-skip
+# the session screen or the store; back out of anything modal and land on the store home
+adb shell input keyevent 4
+sleep 4
+dump 04-after-back
+tap_if 05-search "search" "search apps" "search for apps"
+sleep 4
 adb shell input text "gboard"
 sleep 4
 adb shell input keyevent 66
-sleep 8
-dump 07-results
-tap_if 08-open "gboard"
-sleep 8
-dump 09-app
-adb shell dumpsys package com.google.android.inputmethod.latin | grep -E 'versionName|versionCode' > "$OUT/gboard-version.txt" 2>&1
-adb shell logcat -d | grep -i -E 'aurora|install|error' | tail -30 > "$OUT/logcat.txt" 2>&1
+sleep 10
+dump 06-results
+tap_if 07-open "gboard" "google llc"
+sleep 10
+dump 08-app
+adb shell logcat -d | grep -i -E 'aurora|FATAL|error' | tail -30 > "$OUT/logcat.txt" 2>&1
 echo done > "$OUT/done.txt"
 exit 0
