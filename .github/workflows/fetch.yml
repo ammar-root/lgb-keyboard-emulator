@@ -1,0 +1,64 @@
+name: fetch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install gpapi
+        run: pip install --quiet gpapi
+      - name: Anonymous Play session, fetch Gboard 18.8.4
+        run: |
+          mkdir -p results/gboard
+          python3 - <<'PY' 2>&1 | tee results/fetch.txt
+          import os
+          from gpapi.googleplay import GooglePlayAPI
+          PKG = 'com.google.android.inputmethod.latin'
+          WANT = 176125096
+          out = 'results/gboard'
+          os.makedirs(out, exist_ok=True)
+          api = GooglePlayAPI(locale='en_US', timezone='UTC', device_codename='oriole')
+          print('device profile: oriole')
+          api.login()
+          print('anonymous session: ok')
+          d = api.details(PKG)['details']['appDetails']
+          print('latest versionString:', d.get('versionString'))
+          print('latest versionCode:', d.get('versionCode'))
+          files = api.download(PKG, WANT)
+          print('downloaded files:', list(files.keys()))
+          for name, blob in files.items():
+            p = os.path.join(out, name)
+            with open(p, 'wb') as f:
+              f.write(blob)
+            print('wrote', p, len(blob))
+          PY
+      - name: Verify what we got
+        run: |
+          {
+            echo "== files =="
+            ls -l results/gboard || true
+            BT=$(ls -d "$ANDROID_HOME"/build-tools/* 2>/dev/null | sort -V | tail -1)
+            for f in results/gboard/*.apk; do
+              echo "== $f"
+              "$BT/aapt2" dump badging "$f" 2>/dev/null | grep -E "^package:|native-code" || true
+              "$BT/apksigner" verify --print-certs "$f" 2>&1 | grep -E "Signer #1 certificate (DN|SHA-256)" || true
+            done
+          } >> results/fetch.txt 2>&1
+          cat results/fetch.txt
+      - name: Publish
+        if: always()
+        run: |
+          git config user.name "emu-bot"
+          git config user.email "emu-bot@users.noreply.github.com"
+          git add -A results
+          git commit -m "fetch results" || echo "nothing to commit"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash || true
+            if git push; then echo "pushed on attempt $i"; break; fi
+            sleep $((i*5))
+          done
