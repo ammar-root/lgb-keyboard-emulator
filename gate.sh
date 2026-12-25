@@ -24,7 +24,15 @@ adb shell settings put system font_scale 1.0
 GAPK=$(adb shell pm path com.google.android.inputmethod.latin | tr -d '\r' | sed 's/package://' | head -1)
 echo "gapk=$GAPK" >> "$OUT/env.txt"
 mkdir -p work/gboard work/engsrc work/engcls
-adb pull "$GAPK" work/gboard/base.apk > "$OUT/build.txt" 2>&1
+# Patch a base we were given (the phone's own Gboard version, kept in the repo) when there is one;
+# otherwise fall back to whatever the emulator image ships.
+if [ -f gboard-base.apk ]; then
+  cp gboard-base.apk work/gboard/base.apk
+  echo "base: gboard-base.apk from the repo ($(md5sum gboard-base.apk | cut -d' ' -f1))" > "$OUT/build.txt"
+else
+  echo "base: pulled from the emulator ($GAPK)" > "$OUT/build.txt"
+  adb pull "$GAPK" work/gboard/base.apk >> "$OUT/build.txt" 2>&1
+fi
 curl -sSL -o work/APKEditor.jar https://github.com/REAndroid/APKEditor/releases/download/V1.4.5/APKEditor-1.4.5.jar >> "$OUT/build.txt" 2>&1
 unzip -o -q engine.zip -d work/engsrc >> "$OUT/build.txt" 2>&1
 javac -nowarn -encoding UTF-8 -cp work/APKEditor.jar -d work/engcls work/engsrc/*.java >> "$OUT/build.txt" 2>&1
