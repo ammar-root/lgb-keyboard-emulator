@@ -16,26 +16,40 @@ jobs:
         run: |
           mkdir -p results/gboard
           python3 - <<'PY' 2>&1 | tee results/fetch.txt
-          import os
+          import os, configparser, traceback
+          import gpapi.config as C
+          props = os.path.join(os.path.dirname(C.__file__), 'device.properties')
+          cp = configparser.ConfigParser()
+          cp.read(props)
+          print('gpapi device sections:', cp.sections())
+          for sec in cp.sections():
+            d = dict(cp.items(sec))
+            blob = ' '.join(str(v) for v in d.values()).lower()
+            if 'x86' in blob:
+              print('X86 DEVICE:', sec)
           from gpapi.googleplay import GooglePlayAPI
           PKG = 'com.google.android.inputmethod.latin'
           WANT = 176125096
           out = 'results/gboard'
           os.makedirs(out, exist_ok=True)
-          api = GooglePlayAPI(locale='en_US', timezone='UTC', device_codename='oriole')
-          print('device profile: oriole')
-          api.login()
-          print('anonymous session: ok')
-          d = api.details(PKG)['details']['appDetails']
-          print('latest versionString:', d.get('versionString'))
-          print('latest versionCode:', d.get('versionCode'))
-          files = api.download(PKG, WANT)
-          print('downloaded files:', list(files.keys()))
-          for name, blob in files.items():
-            p = os.path.join(out, name)
-            with open(p, 'wb') as f:
-              f.write(blob)
-            print('wrote', p, len(blob))
+          for dev in ['angler'] + cp.sections()[:1]:
+            try:
+              print('== trying device profile:', dev)
+              api = GooglePlayAPI(locale='en_US', timezone='UTC', device_codename=dev)
+              api.login()
+              print('anonymous session: ok on', dev)
+              d = api.details(PKG)['details']['appDetails']
+              print('latest versionString:', d.get('versionString'), 'versionCode:', d.get('versionCode'))
+              files = api.download(PKG, WANT)
+              print('downloaded files:', list(files.keys()))
+              for name, blob in files.items():
+                with open(os.path.join(out, name), 'wb') as f:
+                  f.write(blob)
+                print('wrote', name, len(blob))
+              break
+            except Exception as e:
+              print('failed on', dev, type(e).__name__, e)
+              traceback.print_exc()
           PY
       - name: Verify what we got
         run: |
