@@ -10,3 +10,6 @@
 04-continue: none of continue got it ok allow
 06-search: none of search search apps
 08-open: none of gboard
+02-skip: tap 278,2242 (Skip)
+05-search: tap 539,2207 (Search)
+07-open: tap 141,401 (gboard0)
