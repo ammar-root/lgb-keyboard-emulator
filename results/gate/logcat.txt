@@ -1,40 +1,56 @@
-12-25 20:54:41.661   883   883 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:29.008  4261  4261 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:29.422  4926  4926 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:44.104  5163  5163 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:46.253  5368  5368 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:48.488  5414  5414 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:49.952  5438  5438 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:51.161  5465  5465 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:52.208  5535  5535 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:52.691  5581  5581 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:53.303  5607  5607 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:53.586  5625  5625 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:53.871  5642  5642 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:54.065  5661  5661 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:54.233  5679  5679 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:54.474  5696  5696 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:54.620  5720  5720 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:54.736  5737  5737 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:54.827  5755  5755 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:54.928  5772  5772 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.029  5789  5789 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.104  5808  5808 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.162  5825  5825 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.220  5842  5842 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.272  5859  5859 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.348  5879  5879 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.409  5896  5896 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.459  5913  5913 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.518  5930  5930 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.574  5947  5947 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.619  5964  5964 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:55:55.663  5981  5981 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:56:09.813   482   595 W AppIntegrityManagerServiceImpl: Cannot parse package com.liquidgboard.keyboard
-12-25 20:56:10.119   482   560 E InputMethodManagerService: "ime enable com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
-12-25 20:56:10.139   482   560 E InputMethodManagerService: "ime set com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
-12-25 20:56:12.828  6522  6522 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:56:13.105  6542  6542 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:56:13.373  6565  6565 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:56:17.659  6646  6646 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
-12-25 20:56:17.721  6663  6663 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:09:17.356   889   889 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:26.218  4355  4355 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:26.513  5247  5247 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:26.759  5265  5265 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:26.869  5281  5281 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:26.970  5299  5299 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.043  5317  5317 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.267  5335  5335 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.317  5354  5354 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.372  5371  5371 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.452  5388  5388 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.504  5405  5405 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.553  5422  5422 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.617  5439  5439 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.683  5456  5456 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.732  5473  5473 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.792  5490  5490 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.839  5507  5507 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:27.900  5524  5524 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:32.838  5715  5715 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:32.896  5737  5737 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:32.962  5755  5755 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:33.024  5772  5772 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:35.215  5800  5800 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:35.306  5818  5818 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:35.403  5836  5836 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:36.980  5871  5871 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:37.066  5889  5889 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:10:56.697   486   540 W ziparchive: Unable to open '/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/base.dm': No such file or directory
+12-25 21:10:56.698   486   540 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/base.apk pkg=com.liquidgboard.keyboard isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/oat classLoaderContext=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]}
+12-25 21:10:56.698   423   423 V installd: DexInv: --- BEGIN '/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/base.apk' ---
+12-25 21:10:56.698   423   423 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/oat/x86_64/base.odex
+12-25 21:10:56.786  6493  6493 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA== --class-loader-context=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:33 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-25 21:10:56.786  6493  6493 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA== --class-loader-context=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-25 21:10:57.939   423   423 V installd: DexInv: --- END '/data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/base.apk' (success) ---
+12-25 21:10:57.957   486   540 V BackupManagerService: [UserID:0] restoreAtInstall pkg=com.liquidgboard.keyboard token=1 restoreSet=0
+12-25 21:10:58.006   955   955 D MediaPlayerList: Name of package changed: com.liquidgboard.keyboard
+12-25 21:10:58.054   486   735 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='com.liquidgboard.keyboard'}
+12-25 21:10:58.093   982   982 D CarrierSvcBindHelper: onPackageAdded: com.liquidgboard.keyboard
+12-25 21:10:58.149  6016  6199 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) com.liquidgboard.keyboard
+12-25 21:10:58.185   982   982 D ImsResolver: maybeAddedImsService, packageName: com.liquidgboard.keyboard
+12-25 21:10:58.195   955   955 D MediaPlayerList: Name of package changed: com.liquidgboard.keyboard
+12-25 21:10:58.263  6070  6163 I BlockstoreStorage: Clearing Blockstore Data for package com.liquidgboard.keyboard [CONTEXT service_id=258 ]
+12-25 21:10:58.311   982   982 D CarrierSvcBindHelper: onPackageModified: com.liquidgboard.keyboard
+12-25 21:10:58.317   982   982 D ImsResolver: maybeAddedImsService, packageName: com.liquidgboard.keyboard
+12-25 21:10:58.321   486  1590 W BackupTransportManager: Package com.liquidgboard.keyboard enabled setting: 0
+12-25 21:10:58.345   486  2436 E InputMethodManagerService: "ime enable com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
+12-25 21:10:58.373   486  1569 E InputMethodManagerService: "ime set com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME" for user #0 failed due to its unrecognized IME ID.
+12-25 21:10:58.398   486   537 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~etjqz40_0xb8njbHhO78gQ==/com.liquidgboard.keyboard-VoPWsqwEkm0PrlyarqanUA==/base.apk
+12-25 21:11:01.124  1585  1585 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [18] apps [time=33, reason=com.liquidgboard.keyboard is added]
+12-25 21:11:04.718  6600  6600 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:11:04.831  6620  6620 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:11:16.620  6864  6864 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:11:17.418  6885  6885 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:11:18.029  6908  6908 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 21:11:18.353  6926  6926 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
