@@ -1,0 +1,2 @@
+  mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+  mShowRequested=false mShowExplicitlyRequested=false mShowForced=false mInputShown=false

@@ -1,0 +1,1 @@
+Input method com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME selected for user #0
