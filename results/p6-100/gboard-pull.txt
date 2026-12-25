@@ -6,3 +6,7 @@ total 86596
 drwxr-xr-x  3 root root 4096 2024-09-09 23:02 LatinIMEGooglePrebuilt
 total 86596
 -rw-r--r-- 1 runner runner 88672959 Dec 25 19:54 LatinIMEGooglePrebuilt.apk
+/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 43.8 MB/s (88672959 bytes in 1.929s)
+drwxr-xr-x  3 root root 4096 2024-09-09 23:02 LatinIMEGooglePrebuilt
+total 86596
+-rw-r--r-- 1 runner runner 88672959 Dec 25 20:27 LatinIMEGooglePrebuilt.apk

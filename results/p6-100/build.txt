@@ -1,0 +1,60 @@
+gboard apk: /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
+/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 31.6 MB/s (88672959 bytes in 2.679s)
+-rw-r--r-- 1 runner runner 7607369 Dec 25 20:29 work/APKEditor.jar
+[0] finding Gboard's internals by fingerprint, one code file at a time
+  · drag
+  · key
+[3] keys: glass + background gate
+  · ime
+[4] held-delete ticks
+  · flag
+[5] Rambler voice + AI Writing Tools flags
+    Optional feature flags unavailable on this Gboard version. Keeping Gboard's own flags.
+  · prefs
+[5b] Pure mode: settings reader
+  · signature
+[7] signature check (Gboard refuses to run when not signed by Google)
+  (signature verifier missing: bench continues)
+  (bench: key press effects (haptics) not found, continuing)
+  (bench: keyboard view not found, continuing)
+  1 popup types, no download queue (skipped), no Rambler widget (skipped)
+patched Gboard classes -> classes4.dex (89 KB)
+LiquidGboard helper -> classes5.dex (432 KB)
+merged com.google.android.inputmethod.latin in 81650 ms
+[9] package com.liquidgboard.keyboard, settings screen, privacy
+  keyboard service: com.android.inputmethod.latin.LatinIME  (permission android.permission.BIND_INPUT_METHOD)
+  12 telemetry / debug components off
+  resource package renamed (1)
+[10] LiquidGboard entry in Gboard's settings, Theme entry removed
+  (settings: Gboard's header preference changed, entry skipped; open LiquidGboard settings from its icon)
+patches applied
+Rambler: dictation library missing (pass a dictation split / .apkm to enable voice typing)
+done in 89159 ms: 47 MB
+-rw-r--r-- 1 runner runner 49713385 Dec 25 20:30 work/lgb.apk
+build-tools: /usr/local/lib/android/sdk/build-tools/37.0.0
+Generating 2048-bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 365 days
+	for: CN=LiquidGboard Test
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+V3.0 Signer: certificate DN: CN=LiquidGboard Test
+V3.0 Signer: certificate SHA-256 digest: 9321ce7a93f4ddaff8eb0a8c38256dbed7721b2c8a0910f9d6d19fff24a2cc0e
+V3.0 Signer: certificate SHA-1 digest: 6f42bf5e33a849aaa00a1077b02b7ab8d50b9926
+V3.0 Signer: certificate MD5 digest: c258cacf403a2979f33ce2f16eaa39df
+WARNING: META-INF/services/com.google.android.libraries.inputmethod.module.IModuleProvider not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/services/com.google.protobuf.GeneratedExtensionRegistryLoader not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+Serving...
+Performing Incremental Install
+Failure [INSTALL_FAILED_INTERNAL_ERROR: INSTALL_FAILED_INTERNAL_ERROR: Failed to extract native libraries, res=-110]
+Performing Streamed Install
+adb: failed to install work/lgb.apk: Failure [INSTALL_FAILED_INVALID_APK: INSTALL_FAILED_INVALID_APK: Failed to extract native libraries, res=-2]
+
+Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be enabled for user #0
+Unknown input method com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME cannot be selected for user #0
