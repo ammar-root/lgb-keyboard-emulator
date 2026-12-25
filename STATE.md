@@ -40,3 +40,15 @@ Recorded 25 Dec 2026, so that when the base APK changes there is no ambiguity ab
 - `results/gate/` holds the newest run's `build.txt`, `ime.txt`, `state.txt`, `logcat.txt`, `keyboard.png`,
   `keyboard-empty.png`, `keyboard-dark.png`.
 - `results/probe.txt` records that the APK mirrors answer 403 to the runner, so a mirror cannot be the source.
+
+## Two different things, never to be confused
+What runs on Ammar's phone and what the gate tests are not the same artifact, and neither can stand in for the other.
+On his phone: arm64, his own Gboard 18.8, patched on the device by our installer (package com.liquidgboard.installer,
+versionName 1.4.28-lgb9 in v12, signed CN=LiquidGboard Installer, certificate SHA-256
+6d50a9a2e0aedd17734b1ef3765637246f174a255a49aaf2c00fb45573663e2a). The installer pulls his installed Gboard, patches it
+with the engine it carries, signs the result with that same embedded key and installs it as com.liquidgboard.keyboard.
+Nothing about that build is produced on a runner. The gate, by contrast, runs on an x86_64 API 33 emulator, patches an
+x86_64 Gboard base with a throwaway key generated inside the run, and exists only to prove that our keyboard code draws
+and types: its APK can never be sent to him, because the ABI is wrong, the signer is not ours, and on the preloaded 12.4
+base the app dies in Gboard's own signature check. So a gate screenshot is evidence about our code, and the installer is
+the only thing that ships.
