@@ -46,32 +46,58 @@ for m in re.finditer(r'<node[^>]*>',x):
 PY
 }
 
-show_keyboard() {
+shown() { adb shell dumpsys input_method | grep -q 'mInputShown=true'; }
+
+try_ime() {
+  echo "--- attempt: $1" >> "$OUT/ime-state.txt"
+  adb shell dumpsys input_method | grep -E 'mCurMethodId|mInputShown|mCurId' >> "$OUT/ime-state.txt" 2>&1
+  shown && echo "shown by $1" >> "$OUT/ime-state.txt" && return 0
+  return 1
+}
+
+# 1) messaging compose: a text field that takes focus on open
+adb shell am start -a android.intent.action.SENDTO -d sms:100 > /dev/null 2>&1
+sleep 7
+adb exec-out screencap -p > "$OUT/00-attempt-sms-$L.png"
+if try_ime "sms compose"; then OK=sms; fi
+
+# 2) chrome address bar
+if [ -z "$OK" ]; then
+  adb shell am start -a android.intent.action.VIEW -d 'https://example.com' > /dev/null 2>&1
+  sleep 10
+  adb shell input tap $((W/2)) $((H*7/100))
+  sleep 4
+  adb exec-out screencap -p > "$OUT/00-attempt-chrome-$L.png"
+  if try_ime "chrome url bar"; then OK=chrome; fi
+fi
+
+# 3) settings search, located from the UI dump
+if [ -z "$OK" ]; then
   adb shell am start -n com.android.settings/.Settings > /dev/null 2>&1
-  sleep 5
+  sleep 6
   adb shell uiautomator dump /sdcard/settings.xml > /dev/null 2>&1
   adb shell cat /sdcard/settings.xml > "$OUT/settings-ui.xml" 2>/dev/null
   C=$(centre_of "$OUT/settings-ui.xml" 'Search settings')
-  [ -z "$C" ] && C=$(centre_of "$OUT/settings-ui.xml" 'search_bar')
   [ -z "$C" ] && C="$((W/2)) $((H*27/100))"
-  echo "tap=$C" >> "$OUT/tap.txt"
+  echo "settings tap=$C" >> "$OUT/tap.txt"
   set -- $C
   adb shell input tap "$1" "$2"
-  sleep 4
+  sleep 5
   adb shell input text "hello"
   sleep 3
-}
-
-shown() { adb shell dumpsys input_method | grep -q 'mInputShown=true'; }
-
-show_keyboard
-if ! shown; then
-  echo "retry: tapping fixed offset" >> "$OUT/tap.txt"
-  adb shell input tap $((W/2)) $((H*27/100))
-  sleep 3
-  adb shell input text "hello"
-  sleep 3
+  adb exec-out screencap -p > "$OUT/00-attempt-settings-$L.png"
+  if try_ime "settings search"; then OK=settings; fi
 fi
+
+if [ -z "$OK" ]; then
+  adb shell ime set com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME > /dev/null 2>&1
+  adb shell input text "abc"
+  sleep 3
+  adb shell logcat -d | grep -i -E 'inputmethod|latin|ime ' | tail -60 > "$OUT/logcat-ime.txt" 2>&1
+  adb shell settings get secure default_input_method > "$OUT/default-ime.txt" 2>&1
+  adb shell dumpsys window | grep -i -E 'InputMethod|mCurrentFocus' | head -20 > "$OUT/window.txt" 2>&1
+fi
+
 adb shell dumpsys input_method | grep -E 'mInputShown|mCurMethodId|mShowRequested' > "$OUT/ime-state.txt" 2>&1
 adb exec-out screencap -p > "$OUT/01-gboard-light-$L.png"
 adb shell cmd uimode night yes
