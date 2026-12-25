@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+concurrency:
+  group: emulator
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -43,5 +46,9 @@ jobs:
           git config user.email "emu-bot@users.noreply.github.com"
           git add -A results
           git commit -m "results ${{ matrix.label }}" || echo "nothing to commit"
-          git pull --rebase --autostash || true
-          git push || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash || true
+            if git push; then echo "pushed on attempt $i"; break; fi
+            sleep $((i*5))
+          done
+          git log --oneline -1
