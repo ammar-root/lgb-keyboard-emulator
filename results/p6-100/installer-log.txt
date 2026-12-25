@@ -1,3 +1,2 @@
 == /data/data/com.liquidgboard.installer/files/*
-== /data/data/com.liquidgboard.installer/cache/resume/key.txt
-99078520-1.06-36
+== /data/data/com.liquidgboard.installer/cache/*/*
