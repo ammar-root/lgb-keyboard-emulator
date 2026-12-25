@@ -1,0 +1,8 @@
+size=1080x2400
+x86_64
+33
+-rw-r--r-- 1 runner runner 10000518 Dec 25 22:23 aurora.apk
+Performing Streamed Install
+Success
+    versionCode=78 minSdk=23 targetSdk=37
+    versionName=4.8.6
