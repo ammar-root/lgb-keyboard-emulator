@@ -203,6 +203,12 @@ PY7
   adb exec-out screencap -p > "$OUT/05-installer-done-$L.png"
   adb shell uiautomator dump /sdcard/i2.xml > /dev/null 2>&1
   adb shell cat /sdcard/i2.xml > "$OUT/installer-ui-final-$L.xml" 2>&1
+  adb shell 'ls -la /data/data/com.liquidgboard.installer/files /data/data/com.liquidgboard.installer/cache 2>/dev/null' > "$OUT/installer-files.txt" 2>&1
+  adb shell 'for f in /data/data/com.liquidgboard.installer/files/* /data/data/com.liquidgboard.installer/cache/*/*; do echo "== $f"; cat "$f" 2>/dev/null | tail -400; done' > "$OUT/installer-log.txt" 2>&1
+  adb shell input swipe $((W/2)) $((H/4)) $((W/2)) $((H*9/10)) 300
+  sleep 2
+  adb shell uiautomator dump /sdcard/i3.xml > /dev/null 2>&1
+  adb shell cat /sdcard/i3.xml > "$OUT/installer-ui-verdict-$L.xml" 2>&1
   adb shell ime list -a -s > "$OUT/ime-after.txt" 2>&1
   adb shell pm list packages | grep -i liquidgboard >> "$OUT/ime-after.txt" 2>&1
   adb shell dumpsys package com.liquidgboard.keyboard | grep -E 'versionName|codePath' >> "$OUT/ime-after.txt" 2>&1
