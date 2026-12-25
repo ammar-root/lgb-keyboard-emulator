@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
-# Keyboard check on a real Android emulator. Everything lands in results/<label>/.
+# Keyboard check on a real Android emulator (GitHub runner, KVM). Everything lands in results/<label>/.
 set +e
 L="${1:-run}"; FS="${2:-1.0}"
 OUT="results/$L"; mkdir -p "$OUT"
+
 {
   echo "label=$L font_scale=$FS"
   adb shell getprop ro.build.version.sdk
@@ -18,6 +19,7 @@ OUT="results/$L"; mkdir -p "$OUT"
 
 adb shell settings put system font_scale "$FS"
 adb shell settings get system font_scale > "$OUT/font-scale.txt" 2>&1
+adb shell pm list packages > "$OUT/all-packages.txt" 2>&1
 adb shell pm list packages | grep -i -E 'inputmethod|latin' > "$OUT/packages.txt" 2>&1
 adb shell dumpsys package com.google.android.inputmethod.latin | grep -E 'versionName|versionCode' | head -3 > "$OUT/gboard-version.txt" 2>&1
 adb shell ime list -a -s > "$OUT/ime-before.txt" 2>&1
@@ -28,17 +30,55 @@ SIZE=$(adb shell wm size | tr -d '\r' | awk -F': ' '{print $2}' | tail -1)
 W=${SIZE%x*}; H=${SIZE#*x}
 echo "size=$SIZE W=$W H=$H" > "$OUT/tap.txt"
 
-adb shell am start -n com.android.settings/.Settings > /dev/null 2>&1
-sleep 5
-adb shell input tap $((W/2)) $((H/10))
-sleep 4
-adb shell dumpsys input_method | grep -E 'mInputShown|mCurMethodId' > "$OUT/ime-state.txt" 2>&1
+centre_of() {   # $1 = ui xml, $2 = keyword
+python3 - "$1" "$2" <<'PY'
+import re,sys
+try: x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
+except Exception: sys.exit(0)
+k=sys.argv[2].lower()
+for m in re.finditer(r'<node[^>]*>',x):
+    t=m.group(0)
+    if k in t.lower():
+        b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+        if b:
+            a,c,d,e=map(int,b.groups())
+            if d>a and e>c: print((a+d)//2,(c+e)//2); break
+PY
+}
+
+show_keyboard() {
+  adb shell am start -n com.android.settings/.Settings > /dev/null 2>&1
+  sleep 5
+  adb shell uiautomator dump /sdcard/settings.xml > /dev/null 2>&1
+  adb shell cat /sdcard/settings.xml > "$OUT/settings-ui.xml" 2>/dev/null
+  C=$(centre_of "$OUT/settings-ui.xml" 'Search settings')
+  [ -z "$C" ] && C=$(centre_of "$OUT/settings-ui.xml" 'search_bar')
+  [ -z "$C" ] && C="$((W/2)) $((H*27/100))"
+  echo "tap=$C" >> "$OUT/tap.txt"
+  set -- $C
+  adb shell input tap "$1" "$2"
+  sleep 4
+  adb shell input text "hello"
+  sleep 3
+}
+
+shown() { adb shell dumpsys input_method | grep -q 'mInputShown=true'; }
+
+show_keyboard
+if ! shown; then
+  echo "retry: tapping fixed offset" >> "$OUT/tap.txt"
+  adb shell input tap $((W/2)) $((H*27/100))
+  sleep 3
+  adb shell input text "hello"
+  sleep 3
+fi
+adb shell dumpsys input_method | grep -E 'mInputShown|mCurMethodId|mShowRequested' > "$OUT/ime-state.txt" 2>&1
 adb exec-out screencap -p > "$OUT/01-gboard-light-$L.png"
 adb shell cmd uimode night yes
-sleep 4
+sleep 5
 adb exec-out screencap -p > "$OUT/02-gboard-dark-$L.png"
 adb shell cmd uimode night no
-sleep 2
+sleep 3
 
 APK=$(ls ./*.apk 2>/dev/null | head -1)
 if [ -n "$APK" ]; then
@@ -47,14 +87,25 @@ if [ -n "$APK" ]; then
     adb install -r "$APK"
     adb shell am start -n com.liquidgboard.installer/.MainActivity
   } > "$OUT/installer.txt" 2>&1
-  sleep 10
+  sleep 12
   adb exec-out screencap -p > "$OUT/03-installer-ui-$L.png"
-  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1
-  adb shell cat /sdcard/ui.xml > "$OUT/installer-ui.xml" 2>&1
-  adb shell input tap $((W/2)) $((H*58/100))
-  sleep 240
-  adb exec-out screencap -p > "$OUT/04-installer-after-$L.png"
+  adb shell uiautomator dump /sdcard/inst.xml > /dev/null 2>&1
+  adb shell cat /sdcard/inst.xml > "$OUT/installer-ui.xml" 2>&1
+  T=""
+  for kw in 'Build' 'Start' 'Patch' 'Install' 'Create' 'Continue'; do
+    T=$(centre_of "$OUT/installer-ui.xml" "$kw")
+    [ -n "$T" ] && break
+  done
+  [ -z "$T" ] && T="$((W/2)) $((H*58/100))"
+  echo "installer tap=$T" >> "$OUT/tap.txt"
+  set -- $T
+  adb shell input tap "$1" "$2"
+  sleep 30
+  adb exec-out screencap -p > "$OUT/04-installer-running-$L.png"
+  sleep 210
+  adb exec-out screencap -p > "$OUT/05-installer-done-$L.png"
   adb shell ime list -a -s > "$OUT/ime-after.txt" 2>&1
+  adb shell pm list packages | grep -i liquidgboard >> "$OUT/ime-after.txt" 2>&1
 fi
 adb shell ime list -a -s > "$OUT/ime-final.txt" 2>&1
 adb shell dumpsys input_method | grep -E 'mCurMethodId|mInputShown' > "$OUT/ime-final-state.txt" 2>&1
