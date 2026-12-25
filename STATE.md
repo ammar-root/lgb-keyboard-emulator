@@ -13,7 +13,8 @@ Recorded 25 Dec 2026, so that when the base APK changes there is no ambiguity ab
 
 ## Our pieces
 - `engine.zip` (the patcher), md5 `b130b65159344aa8048a07cd963e3a04`.
-- `helper.dex` (our keyboard code), 439,508 bytes, sha1 `a2c3f25ea0c4c723f4431aae88018594`.
+- `helper.dex` (our keyboard code), 439,668 bytes, sha1 `d7d47651f713f2d5d7ec1c8b5b6c1048b62d7c3b`
+  (KeyStone palette, flat key with a soft shadow, same shadow on the drawn bottom row).
 
 ## What that combination does today
 1. The engine patches the base to the end: "patches applied", 47 MB APK. Its signature step reports the check
@@ -27,6 +28,8 @@ Recorded 25 Dec 2026, so that when the base APK changes there is no ambiguity ab
    So 12.4 checks its own signer at startup. We are not going to patch that check.
 
 ## What the gate needs instead
+- Put the base APK in the repo as `gboard-base.apk`: `gate.sh` patches that file when it exists and only falls back
+  to the emulator's preloaded build when it does not.
 - Gboard **18.8.4** (the version on the phone), installed on the emulator **x86_64** so the ABI matches the emulator,
   pulled off that emulator and kept as the patch base. Layout and dp geometry do not depend on the ABI, so
   measurements from an x86_64 build of 18.8.4 are valid against the phone's arm64 build of the same version.
