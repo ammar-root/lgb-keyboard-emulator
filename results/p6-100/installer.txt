@@ -1,4 +1,4 @@
-installing ./LiquidGboard-Installer-iPhone-v9.apk
+installing ./LiquidGboard-Installer-iPhone-v10.apk
 Performing Streamed Install
 Success
 Starting: Intent { cmp=com.liquidgboard.installer/.MainActivity }
