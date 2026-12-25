@@ -1,11 +1,11 @@
-      Window #6: WindowStateAnimator{4752e9c InputMethod}
+      Window #6: WindowStateAnimator{4264c4a InputMethod}
     mPackageName=com.google.android.inputmethod.latin
-  mCurrentFocus=Window{9c16ff3 u0 com.android.settings/com.android.settings.Settings}
-        mControl=InsetsSourceControl type=ITYPE_IME mLeash=Surface(name=Surface(name=d64c556 InputMethod)/@0xb2cd5ad - animation-leash of insets_animation)/@0x14333b8 mInitiallyVisible=false mSurfacePosition=Point(0, 128) mInsetsHint=Insets{left=0, top=0, right=0, bottom=883} mSkipAnimationOnce=false
-        mWindowContainer=Window{d64c556 u0 InputMethod}
-        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=d64c556 InputMethod)/@0xb2cd5ad - animation-leash of insets_animation)/@0x14333b8
-  Window #8 Window{d64c556 u0 InputMethod}:
-    mOwnerUid=10133 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
-      mLeash=Surface(name=Surface(name=d64c556 InputMethod)/@0xb2cd5ad - animation-leash of insets_animation)/@0x14333b8 mAnimationType=insets_animation
-        ControlAdapter mCapturedLeash=Surface(name=Surface(name=d64c556 InputMethod)/@0xb2cd5ad - animation-leash of insets_animation)/@0x14333b8
-    WindowStateAnimator{4752e9c InputMethod}:
+  mCurrentFocus=Window{755d36c u0 com.android.settings/com.android.settings.Settings}
+        mControl=InsetsSourceControl type=ITYPE_IME mLeash=Surface(name=Surface(name=df0bd9b InputMethod)/@0xfbf1911 - animation-leash of insets_animation)/@0x41a3dc6 mInitiallyVisible=false mSurfacePosition=Point(0, 128) mInsetsHint=Insets{left=0, top=0, right=0, bottom=883} mSkipAnimationOnce=false
+        mWindowContainer=Window{df0bd9b u0 InputMethod}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=df0bd9b InputMethod)/@0xfbf1911 - animation-leash of insets_animation)/@0x41a3dc6
+  Window #8 Window{df0bd9b u0 InputMethod}:
+    mOwnerUid=10132 showForAllUsers=false package=com.google.android.inputmethod.latin appop=NONE
+      mLeash=Surface(name=Surface(name=df0bd9b InputMethod)/@0xfbf1911 - animation-leash of insets_animation)/@0x41a3dc6 mAnimationType=insets_animation
+        ControlAdapter mCapturedLeash=Surface(name=Surface(name=df0bd9b InputMethod)/@0xfbf1911 - animation-leash of insets_animation)/@0x41a3dc6
+    WindowStateAnimator{4264c4a InputMethod}:
