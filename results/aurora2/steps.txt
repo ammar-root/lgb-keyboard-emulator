@@ -18,3 +18,8 @@
 06-continue: none of continue got it allow ok
 08-search: none of search
 10-open: none of gboard - the google keyboard gboard
+02-skip: none of skip next
+04-anon: none of anonymous
+06-continue: none of continue got it allow ok
+08-search: none of search
+10-open: none of gboard - the google keyboard gboard
