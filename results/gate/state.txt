@@ -1,2 +1,2 @@
-  mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
-  mShowRequested=true mShowExplicitlyRequested=false mShowForced=false mInputShown=true
+  mCurMethodId=com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME
+  mShowRequested=false mShowExplicitlyRequested=false mShowForced=false mInputShown=false
