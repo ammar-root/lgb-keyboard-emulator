@@ -116,6 +116,40 @@ adb exec-out screencap -p > "$OUT/02-gboard-dark-$L.png"
 adb shell cmd uimode night no
 sleep 3
 
+# ---- build our patched keyboard from the device's own Gboard, right here on the runner
+if [ -f engine.zip ] && [ -f helper.dex ]; then
+  mkdir -p work/gboard
+  : > "$OUT/build.txt"
+  adb shell pm path com.google.android.inputmethod.latin | tr -d '\r' | sed 's/package://' | head -1 > "$OUT/gboard-path.txt"
+  GAPK=$(cat "$OUT/gboard-path.txt")
+  echo "gboard apk: $GAPK" >> "$OUT/build.txt"
+  adb pull "$GAPK" work/gboard/base.apk >> "$OUT/build.txt" 2>&1
+  curl -sSL -o work/APKEditor.jar https://github.com/REAndroid/APKEditor/releases/download/V1.4.5/APKEditor-1.4.5.jar >> "$OUT/build.txt" 2>&1
+  ls -l work/APKEditor.jar >> "$OUT/build.txt" 2>&1
+  mkdir -p work/engsrc && unzip -o -q engine.zip -d work/engsrc
+  javac -nowarn -encoding UTF-8 -cp work/APKEditor.jar -d work/engcls work/engsrc/*.java >> "$OUT/build.txt" 2>&1
+  java -cp "work/engcls:work/APKEditor.jar" com.liquidgboard.engine.Main work/gboard helper.dex work/lgb.apk com.liquidgboard.keyboard >> "$OUT/build.txt" 2>&1
+  ls -l work/lgb.apk >> "$OUT/build.txt" 2>&1
+  BT=$(ls -d "$ANDROID_HOME"/build-tools/* 2>/dev/null | sort -V | tail -1)
+  echo "build-tools: $BT" >> "$OUT/build.txt"
+  keytool -genkeypair -keystore work/k.jks -storepass lgbpass -keypass lgbpass -alias k -keyalg RSA -keysize 2048 -validity 365 -dname "CN=LiquidGboard Test" >> "$OUT/build.txt" 2>&1
+  "$BT/apksigner" sign --ks work/k.jks --ks-pass pass:lgbpass --key-pass pass:lgbpass --ks-key-alias k work/lgb.apk >> "$OUT/build.txt" 2>&1
+  "$BT/apksigner" verify --print-certs work/lgb.apk >> "$OUT/build.txt" 2>&1
+  adb install -r work/lgb.apk >> "$OUT/build.txt" 2>&1
+  adb shell ime enable com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME >> "$OUT/build.txt" 2>&1
+  adb shell ime set com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME >> "$OUT/build.txt" 2>&1
+  adb shell ime list -a -s > "$OUT/ime-built.txt" 2>&1
+  adb shell am start -n com.android.settings/.Settings > /dev/null 2>&1
+  sleep 6
+  adb shell input tap $((W/2)) $((H*27/100))
+  sleep 4
+  adb shell input text "hello"
+  sleep 3
+  adb exec-out screencap -p > "$OUT/06-our-keyboard-$L.png"
+  adb shell dumpsys input_method | grep -E 'mCurMethodId|mInputShown' > "$OUT/ime-built-state.txt" 2>&1
+  adb shell dumpsys package com.liquidgboard.keyboard | grep -E 'versionName|codePath' >> "$OUT/ime-built.txt" 2>&1
+fi
+
 APK=$(ls ./*.apk 2>/dev/null | head -1)
 if [ -n "$APK" ]; then
   {
