@@ -35,58 +35,7 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -no-audio -no-boot-anim -camera-back none -camera-front none
           script: |
-            set +e
-            L=${{ matrix.label }}
-            FS=${{ matrix.fs }}
-            mkdir -p results/$L
-            exec 2>&1
-            {
-              echo "label=$L profile=${{ matrix.profile }} font_scale=$FS"
-              adb shell getprop ro.build.version.sdk
-              adb shell getprop ro.product.cpu.abi
-              adb shell wm size
-              adb shell wm density
-              adb root
-              sleep 4
-              adb wait-for-device
-              adb shell id
-            } > results/$L/device.txt
-            adb shell settings put system font_scale $FS
-            adb shell settings get system font_scale > results/$L/font-scale.txt
-            adb shell pm list packages | grep -i -E 'inputmethod|latin' > results/$L/packages.txt
-            adb shell dumpsys package com.google.android.inputmethod.latin | grep -E 'versionName|versionCode' | head -3 > results/$L/gboard-version.txt
-            adb shell ime list -a -s > results/$L/ime-before.txt
-            adb shell ime enable com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME > results/$L/ime-enable.txt
-            adb shell ime set com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME > results/$L/ime-set.txt
-            SIZE=$(adb shell wm size | tr -d '\r' | awk -F': ' '{print $2}' | tail -1)
-            W=${SIZE%x*}
-            H=${SIZE#*x}
-            echo "tap size $SIZE" > results/$L/tap.txt
-            adb shell am start -n com.android.settings/.Settings
-            sleep 5
-            adb shell input tap $((W/2)) $((H/10))
-            sleep 4
-            adb shell dumpsys input_method | grep -E 'mInputShown|mCurMethodId|mServedInputConnection' > results/$L/ime-state.txt
-            adb exec-out screencap -p > results/$L/gboard-light-$L.png
-            adb shell cmd uimode night yes
-            sleep 4
-            adb exec-out screencap -p > results/$L/gboard-dark-$L.png
-            adb shell cmd uimode night no
-            if ls *.apk > /dev/null 2>&1; then
-              APK=$(ls *.apk | head -1)
-              echo "installing $APK" > results/$L/installer.txt
-              adb install -r "$APK" >> results/$L/installer.txt 2>&1
-              adb shell am start -n com.liquidgboard.installer/.MainActivity >> results/$L/installer.txt 2>&1
-              sleep 10
-              adb exec-out screencap -p > results/$L/installer-ui-$L.png
-              adb shell uiautomator dump /sdcard/ui.xml >> results/$L/installer.txt 2>&1
-              adb shell cat /sdcard/ui.xml > results/$L/installer-ui.xml
-              adb shell input tap $((W/2)) $((H*6/10))
-              sleep 6
-              adb exec-out screencap -p > results/$L/installer-after-tap-$L.png
-              adb shell ime list -a -s > results/$L/ime-after.txt
-            fi
-            echo done > results/$L/done.txt
+            bash run.sh ${{ matrix.label }} ${{ matrix.fs }}
       - name: Publish results
         if: always()
         run: |
