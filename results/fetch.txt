@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/configparser.py", line 895, in items
+    d.update(self._sections[section])
+             ~~~~~~~~~~~~~~^^^^^^^^^
+KeyError: 'oriole'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/home/runner/.local/lib/python3.14/site-packages/gpapi/googleplay.py", line 79, in __init__
+    self.deviceBuilder = config.DeviceBuilder(device_codename)
+                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/gpapi/config.py", line 55, in __init__
+    for (key, value) in config.items(device):
+                        ~~~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/configparser.py", line 898, in items
+    raise NoSectionError(section)
+configparser.NoSectionError: No section: 'oriole'
+== files ==
+total 0
+== results/gboard/*.apk
