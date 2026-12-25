@@ -1,0 +1,6 @@
+01-skip: none of skip next
+02-next: none of next skip
+03-anon: none of anonymous continue ok
+04-continue: none of continue got it ok allow
+06-search: none of search search apps
+08-open: none of gboard

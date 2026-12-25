@@ -1,0 +1,30 @@
+12-25 22:37:52.984   484   860 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 22:37:52.984   484   860 D PackageManager: Clear ephemeral installer activity
+12-25 22:37:53.169  4030  6398 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-25 22:37:56.498  1651  2171 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-25 22:37:56.814  1078  1078 D WsuServiceClient: the specified wsu service is not installed.
+12-25 22:37:57.203  4030  6612 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.203  4030  6612 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.platformconfigurator [CONTEXT service_id=340 ]
+12-25 22:37:57.254  4030  6827 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.255  4030  6827 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_account [CONTEXT service_id=340 ]
+12-25 22:37:57.281  4030  6828 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.281  4030  6828 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.location [CONTEXT service_id=340 ]
+12-25 22:37:57.300  4030  6602 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.300  4030  6602 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.ads [CONTEXT service_id=340 ]
+12-25 22:37:57.316  4030  6615 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.316  4030  6615 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.clearcut.public [CONTEXT service_id=340 ]
+12-25 22:37:57.324  4030  6612 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.324  4030  6612 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.autofill [CONTEXT service_id=340 ]
+12-25 22:37:57.335  4030  6614 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.335  4030  6614 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.games [CONTEXT service_id=340 ]
+12-25 22:37:57.337  4030  6832 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-25 22:37:57.338  4030  6832 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.smartdevice [CONTEXT service_id=340 ]
+12-25 22:37:57.343  4030  4199 I Pay     : Wallet install state NOT_INSTALLED [CONTEXT service_id=198 ]
+12-25 22:38:01.735  1651  2180 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-25 22:38:01.791  1651  1651 E A       : onError
+12-25 22:38:01.791  1651  1651 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-25 22:38:01.791  1651  1651 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-25 22:38:01.791  1651  1651 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-25 22:38:01.982   484  1054 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-25 22:38:01.982   484  1054 D PackageManager: Clear ephemeral installer activity
+12-25 22:38:06.472  4030  4030 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
