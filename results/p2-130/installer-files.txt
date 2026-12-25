@@ -1,10 +1,10 @@
 /data/data/com.liquidgboard.installer/cache:
 total 24
-drwxrws--x 3 u0_a174 u0_a174_cache 4096 2026-12-25 19:33 .
-drwx------ 6 u0_a174 u0_a174       4096 2026-12-25 19:32 ..
-drwx--S--- 2 u0_a174 u0_a174_cache 4096 2026-12-25 19:32 resume
+drwxrws--x 3 u0_a174 u0_a174_cache 4096 2026-12-25 20:31 .
+drwx------ 6 u0_a174 u0_a174       4096 2026-12-25 20:30 ..
+drwx--S--- 2 u0_a174 u0_a174_cache 4096 2026-12-25 20:30 resume
 
 /data/data/com.liquidgboard.installer/files:
 total 16
-drwxrwx--x 2 u0_a174 u0_a174 4096 2026-12-25 19:32 .
-drwx------ 6 u0_a174 u0_a174 4096 2026-12-25 19:32 ..
+drwxrwx--x 2 u0_a174 u0_a174 4096 2026-12-25 20:30 .
+drwx------ 6 u0_a174 u0_a174 4096 2026-12-25 20:30 ..
