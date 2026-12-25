@@ -1,0 +1,2 @@
+    versionCode=99078520 minSdk=23 targetSdk=33
+    versionName=12.4.05.482060964-preload-x86_64
