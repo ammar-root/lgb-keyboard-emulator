@@ -1,14 +1,3 @@
-  bash arg: -p
-  bash arg: com.aurora.store
-  bash arg: -c
-  bash arg: android.intent.category.LAUNCHER
-  bash arg: 1
-args: [-p, com.aurora.store, -c, android.intent.category.LAUNCHER, 1]
- arg: "-p"
- arg: "com.aurora.store"
- arg: "-c"
- arg: "android.intent.category.LAUNCHER"
- arg: "1"
-data="com.aurora.store"
-data="android.intent.category.LAUNCHER"
-** No activities found to run, monkey aborted.
+Starting: Intent { cmp=com.aurora.store/.ComposeActivity }
+  mCurrentFocus=Window{1184da8 u0 com.aurora.store/com.aurora.store.ComposeActivity}
+  mFocusedApp=ActivityRecord{ff26011 u0 com.aurora.store/.ComposeActivity} t9}

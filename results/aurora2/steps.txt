@@ -4,3 +4,9 @@
 04-continue: none of continue got it ok allow
 06-search: none of search search apps
 08-open: none of gboard
+01-skip: tap 278,2242 (Skip)
+02-next: none of next skip
+03-anon: tap 541,1667 (Anonymous)
+04-continue: none of continue got it ok allow
+06-search: none of search search apps
+08-open: none of gboard
