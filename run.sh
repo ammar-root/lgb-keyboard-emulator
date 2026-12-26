@@ -22,7 +22,7 @@ for c in kb*.apk; do
  [ -f "$c" ] || continue
  N=$(echo "$c" | sed -n 's/^kb\([0-9][0-9]*\).*/\1/p')
  [ -z "$N" ] && continue
- if [ "$N" -gt "$BEST" ]; then BEST="$N"; NEW="$c"; fi
+ if [ "$N" -ge "$BEST" ]; then BEST="$N"; NEW="$c"; fi
 done
 echo "apk=$NEW version=$BEST" >> "$OUT/env.txt"
 if [ -n "$NEW" ]; then
@@ -120,7 +120,7 @@ open_field
 shot "2-saved-rows.png"
 
 # 3) a Custom Layouts letters page (newline separated rows)
-seed ARABIC GBOARD '    <string name="custom_page_letters_ARABIC">ظطذدزروةءى&#10;شسيبلاتنمك&#10;ضصثقفغعهخح</string>'
+seed ARABIC GBOARD '    <string name="custom_page_letters_ARABIC">ظ ط ذ د ز ر و ة ء ى&#10;ش س ي ب ل ا ت ن م ك&#10;ض ص ث ق ف غ ع ه خ ح</string>'
 open_field
 shot "3-custom-letters.png"
 
