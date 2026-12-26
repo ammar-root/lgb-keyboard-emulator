@@ -25,3 +25,17 @@ Performing Push Install
 Success
     versionCode=34 minSdk=26 targetSdk=35
     versionName=1.7.2
+--- install kb33.apk
+kb33.apk: 1 file pushed, 0 skipped. 175.1 MB/s (24409412 bytes in 0.133s)
+Performing Push Install
+Success
+    versionCode=33 minSdk=26 targetSdk=35
+    versionName=1.7.1
+second=kb34c.apk versionCode=34
+second=kb34c.apk
+--- install kb34c.apk
+kb34c.apk: 1 file pushed, 0 skipped. 300.2 MB/s (24409412 bytes in 0.078s)
+Performing Push Install
+Success
+    versionCode=34 minSdk=26 targetSdk=35
+    versionName=1.7.2
