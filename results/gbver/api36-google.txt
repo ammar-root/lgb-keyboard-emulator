@@ -1,0 +1,9 @@
+label=api36-google
+36
+x86_64
+    versionCode=163542536 minSdk=26 targetSdk=35
+    versionName=15.1.08.726012951-preload-x86_64
+-- paths
+package:/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
+-- sizes
+-rw-r--r-- 1 root root 84453332 2025-08-06 22:12 /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk
