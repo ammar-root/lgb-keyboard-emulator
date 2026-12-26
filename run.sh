@@ -133,3 +133,5 @@ adb shell dumpsys input_method | grep -E 'mCurMethodId|mInputShown' > "$OUT/stat
 adb shell logcat -d | grep -i -E 'iosclone|AndroidRuntime|KSLatency' | tail -60 > "$OUT/logcat.txt" 2>&1
 echo done > "$OUT/done.txt"
 exit 0
+
+# run 36 pass
