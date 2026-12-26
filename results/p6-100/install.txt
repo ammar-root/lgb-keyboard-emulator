@@ -39,3 +39,8 @@ Performing Push Install
 Success
     versionCode=34 minSdk=26 targetSdk=35
     versionName=1.7.2
+kb35b.apk: 1 file pushed, 0 skipped. 240.5 MB/s (17544510 bytes in 0.070s)
+Performing Push Install
+Success
+    versionCode=35 minSdk=26 targetSdk=35
+    versionName=1.7.3
