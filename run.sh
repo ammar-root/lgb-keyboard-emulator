@@ -73,6 +73,11 @@ open_field() {
 
 shot() { adb exec-out screencap -p > "$OUT/$1"; }
 
+# Warm-up: the app writes its own defaults the first time it runs (English), so it is started
+# once, then the seeded settings are written and the input method is restarted onto them.
+open_field
+shot "0-first-launch.png"
+
 seed ARABIC GBOARD ""
 open_field
 shot "1-arabic-gboard.png"
