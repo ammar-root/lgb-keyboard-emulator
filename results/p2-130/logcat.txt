@@ -1,0 +1,27 @@
+12-26 20:10:50.246   901   901 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 20:11:34.801   464   545 W ziparchive: Unable to open '/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ==/base.dm': No such file or directory
+12-26 20:11:34.801   464   545 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ==/base.apk pkg=org.iosclone.keyboard.debug isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ==/oat classLoaderContext=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]}
+12-26 20:11:34.803   437   576 V installd: DexInv: --- BEGIN '/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ==/base.apk' ---
+12-26 20:11:34.803   437   576 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ==/oat/x86_64/base.odex
+12-26 20:11:34.903  3571  3571 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ== --class-loader-context=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-26 20:11:34.909  3571  3571 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ== --class-loader-context=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-26 20:11:39.661  3571  3571 W dex2oat64: Verification of java.util.List org.iosclone.keyboard.gesture.GlideTypingDecoder.features(float[], float[], java.util.Map, float, kotlin.jvm.functions.Function1) took 103.127ms (12819.08 bytecodes/s) (30816B approximate peak alloc)
+12-26 20:11:39.665  3571  3591 W dex2oat64: Verification of org.iosclone.keyboard.gif.GifProvider org.iosclone.keyboard.gif.GifSecrets.provider(android.content.Context, boolean, java.lang.String, java.lang.String, org.iosclone.keyboard.gif.GifFetch, java.lang.String) took 104.049ms (1086.03 bytecodes/s) (3240B approximate peak alloc)
+12-26 20:11:40.064   437   576 V installd: DexInv: --- END '/data/app/~~4qAMDOSQa7IpQCIeGT2Ieg==/org.iosclone.keyboard.debug-yfK3W6kDZI6TJiKMNiKyZQ==/base.apk' (success) ---
+12-26 20:11:40.278   464   545 V BackupManagerService: [UserID:0] restoreAtInstall pkg=org.iosclone.keyboard.debug token=1 restoreSet=0
+12-26 20:11:40.558   464   765 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='org.iosclone.keyboard.debug'}
+12-26 20:11:40.562   984   984 D MediaPlayerList: Name of package changed: org.iosclone.keyboard.debug
+12-26 20:11:41.167  1018  1018 D CarrierSvcBindHelper: onPackageAdded: org.iosclone.keyboard.debug
+12-26 20:11:41.241   464   494 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 3732
+12-26 20:11:41.353   984   984 D MediaPlayerList: Name of package changed: org.iosclone.keyboard.debug
+12-26 20:11:41.448  1018  1018 D ImsResolver: maybeAddedImsService, packageName: org.iosclone.keyboard.debug
+12-26 20:11:41.452  1018  1018 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 20:11:41.456   464  1730 W BackupTransportManager: Package org.iosclone.keyboard.debug enabled setting: 0
+12-26 20:11:41.501  1018  1018 D CarrierSvcBindHelper: onPackageModified: org.iosclone.keyboard.debug
+12-26 20:11:41.504  1018  1018 D ImsResolver: maybeAddedImsService, packageName: org.iosclone.keyboard.debug
+12-26 20:11:53.724  1310  3675 I BlockstoreStorage: Clearing Blockstore Data for package org.iosclone.keyboard.debug [CONTEXT service_id=258 ]
+12-26 20:12:05.303  1729  1729 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [19] apps [time=12, reason=org.iosclone.keyboard.debug is added]
+12-26 20:12:16.621   464  2375 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 4912
+12-26 20:12:16.635  1018  1018 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 20:12:44.361   464   573 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 5516
+12-26 20:12:44.371  1018  1018 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
