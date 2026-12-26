@@ -1,80 +1,80 @@
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7924)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: Caused by: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 68726D2E8D569C2E39F5D6209FDE10E41D262B93109A2E39DD8066CDC7DDDD6F
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at btp.c(PG:81)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at com.google.android.apps.inputmethod.latin.ImeLatinApp.c(PG:1)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at com.google.android.apps.inputmethod.libs.framework.core.AppBase.onCreate(PG:253)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at btg.onCreate(PG:2)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1277)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6811)
-12-26 22:07:02.344  7425  7425 E AndroidRuntime: 	... 9 more
-12-26 22:07:02.372   482  1331 I ActivityManager: Process com.liquidgboard.keyboard (pid 7425) has died: fg  IMPB
-12-26 22:07:02.373   482  1331 W ActivityManager: Scheduling restart of crashed service com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME in 1800000ms for connection
-12-26 22:07:06.144   482   515 I ActivityManager: Start proc 7480:com.liquidgboard.keyboard/u0a174 for service {com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME}
-12-26 22:07:06.183  7480  7480 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/lib/x86_64:/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
-12-26 22:07:06.184  7480  7480 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/lib/x86_64:/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
-12-26 22:07:06.188  7480  7480 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/lib/x86_64:/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
-12-26 22:07:06.194  7480  7480 V GraphicsEnvironment: ANGLE Developer option for 'com.liquidgboard.keyboard' set to: 'default'
-12-26 22:07:06.194  7480  7480 V GraphicsEnvironment: ANGLE GameManagerService for com.liquidgboard.keyboard: false
-12-26 22:07:06.200   482  1331 W ActivityManager: Receiver with filter android.content.IntentFilter@f05426c already registered for pid 7480, callerPackage is com.liquidgboard.keyboard
-12-26 22:07:06.337  7480  7480 D AndroidRuntime: Shutting down VM
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: FATAL EXCEPTION: main
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: Process: com.liquidgboard.keyboard, PID: 7480
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: java.lang.RuntimeException: Unable to create application com.google.android.apps.inputmethod.latin.ImeLatinApp: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 68726D2E8D569C2E39F5D6209FDE10E41D262B93109A2E39DD8066CDC7DDDD6F
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6816)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7924)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: Caused by: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 68726D2E8D569C2E39F5D6209FDE10E41D262B93109A2E39DD8066CDC7DDDD6F
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at btp.c(PG:81)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at com.google.android.apps.inputmethod.latin.ImeLatinApp.c(PG:1)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at com.google.android.apps.inputmethod.libs.framework.core.AppBase.onCreate(PG:253)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at btg.onCreate(PG:2)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1277)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6811)
-12-26 22:07:06.337  7480  7480 E AndroidRuntime: 	... 9 more
-12-26 22:07:06.349   482  1371 I ActivityManager: Process com.liquidgboard.keyboard (pid 7480) has died: fg  IMPB
-12-26 22:07:06.349   482  1371 W ActivityManager: Scheduling restart of crashed service com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME in 1000ms for connection
-12-26 22:07:07.357   482   515 I ActivityManager: Start proc 7508:com.liquidgboard.keyboard/u0a174 for service {com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME}
-12-26 22:07:07.402  7508  7508 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/lib/x86_64:/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
-12-26 22:07:07.403  7508  7508 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/lib/x86_64:/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
-12-26 22:07:07.410  7508  7508 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/lib/x86_64:/data/app/~~qwaHsbfaMYkzXeLguaoEuA==/com.liquidgboard.keyboard-2UlrtZUJnr7OfoYsau2SYQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
-12-26 22:07:07.413  7508  7508 V GraphicsEnvironment: ANGLE Developer option for 'com.liquidgboard.keyboard' set to: 'default'
-12-26 22:07:07.414  7508  7508 V GraphicsEnvironment: ANGLE GameManagerService for com.liquidgboard.keyboard: false
-12-26 22:07:07.447   482  1371 W ActivityManager: Receiver with filter android.content.IntentFilter@c835f5d already registered for pid 7508, callerPackage is com.liquidgboard.keyboard
-12-26 22:07:07.563  7508  7508 D AndroidRuntime: Shutting down VM
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: FATAL EXCEPTION: main
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: Process: com.liquidgboard.keyboard, PID: 7508
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: java.lang.RuntimeException: Unable to create application com.google.android.apps.inputmethod.latin.ImeLatinApp: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 68726D2E8D569C2E39F5D6209FDE10E41D262B93109A2E39DD8066CDC7DDDD6F
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6816)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7924)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: Caused by: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 68726D2E8D569C2E39F5D6209FDE10E41D262B93109A2E39DD8066CDC7DDDD6F
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at btp.c(PG:81)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at com.google.android.apps.inputmethod.latin.ImeLatinApp.c(PG:1)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at com.google.android.apps.inputmethod.libs.framework.core.AppBase.onCreate(PG:253)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at btg.onCreate(PG:2)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1277)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6811)
-12-26 22:07:07.563  7508  7508 E AndroidRuntime: 	... 9 more
-12-26 22:07:07.605   482   864 I ActivityManager: Process com.liquidgboard.keyboard (pid 7508) has died: fg  IMPB
-12-26 22:07:07.605   482   864 W ActivityManager: Scheduling restart of crashed service com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME in 1800000ms for connection
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7924)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: Caused by: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 0642CFE7753F8C52495D844A90A0286032C1C72D050D0F2BBD29AA8261E5DDD3
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at btp.c(PG:81)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at com.google.android.apps.inputmethod.latin.ImeLatinApp.c(PG:1)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at com.google.android.apps.inputmethod.libs.framework.core.AppBase.onCreate(PG:253)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at btg.onCreate(PG:2)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1277)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6811)
+12-26 23:23:47.568  7168  7168 E AndroidRuntime: 	... 9 more
+12-26 23:23:47.585   480  1165 I ActivityManager: Process com.liquidgboard.keyboard (pid 7168) has died: fg  IMPB
+12-26 23:23:47.586   480  1165 W ActivityManager: Scheduling restart of crashed service com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME in 1000ms for connection
+12-26 23:23:48.598   480   535 I ActivityManager: Start proc 7197:com.liquidgboard.keyboard/u0a174 for service {com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME}
+12-26 23:23:48.648  7197  7197 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/lib/x86_64:/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
+12-26 23:23:48.649  7197  7197 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/lib/x86_64:/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
+12-26 23:23:48.650  7197  7197 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/lib/x86_64:/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
+12-26 23:23:48.656  7197  7197 V GraphicsEnvironment: ANGLE Developer option for 'com.liquidgboard.keyboard' set to: 'default'
+12-26 23:23:48.657  7197  7197 V GraphicsEnvironment: ANGLE GameManagerService for com.liquidgboard.keyboard: false
+12-26 23:23:48.663   480  1165 W ActivityManager: Receiver with filter android.content.IntentFilter@e6f4638 already registered for pid 7197, callerPackage is com.liquidgboard.keyboard
+12-26 23:23:48.963  7197  7197 D AndroidRuntime: Shutting down VM
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: FATAL EXCEPTION: main
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: Process: com.liquidgboard.keyboard, PID: 7197
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: java.lang.RuntimeException: Unable to create application com.google.android.apps.inputmethod.latin.ImeLatinApp: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 0642CFE7753F8C52495D844A90A0286032C1C72D050D0F2BBD29AA8261E5DDD3
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6816)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7924)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: Caused by: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 0642CFE7753F8C52495D844A90A0286032C1C72D050D0F2BBD29AA8261E5DDD3
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at btp.c(PG:81)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at com.google.android.apps.inputmethod.latin.ImeLatinApp.c(PG:1)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at com.google.android.apps.inputmethod.libs.framework.core.AppBase.onCreate(PG:253)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at btg.onCreate(PG:2)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1277)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6811)
+12-26 23:23:48.963  7197  7197 E AndroidRuntime: 	... 9 more
+12-26 23:23:48.979   480  1474 I ActivityManager: Process com.liquidgboard.keyboard (pid 7197) has died: fg  IMPB
+12-26 23:23:48.983   480  1474 W ActivityManager: Scheduling restart of crashed service com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME in 1800000ms for connection
+12-26 23:23:52.527   480   535 I ActivityManager: Start proc 7255:com.liquidgboard.keyboard/u0a174 for service {com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME}
+12-26 23:23:52.616  7255  7255 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/lib/x86_64:/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
+12-26 23:23:52.620  7255  7255 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/lib/x86_64:/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
+12-26 23:23:52.621  7255  7255 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/lib/x86_64:/data/app/~~AzHFm1-BRQ841P5SCjX78Q==/com.liquidgboard.keyboard-nSjcG3lGagxujGO1RDgraA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.liquidgboard.keyboard
+12-26 23:23:52.633  7255  7255 V GraphicsEnvironment: ANGLE Developer option for 'com.liquidgboard.keyboard' set to: 'default'
+12-26 23:23:52.633  7255  7255 V GraphicsEnvironment: ANGLE GameManagerService for com.liquidgboard.keyboard: false
+12-26 23:23:52.656   480  2447 W ActivityManager: Receiver with filter android.content.IntentFilter@900788 already registered for pid 7255, callerPackage is com.liquidgboard.keyboard
+12-26 23:23:52.771  7255  7255 D AndroidRuntime: Shutting down VM
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: FATAL EXCEPTION: main
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: Process: com.liquidgboard.keyboard, PID: 7255
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: java.lang.RuntimeException: Unable to create application com.google.android.apps.inputmethod.latin.ImeLatinApp: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 0642CFE7753F8C52495D844A90A0286032C1C72D050D0F2BBD29AA8261E5DDD3
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6816)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2133)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:288)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:7924)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:936)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: Caused by: java.lang.IllegalStateException: APK is signed by unrecognized certificates: 0642CFE7753F8C52495D844A90A0286032C1C72D050D0F2BBD29AA8261E5DDD3
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at btp.c(PG:81)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at com.google.android.apps.inputmethod.latin.ImeLatinApp.c(PG:1)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at com.google.android.apps.inputmethod.libs.framework.core.AppBase.onCreate(PG:253)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at btg.onCreate(PG:2)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1277)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6811)
+12-26 23:23:52.771  7255  7255 E AndroidRuntime: 	... 9 more
+12-26 23:23:52.798   480  2447 I ActivityManager: Process com.liquidgboard.keyboard (pid 7255) has died: fg  IMPB
+12-26 23:23:52.798   480  2447 W ActivityManager: Scheduling restart of crashed service com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME in 1000ms for connection
+12-26 23:23:52.805   480   533 W ActivityManager: Rescheduling restart of crashed service com.liquidgboard.keyboard/com.android.inputmethod.latin.LatinIME in 9993ms for mem-pressure-event
