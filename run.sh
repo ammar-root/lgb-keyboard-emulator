@@ -84,10 +84,18 @@ open_field
 shot "3-33-saved-rows.png"
 
 # build 34 (the fixes) on the same device: whatever kb*.apk is not the first one
-SECOND=""
-for c in kb34b.apk kb34.apk $(ls -1 kb*.apk 2>/dev/null); do
- if [ -f "$c" ] && [ "$c" != "kb33.apk" ]; then SECOND="$c"; break; fi
+# Pick the APK with the highest versionCode, whatever it is called: GitHub's upload page
+# renames a file that already exists, so names cannot be trusted.
+AAPT=$(ls -d "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | sort -V | tail -1)
+SECOND=""; BEST=0
+for c in kb*.apk; do
+ [ -f "$c" ] || continue
+ [ "$c" = "kb33.apk" ] && continue
+ V=$("$AAPT" dump badging "$c" 2>/dev/null | head -1 | sed -n "s/.*versionCode='\([0-9]*\)'.*/\1/p")
+ [ -z "$V" ] && V=0
+ if [ "$V" -gt "$BEST" ]; then BEST=$V; SECOND=$c; fi
 done
+echo "second=$SECOND versionCode=$BEST" >> "$OUT/install.txt"
 echo "second=$SECOND" >> "$OUT/install.txt"
 install_apk "$SECOND"
 seed ARABIC GBOARD ""
