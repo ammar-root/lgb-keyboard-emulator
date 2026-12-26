@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="enabled_languages">ARABIC</string>
+    <string name="active_language">ARABIC</string>
+    <string name="appearance_arabic_layout">GBOARD</string>
+    <boolean name="keyboard_language_set_up" value="true" />
+    <boolean name="dict_restored" value="true" />
+    <string name="setup_v160">upgrade</string>
+
+</map>
