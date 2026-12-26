@@ -51,7 +51,30 @@ EOF
  adb shell "chown $U:$U $PREFS; chmod 660 $PREFS; restorecon $PREFS" > /dev/null 2>&1
 }
 
+dismiss_dialogs() { # ANR dialogs ("isn't responding") cover the keyboard in screenshots
+ adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1
+ adb shell cat /sdcard/ui.xml > /tmp/ui.xml 2>/dev/null
+ C=$(python3 - /tmp/ui.xml <<'PY2'
+import re,sys
+try: x=open(sys.argv[1],encoding='utf-8',errors='ignore').read()
+except Exception: sys.exit(0)
+if "isn't responding" not in x and "responding" not in x: sys.exit(0)
+for m in re.finditer(r'<node[^>]*>', x):
+    t=m.group(0)
+    if 'Close app' in t or 'Wait' in t:
+        b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', t)
+        if b:
+            a,c,d,e=map(int,b.groups()); print((a+d)//2,(c+e)//2); break
+PY2
+ )
+ if [ -n "$C" ]; then set -- $C; adb shell input tap "$1" "$2" > /dev/null 2>&1; sleep 2; fi
+}
+
 open_field() {
+ adb shell settings put global window_animation_scale 0 > /dev/null 2>&1
+ adb shell settings put global transition_animation_scale 0 > /dev/null 2>&1
+ adb shell settings put global animator_duration_scale 0 > /dev/null 2>&1
+ adb shell am force-stop com.google.android.apps.nexuslauncher > /dev/null 2>&1
  adb shell ime disable "$IME" > /dev/null 2>&1
  adb shell am force-stop $PKG > /dev/null 2>&1
  P=$(adb shell pidof $PKG | tr -d '\r')
@@ -64,8 +87,16 @@ open_field() {
  for try in 1 2 3; do
    adb shell am start -n com.android.settings/.Settings > /dev/null 2>&1
    sleep 5
+   dismiss_dialogs
    adb shell input tap $((W/2)) $((H*27/100)) > /dev/null 2>&1
    sleep 5
+   dismiss_dialogs
+   adb shell dumpsys input_method | grep -q 'mInputShown=true' && break
+   adb shell am start -a android.intent.action.SENDTO -d sms:100 > /dev/null 2>&1
+   sleep 6
+   adb shell input tap $((W/2)) $((H*72/100)) > /dev/null 2>&1
+   sleep 5
+   dismiss_dialogs
    adb shell dumpsys input_method | grep -q 'mInputShown=true' && break
    sleep 3
  done
