@@ -1,40 +1,40 @@
-12-26 21:29:58.245  1787  2379 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:29:58.382  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:29:58.714  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:29:58.847  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:29:59.277  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:00.596  1085  5758 E bwfc    : Phenotype API error. Event # edax@c136b2fd, EventCode: 4 [CONTEXT service_id=51 ]
-12-26 21:30:00.824  1787  2410 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:00.889   489  2565 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
-12-26 21:30:01.066  1787  2410 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:01.127  1787  2413 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:03.480  6091  6133 E bwfc    : Phenotype API error. Event # edax@c87a08bb, EventCode: 5 [CONTEXT service_id=51 ]
-12-26 21:30:13.266  6091  6794 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.client_error_logging [CONTEXT service_id=204 ]
-12-26 21:30:13.266  6091  6794 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.client_error_logging
-12-26 21:30:17.106  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:17.382  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:17.513  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:17.692  6091  6131 E bwfc    : Phenotype API error. Event # edax@a66ae281, EventCode: 5 [CONTEXT service_id=51 ]
-12-26 21:30:17.976  1787  1787 E A       : onError
-12-26 21:30:17.976  1787  1787 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
-12-26 21:30:17.976  1787  1787 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
-12-26 21:30:17.976  1787  1787 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
-12-26 21:30:17.977  1787  2440 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
-12-26 21:30:18.200  6091  6861 I PTCommittedOperation: Receive new configuration for com.google.android.client_error_logging
-12-26 21:30:18.639  6181  6842 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.client_error_logging [CONTEXT service_id=340 ]
-12-26 21:30:20.934   287  2437 W resolv  : SSL_connect ssl error =5, mark 0xf0065: Connection refused
-12-26 21:30:22.843  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:23.071  1787  2409 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:23.178  6091  6129 E bwfc    : Phenotype API error. Event # edax@5d106f66, EventCode: 5 [CONTEXT service_id=51 ]
-12-26 21:30:23.498  1787  2379 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:27.297  1787  2413 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:27.443  1787  2413 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:27.548  1787  2413 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:33.698   489   489 E PermissionControllerManager: Error updating user_sensitive flags for uid 10162
-12-26 21:30:41.407  1787  2379 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-26 21:30:51.807  1550  1550 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.aurora.store fieldId=-1 fieldName=null extras=null}, false)
-12-26 21:30:55.937   489  1048 D CoreBackPreview: Window{397b3cb u0 com.aurora.store/com.aurora.store.ComposeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9270562, mPriority=0}
-12-26 21:31:22.687  1787  1787 E A       : onError
-12-26 21:31:22.687  1787  1787 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
-12-26 21:31:22.687  1787  1787 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
-12-26 21:31:22.687  1787  1787 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-26 22:00:37.531   149   157 E keystore2:     3: Error::Rc(ResponseCode(4))
+12-26 22:00:37.981  6534  6588 E bwfc    : Phenotype API error. Event # edax@2dd8ae4b, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 22:00:38.001  1692  2141 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-26 22:00:38.303  6534  6582 E bwfc    : Phenotype API error. Event # edax@49df1324, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 22:00:38.369  1692  2141 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-26 22:00:38.541  1692  2141 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-26 22:00:38.621  6534  6584 E bwfc    : Phenotype API error. Event # edax@cf54758e, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 22:00:38.629  6534  6584 E bwfc    : Phenotype API error. Event # edax@ebbd33a9, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 22:00:38.642  1692  2141 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-26 22:00:38.693  6534  6584 E bwfc    : Phenotype API error. Event # edax@52dfecd5, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 22:00:39.227  6534  6584 E bwfc    : Phenotype API error. Event # edax@dfc249b9, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 22:00:39.539  6714  6780 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.client_error_logging [CONTEXT service_id=340 ]
+12-26 22:00:39.541  6534  6695 I PTCommittedOperation: Receive new configuration for com.google.android.client_error_logging
+12-26 22:00:39.716  1585  2042 I AiAiEcho: Settings cha with uri: content://settings/secure/send_action_app_error
+12-26 22:00:40.842   116   116 E prng_seeder:     Try again (os error 11))
+12-26 22:00:41.013     0     0 W         : Try again (os error 11))
+12-26 22:00:41.145   483   678 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+12-26 22:00:43.770  6534  6582 E bwfc    : Phenotype API error. Event # edax@ec0f00d1, EventCode: 5 [CONTEXT service_id=51 ]
+12-26 22:00:48.712  1692  2142 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-26 22:00:48.884  1692  2139 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-26 22:00:50.609   284  7260 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:00:50.609   284  7259 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:00:50.616   284  7263 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:00:50.617   284  7264 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:00:59.689  1692  1692 E A       : onError
+12-26 22:00:59.689  1692  1692 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-26 22:00:59.689  1692  1692 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-26 22:00:59.689  1692  1692 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-26 22:00:59.708  1692  2143 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-26 22:01:04.752   483   483 E PermissionControllerManager: Error updating user_sensitive flags for uid 10160
+12-26 22:01:38.463  1475  1475 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.aurora.store fieldId=-1 fieldName=null extras=null}, false)
+12-26 22:01:42.513   483  1058 D CoreBackPreview: Window{1371a27 u0 com.aurora.store/com.aurora.store.ComposeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d9f0b9c, mPriority=0}
+12-26 22:01:54.701   284  7716 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:01:54.702   284  7715 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:01:54.708   284  7718 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:01:54.710   284  7720 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-26 22:02:04.473  1692  1692 E A       : onError
+12-26 22:02:04.473  1692  1692 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-26 22:02:04.473  1692  1692 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-26 22:02:04.473  1692  1692 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
