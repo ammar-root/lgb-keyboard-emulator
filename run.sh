@@ -109,21 +109,25 @@ shot() { adb exec-out screencap -p > "$OUT/$1"; }
 open_field
 shot "0-first-launch.png"
 
+# 1) the Gboard preset, no saved rows and no custom page
 seed ARABIC GBOARD ""
 open_field
-shot "1-arabic-gboard.png"
-for i in 1 2 3; do adb shell input tap $(( W*(i+2)/10 )) $(( H*79/100 )) > /dev/null 2>&1; sleep 1; done
-sleep 3
-shot "2-arabic-typed.png"
-adb shell cat $PREFS > "$OUT/prefs-1.xml" 2>&1
+shot "1-preset-gboard.png"
 
+# 2) the same letters saved by the Layout Editor
 seed ARABIC GBOARD '    <string name="layout_rows_ARABIC">ضصثقفغعهخح|شسيبلاتنمك|ظطذدزروةءى</string>'
 open_field
-shot "3-saved-rows.png"
+shot "2-saved-rows.png"
 
+# 3) a Custom Layouts letters page (newline separated rows)
+seed ARABIC GBOARD '    <string name="custom_page_letters_ARABIC">ضصثقفغعهخح&#10;شسيبلاتنمك&#10;ظطذدزروةءى</string>'
+open_field
+shot "3-custom-letters.png"
+
+# 4) the iOS preset, for comparison with the rows he knows
 seed ARABIC IOS ""
 open_field
-shot "4-arabic-ios.png"
+shot "4-preset-ios.png"
 
 adb shell dumpsys input_method | grep -E 'mCurMethodId|mInputShown' > "$OUT/state.txt" 2>&1
 adb shell logcat -d | grep -i -E 'iosclone|AndroidRuntime|KSLatency' | tail -60 > "$OUT/logcat.txt" 2>&1
