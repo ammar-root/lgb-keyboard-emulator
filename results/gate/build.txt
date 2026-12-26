@@ -1,5 +1,5 @@
 base: pulled from the emulator (/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk)
-/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 115.2 MB/s (88672959 bytes in 0.734s)
+/product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk: 1 file pulled, 0 skipped. 183.3 MB/s (88672959 bytes in 0.461s)
 [0] finding Gboard's internals by fingerprint, one code file at a time
   · drag
   · key
@@ -27,9 +27,9 @@ LiquidGboard helper -> classes5.dex (429 KB)
   (settings: Gboard's header preference changed, entry skipped; open LiquidGboard settings from its icon)
 patches applied
 base patched: 84 MB
-split set written to work/out in 202797 ms
+split set written to work/out in 305195 ms
 total 86616
--rw-r--r-- 1 runner runner 88693112 Dec 26 21:13 base.apk
+-rw-r--r-- 1 runner runner 88693112 Dec 26 21:30 base.apk
     6416  Stored     6416   0% 1981-01-01 01:01 fb2fa5af  lib/x86_64/libexpressive_concepts_model_less_predictor_jni_native.so
     6416  Stored     6416   0% 1981-01-01 01:01 e854f3b3  lib/x86_64/libgrammar-checker_jni.so
 50736296  Stored 50736296   0% 1981-01-01 01:01 360dd560  lib/x86_64/libintegrated_shared_object.so
@@ -45,9 +45,9 @@ WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers i
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
 total 87320
--rw-r--r-- 1 runner runner 88701709 Dec 26 21:13 base.apk
--rw-r--r-- 1 runner runner   710011 Dec 26 21:13 base.apk.idsig
-work/signed/base.apk: 1 file pushed, 0 skipped. 278.0 MB/s (88701709 bytes in 0.304s)
+-rw-r--r-- 1 runner runner 88701709 Dec 26 21:30 base.apk
+-rw-r--r-- 1 runner runner   710010 Dec 26 21:30 base.apk.idsig
+work/signed/base.apk: 1 file pushed, 0 skipped. 342.7 MB/s (88701709 bytes in 0.247s)
 Performing Push Install
 Success
 ime visible after 4s
