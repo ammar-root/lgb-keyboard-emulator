@@ -115,12 +115,12 @@ open_field
 shot "1-preset-gboard.png"
 
 # 2) the same letters saved by the Layout Editor
-seed ARABIC GBOARD '    <string name="layout_rows_ARABIC">ضصثقفغعهخح|شسيبلاتنمك|ظطذدزروةءى</string>'
+seed ARABIC GBOARD '    <string name="layout_rows_ARABIC">ضصثقفغعهخحجد|شسيبلاتنمكط|ذئءؤرىةوزظ</string>'
 open_field
 shot "2-saved-rows.png"
 
 # 3) a Custom Layouts letters page (newline separated rows)
-seed ARABIC GBOARD '    <string name="custom_page_letters_ARABIC">ضصثقفغعهخح&#10;شسيبلاتنمك&#10;ظطذدزروةءى</string>'
+seed ARABIC GBOARD '    <string name="custom_page_letters_ARABIC">ظطذدزروةءى&#10;شسيبلاتنمك&#10;ضصثقفغعهخح</string>'
 open_field
 shot "3-custom-letters.png"
 
