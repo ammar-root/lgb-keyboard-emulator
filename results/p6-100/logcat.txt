@@ -1,60 +1,60 @@
-12-26 21:22:14.936   484   734 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='org.iosclone.keyboard.debug'}
-12-26 21:22:15.192   948   948 D MediaPlayerList: Name of package changed: org.iosclone.keyboard.debug
-12-26 21:22:15.209   484  1614 W BackupTransportManager: Package org.iosclone.keyboard.debug enabled setting: 0
-12-26 21:22:15.386   484  1910 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 3687
-12-26 21:22:15.775   977   977 D CarrierSvcBindHelper: onPackageAdded: org.iosclone.keyboard.debug
-12-26 21:22:15.811   484   808 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 3722
-12-26 21:22:15.870   977   977 D CarrierSvcBindHelper: onPackageModified: org.iosclone.keyboard.debug
-12-26 21:22:15.871   977   977 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
-12-26 21:22:16.022   977   977 D ImsResolver: maybeAddedImsService, packageName: org.iosclone.keyboard.debug
-12-26 21:22:16.456   977   977 D ImsResolver: maybeAddedImsService, packageName: org.iosclone.keyboard.debug
-12-26 21:22:16.764   977   977 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
-12-26 21:22:18.588   484   517 I ActivityManager: Start proc 3856:org.iosclone.keyboard.debug/u0a174 for service {org.iosclone.keyboard.debug/org.iosclone.keyboard.service.IOSInputMethodService}
-12-26 21:22:19.055  3856  3856 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:22:19.057  3856  3856 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:22:19.065  3856  3856 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:22:19.198  3856  3856 V GraphicsEnvironment: ANGLE Developer option for 'org.iosclone.keyboard.debug' set to: 'default'
-12-26 21:22:19.198  3856  3856 V GraphicsEnvironment: ANGLE GameManagerService for org.iosclone.keyboard.debug: false
-12-26 21:22:21.615   484  1910 E JobScheduler.JobStatus: App org.iosclone.keyboard.debug became active but still in NEVER bucket
-12-26 21:22:21.903   484  1921 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.118 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-26 21:22:21.903   484  1921 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.118 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-26 21:22:23.647  1294  4038 I BlockstoreStorage: Clearing Blockstore Data for package org.iosclone.keyboard.debug [CONTEXT service_id=258 ]
-12-26 21:22:25.605  1544  1544 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [19] apps [time=82, reason=org.iosclone.keyboard.debug is added]
-12-26 21:22:27.201   484  1237 E ClipboardService: Denying clipboard access to org.iosclone.keyboard.debug, application is not in focus nor is it a system service for user 0
-12-26 21:22:27.907   484  2041 E ClipboardService: Denying clipboard access to org.iosclone.keyboard.debug, application is not in focus nor is it a system service for user 0
-12-26 21:22:28.030  3856  4264 D ProfileInstaller: Installing profile for org.iosclone.keyboard.debug
-12-26 21:22:42.232   484  1919 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 4710
-12-26 21:22:42.253   484  1919 I ActivityManager: Killing 3856:org.iosclone.keyboard.debug/u0a174 (adj 900): stop org.iosclone.keyboard.debug due to from pid 4710
-12-26 21:22:42.530   484   749 V ActivityManager: Got obituary of 3856:org.iosclone.keyboard.debug
-12-26 21:22:43.296   484  1919 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 4782
-12-26 21:22:43.430   977   977 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
-12-26 21:22:43.478   977   977 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
-12-26 21:22:45.710   484   517 I ActivityManager: Start proc 4913:org.iosclone.keyboard.debug/u0a174 for service {org.iosclone.keyboard.debug/org.iosclone.keyboard.service.IOSInputMethodService}
-12-26 21:22:46.346  4913  4913 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:22:46.347  4913  4913 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:22:46.396  4913  4913 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:22:46.881  4913  4913 V GraphicsEnvironment: ANGLE Developer option for 'org.iosclone.keyboard.debug' set to: 'default'
-12-26 21:22:46.885  4913  4913 V GraphicsEnvironment: ANGLE GameManagerService for org.iosclone.keyboard.debug: false
-12-26 21:22:49.265   484  1918 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.118 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-26 21:22:49.265   484  1918 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.118 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-26 21:22:53.615   484  1040 D CoreBackPreview: Window{c8b5689 u0 org.iosclone.keyboard.debug}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a5dbd9a, mPriority=0}
-12-26 21:22:54.644  4913  5193 D ProfileInstaller: Skipping profile installation for org.iosclone.keyboard.debug
-12-26 21:22:57.706   484  1647 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 5385
-12-26 21:22:57.711   484  1647 I ActivityManager: Killing 4913:org.iosclone.keyboard.debug/u0a174 (adj 100): stop org.iosclone.keyboard.debug due to from pid 5385
-12-26 21:22:57.754   484  1919 I WindowManager: WIN DEATH: Window{c8b5689 u0 org.iosclone.keyboard.debug}
-12-26 21:22:57.786   484  1919 W InputManager-JNI: Input channel object 'c8b5689 org.iosclone.keyboard.debug (client)' was disposed without first being removed with the input manager!
-12-26 21:22:58.071   484  1629 V ActivityManager: Got obituary of 4913:org.iosclone.keyboard.debug
-12-26 21:22:58.078   977   977 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
-12-26 21:22:58.293   484  1629 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 5407
-12-26 21:22:58.296   977   977 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
-12-26 21:23:00.664   484   517 I ActivityManager: Start proc 5497:org.iosclone.keyboard.debug/u0a174 for service {org.iosclone.keyboard.debug/org.iosclone.keyboard.service.IOSInputMethodService}
-12-26 21:23:01.023  5497  5497 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:23:01.024  5497  5497 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:23:01.029  5497  5497 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/lib/x86_64:/data/app/~~UrXmj-RtaVtGWEbZTmjMgQ==/org.iosclone.keyboard.debug-COhEBxWq3oZ5Mo3ctw-V3Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-26 21:23:01.044  5497  5497 V GraphicsEnvironment: ANGLE Developer option for 'org.iosclone.keyboard.debug' set to: 'default'
-12-26 21:23:01.045  5497  5497 V GraphicsEnvironment: ANGLE GameManagerService for org.iosclone.keyboard.debug: false
-12-26 21:23:03.016   484   821 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.118 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-26 21:23:03.016   484   821 W ActivityTaskManager: Current config: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h842dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 128 - 1080, 2337) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.118 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-26 21:23:08.453  5497  5816 D ProfileInstaller: Skipping profile installation for org.iosclone.keyboard.debug
-12-26 21:23:08.950   484   834 D CoreBackPreview: Window{afac16d u0 org.iosclone.keyboard.debug}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@65e55ee, mPriority=0}
-12-26 21:23:09.593   484  1114 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@efce7c7, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-26 21:29:27.055   468   542 I PackageDexOptimizer: Running dexopt (dexoptNeeded=1) on: /data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw==/base.apk pkg=org.iosclone.keyboard.debug isa=x86_64 dexoptFlags=boot_complete,profile_guided,public,enable_hidden_api_checks targetFilter=speed-profile oatDir=/data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw==/oat classLoaderContext=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]}
+12-26 21:29:27.066   434   580 V installd: DexInv: --- BEGIN '/data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw==/base.apk' ---
+12-26 21:29:27.066   434   580 V installd: Running /apex/com.android.art/bin/dex2oat64 in=base.apk out=/data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw==/oat/x86_64/base.odex
+12-26 21:29:27.230  3525  3525 W dex2oat64: /apex/com.android.art/bin/dex2oat64 --zip-fd=8 --zip-location=base.apk --oat-fd=9 --oat-location=/data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw==/oat/x86_64/base.odex --input-vdex-fd=-1 --output-vdex-fd=10 --swap-fd=11 --classpath-dir=/data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw== --class-loader-context=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --compact-dex-level=none --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:35 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m
+12-26 21:29:27.230  3525  3525 I dex2oat64: /apex/com.android.art/bin/dex2oat64 --input-vdex-fd=-1 --output-vdex-fd=10 --classpath-dir=/data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw== --class-loader-context=PCL[]{PCL[/system_ext/framework/androidx.window.extensions.jar]#PCL[/system_ext/framework/androidx.window.sidecar.jar]} --compact-dex-level=none --compiler-filter=speed-profile --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info
+12-26 21:29:35.179   434   580 V installd: DexInv: --- END '/data/app/~~omemDYDAJEOqOWRQjOyerg==/org.iosclone.keyboard.debug-uqwyvczWgmTiQAvKm9K4uw==/base.apk' (success) ---
+12-26 21:29:36.038   468   542 V BackupManagerService: [UserID:0] restoreAtInstall pkg=org.iosclone.keyboard.debug token=1 restoreSet=0
+12-26 21:29:37.048   468   771 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='org.iosclone.keyboard.debug'}
+12-26 21:29:37.098   997   997 D MediaPlayerList: Name of package changed: org.iosclone.keyboard.debug
+12-26 21:29:37.236   997   997 D MediaPlayerList: Name of package changed: org.iosclone.keyboard.debug
+12-26 21:29:37.323  1026  1026 D CarrierSvcBindHelper: onPackageAdded: org.iosclone.keyboard.debug
+12-26 21:29:37.366   468  1155 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 3862
+12-26 21:29:37.388  1026  1026 D CarrierSvcBindHelper: onPackageModified: org.iosclone.keyboard.debug
+12-26 21:29:37.479  1026  1026 D ImsResolver: maybeAddedImsService, packageName: org.iosclone.keyboard.debug
+12-26 21:29:37.523   468  1760 W BackupTransportManager: Package org.iosclone.keyboard.debug enabled setting: 0
+12-26 21:29:37.528  1026  1026 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 21:29:37.529  1026  1026 D ImsResolver: maybeAddedImsService, packageName: org.iosclone.keyboard.debug
+12-26 21:29:51.714  1313  4247 I BlockstoreStorage: Clearing Blockstore Data for package org.iosclone.keyboard.debug [CONTEXT service_id=258 ]
+12-26 21:30:07.251  1755  1755 I AiAiEcho: EchoSearch: AppFetcherImpl is initialized with [19] apps [time=135, reason=org.iosclone.keyboard.debug is added]
+12-26 21:30:24.775   468   847 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 5405
+12-26 21:30:24.790  1026  1026 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 21:30:24.981   468   847 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 5426
+12-26 21:30:24.984  1026  1026 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 21:30:51.879  4868  4868 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:30:52.513  5881  5881 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:30:58.321  5945  5945 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:30:59.116  5985  5985 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:00.988  6013  6013 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:01.374  6030  6030 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:01.760  6053  6053 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:01.931  6074  6074 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:02.135  6091  6091 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:02.835  6111  6111 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:03.189  6129  6129 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:03.381  6147  6147 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:03.524  6177  6177 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:03.838  6196  6196 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:04.002  6217  6217 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:04.122  6237  6237 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:04.257  6255  6255 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:04.480  6272  6272 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:16.366  6538  6538 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:16.474  6558  6558 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:16.696  6576  6576 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:16.776  6601  6601 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:21.978   468  2100 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 6871
+12-26 21:31:21.999  1026  1026 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 21:31:22.353   468  1839 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 6929
+12-26 21:31:22.359  1026  1026 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 21:31:51.134  7349  7349 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:31:51.396  7368  7368 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:32:06.938   468  1449 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 7497
+12-26 21:32:06.962  1026  1026 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 21:32:07.008  7481  7481 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:32:07.264   468  2250 I ActivityManager: Force stopping org.iosclone.keyboard.debug appid=10174 user=0: from pid 7525
+12-26 21:32:07.269  1026  1026 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
+12-26 21:32:07.500  7531  7531 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:32:07.561  7549  7549 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:32:07.634  7566  7566 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-26 21:32:07.706  7585  7585 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.

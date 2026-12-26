@@ -1,13 +1,10 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <map>
-    <boolean name="emoji_row_v160" value="true" />
+    <string name="enabled_languages">ARABIC</string>
+    <string name="active_language">ARABIC</string>
+    <string name="appearance_arabic_layout">GBOARD</string>
     <boolean name="keyboard_language_set_up" value="true" />
-    <string name="packs_checked_for">1.7.3</string>
     <boolean name="dict_restored" value="true" />
     <string name="setup_v160">upgrade</string>
-    <string name="appearance_arabic_layout">GBOARD</string>
-    <string name="bar_right_button">clipboard</string>
-    <string name="enabled_languages">ARABIC,QWERTY</string>
-    <string name="active_language">QWERTY</string>
-    <string name="bar_left_button">writing_tools</string>
+
 </map>

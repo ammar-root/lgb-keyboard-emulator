@@ -1,2 +1,2 @@
   mCurMethodId=org.iosclone.keyboard.debug/org.iosclone.keyboard.service.IOSInputMethodService
-  mShowRequested=true mShowExplicitlyRequested=false mShowForced=false mInputShown=true
+  mShowRequested=false mShowExplicitlyRequested=false mShowForced=false mInputShown=false
