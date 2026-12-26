@@ -44,6 +44,14 @@ EOF
 }
 
 open_field() {
+ # The IME process keeps the language it started with, so it is killed outright: disabling the
+ # input method, stopping the package and killing its pid is the only thing that made it re-read
+ # the seeded preferences instead of drawing the English board it already had in memory.
+ adb shell ime disable "$IME" > /dev/null 2>&1
+ adb shell am force-stop $PKG > /dev/null 2>&1
+ P=$(adb shell pidof $PKG | tr -d '\r')
+ [ -n "$P" ] && adb shell kill -9 $P > /dev/null 2>&1
+ sleep 2
  adb shell ime enable "$IME" > /dev/null 2>&1
  adb shell ime set "$IME" > /dev/null 2>&1
  adb shell settings put secure default_input_method "$IME" > /dev/null 2>&1
