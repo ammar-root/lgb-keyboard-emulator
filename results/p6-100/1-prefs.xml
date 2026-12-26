@@ -7,7 +7,7 @@
     <string name="setup_v160">upgrade</string>
     <string name="appearance_arabic_layout">GBOARD</string>
     <string name="bar_right_button">clipboard</string>
-    <string name="enabled_languages">ARABIC</string>
-    <string name="active_language">ARABIC</string>
+    <string name="enabled_languages">ARABIC,QWERTY</string>
+    <string name="active_language">QWERTY</string>
     <string name="bar_left_button">writing_tools</string>
 </map>
