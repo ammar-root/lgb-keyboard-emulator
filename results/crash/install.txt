@@ -1,0 +1,3 @@
+app.apk: 1 file pushed, 0 skipped. 124.2 MB/s (50484339 bytes in 0.388s)
+Performing Push Install
+Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]

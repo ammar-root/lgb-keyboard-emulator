@@ -1,0 +1,97 @@
+12-27 14:19:02.915   483   824 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.liquidgboard.kb/com.google.android.libraries.inputmethod.launcher.LauncherActivity} from uid 2000
+12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:03.281  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:03.281  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:04.510  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:04.510  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.Linux.open(Native Method)
+12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:05.619  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:05.619  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:08.868  1282  3224 W libc    : Access denied finding property "ro.hardware.chipname"
+12-27 14:19:10.181  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:10.181  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:269)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:272)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:10.184  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:194)
+12-27 14:19:10.184  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:261)
+12-27 14:19:10.184  1600  1600 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:563)
+12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:447)
+12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:943)
+12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:81)
+12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-27 14:19:10.186  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
+12-27 14:19:10.186  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
+12-27 14:19:10.188  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.remove(BlockGuardOs.java:365)
+12-27 14:19:10.188  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.remove(ForwardingOs.java:673)
+12-27 14:19:10.273  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:10.273  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:11.634  2716  3252 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:11.649  2716  3252 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:13.173   483  1356 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.liquidgboard.kb} from uid 2000
+12-27 14:19:13.666  1282  3634 W libc    : Access denied finding property "ro.hardware.chipname"
+12-27 14:19:14.309  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:14.310  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:14.405   483   691 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-27 14:19:14.405   483   691 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-27 14:19:14.405   483   691 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:83)
+12-27 14:19:15.310  2716  2796 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:15.310  2716  2796 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:15.705  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:15.705  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:17.673  2716  2796 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:17.673  2716  2796 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:18.563  2716  2796 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:18.564  2716  2796 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
+12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-27 14:19:20.060  2716  4497 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:20.060  2716  4497 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:20.225  2981  3043 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
+12-27 14:19:20.225  2981  3043 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
+12-27 14:19:20.603  2716  3482 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:20.603  2716  3482 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:19:21.327  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-27 14:19:21.327  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
