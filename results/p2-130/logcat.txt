@@ -1,60 +1,60 @@
-12-27 11:29:30.814  1075  1075 D CarrierSvcBindHelper: onHandleForceStop: [org.iosclone.keyboard.debug]
-12-27 11:29:32.973   481   571 I ActivityManager: Start proc 9763:org.iosclone.keyboard.debug/u0a174 for service {org.iosclone.keyboard.debug/org.iosclone.keyboard.service.IOSInputMethodService}
-12-27 11:29:33.021  9763  9763 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~ZpFz_sFz8XWyxb9kXPSgQA==/org.iosclone.keyboard.debug-vtnqhkkDRbqskEVhNKbejw==/lib/x86_64:/data/app/~~ZpFz_sFz8XWyxb9kXPSgQA==/org.iosclone.keyboard.debug-vtnqhkkDRbqskEVhNKbejw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-27 11:29:33.022  9763  9763 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~ZpFz_sFz8XWyxb9kXPSgQA==/org.iosclone.keyboard.debug-vtnqhkkDRbqskEVhNKbejw==/lib/x86_64:/data/app/~~ZpFz_sFz8XWyxb9kXPSgQA==/org.iosclone.keyboard.debug-vtnqhkkDRbqskEVhNKbejw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-27 11:29:33.040  9763  9763 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~ZpFz_sFz8XWyxb9kXPSgQA==/org.iosclone.keyboard.debug-vtnqhkkDRbqskEVhNKbejw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~ZpFz_sFz8XWyxb9kXPSgQA==/org.iosclone.keyboard.debug-vtnqhkkDRbqskEVhNKbejw==/lib/x86_64:/data/app/~~ZpFz_sFz8XWyxb9kXPSgQA==/org.iosclone.keyboard.debug-vtnqhkkDRbqskEVhNKbejw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
-12-27 11:29:33.044  9763  9763 V GraphicsEnvironment: ANGLE Developer option for 'org.iosclone.keyboard.debug' set to: 'default'
-12-27 11:29:33.045  9763  9763 V GraphicsEnvironment: ANGLE GameManagerService for org.iosclone.keyboard.debug: false
-12-27 11:29:33.150   481  1877 E JobScheduler.JobStatus: App org.iosclone.keyboard.debug became active but still in NEVER bucket
-12-27 11:29:33.301   481  1877 W ActivityTaskManager: Current config: {1.3 310mcc260mnc [en_US] ldltr sw411dp w411dp h683dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 1920) mAppBounds=Rect(0, 0 - 1080, 1857) mMaxBounds=Rect(0, 0 - 1080, 1920) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.172 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-27 11:29:33.301   481  1877 W ActivityTaskManager: Current config: {1.3 310mcc260mnc [en_US] ldltr sw411dp w411dp h683dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 1920) mAppBounds=Rect(0, 0 - 1080, 1857) mMaxBounds=Rect(0, 0 - 1080, 1920) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.172 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
-12-27 11:29:38.452  9763  9859 D ProfileInstaller: Skipping profile installation for org.iosclone.keyboard.debug
-12-27 11:29:38.528  9860  9860 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:29:38.532  9860  9860 I AndroidRuntime: Using default boot image
-12-27 11:29:38.532  9860  9860 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:29:38.607  9860  9860 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:29:39.656  9860  9860 D AndroidRuntime: Shutting down VM
-12-27 11:29:45.586  9883  9883 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:29:45.589  9883  9883 I AndroidRuntime: Using default boot image
-12-27 11:29:45.589  9883  9883 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:29:45.660  9883  9883 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:29:46.703  9883  9883 D AndroidRuntime: Shutting down VM
-12-27 11:29:49.261   481  1649 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@6bfb581, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
-12-27 11:29:49.681   481  1649 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@6bfb581, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
-12-27 11:29:58.682  9933  9933 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:29:58.684  9933  9933 I AndroidRuntime: Using default boot image
-12-27 11:29:58.684  9933  9933 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:29:58.755  9933  9933 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:29:59.772  9933  9933 D AndroidRuntime: Shutting down VM
-12-27 11:30:08.734  9964  9964 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:30:08.737  9964  9964 I AndroidRuntime: Using default boot image
-12-27 11:30:08.737  9964  9964 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:30:08.810  9964  9964 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:30:09.834  9964  9964 D AndroidRuntime: Shutting down VM
-12-27 11:30:15.762  9987  9987 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:30:15.764  9987  9987 I AndroidRuntime: Using default boot image
-12-27 11:30:15.764  9987  9987 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:30:15.838  9987  9987 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:30:16.866  9987  9987 D AndroidRuntime: Shutting down VM
-12-27 11:30:18.754   481  2568 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@6bfb581, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
-12-27 11:30:28.827 10029 10029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:30:28.830 10029 10029 I AndroidRuntime: Using default boot image
-12-27 11:30:28.830 10029 10029 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:30:28.927 10029 10029 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:30:29.951 10029 10029 D AndroidRuntime: Shutting down VM
-12-27 11:30:38.894 10061 10061 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:30:38.896 10061 10061 I AndroidRuntime: Using default boot image
-12-27 11:30:38.896 10061 10061 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:30:38.970 10061 10061 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:30:40.002 10061 10061 D AndroidRuntime: Shutting down VM
-12-27 11:30:45.917 10084 10084 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:30:45.920 10084 10084 I AndroidRuntime: Using default boot image
-12-27 11:30:45.920 10084 10084 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:30:45.990 10084 10084 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:30:47.060 10084 10084 D AndroidRuntime: Shutting down VM
-12-27 11:30:50.011   481  2300 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@6bfb581, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
-12-27 11:30:59.035 10175 10175 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 11:30:59.038 10175 10175 I AndroidRuntime: Using default boot image
-12-27 11:30:59.038 10175 10175 I AndroidRuntime: Leaving lock profiling enabled
-12-27 11:30:59.139 10175 10175 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 11:31:00.163 10175 10175 D AndroidRuntime: Shutting down VM
+12-27 11:55:44.604   479   524 I ActivityManager: Start proc 9620:org.iosclone.keyboard.debug/u0a174 for service {org.iosclone.keyboard.debug/org.iosclone.keyboard.service.IOSInputMethodService}
+12-27 11:55:44.710  9620  9620 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~JnR-Ih1ezGy3cnzj9DJTHA==/org.iosclone.keyboard.debug-9aCVDGtVq_Qw2lgncmv68Q==/lib/x86_64:/data/app/~~JnR-Ih1ezGy3cnzj9DJTHA==/org.iosclone.keyboard.debug-9aCVDGtVq_Qw2lgncmv68Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
+12-27 11:55:44.753  9620  9620 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~JnR-Ih1ezGy3cnzj9DJTHA==/org.iosclone.keyboard.debug-9aCVDGtVq_Qw2lgncmv68Q==/lib/x86_64:/data/app/~~JnR-Ih1ezGy3cnzj9DJTHA==/org.iosclone.keyboard.debug-9aCVDGtVq_Qw2lgncmv68Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
+12-27 11:55:44.754  9620  9620 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~JnR-Ih1ezGy3cnzj9DJTHA==/org.iosclone.keyboard.debug-9aCVDGtVq_Qw2lgncmv68Q==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~JnR-Ih1ezGy3cnzj9DJTHA==/org.iosclone.keyboard.debug-9aCVDGtVq_Qw2lgncmv68Q==/lib/x86_64:/data/app/~~JnR-Ih1ezGy3cnzj9DJTHA==/org.iosclone.keyboard.debug-9aCVDGtVq_Qw2lgncmv68Q==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.iosclone.keyboard.debug
+12-27 11:55:44.793  9620  9620 V GraphicsEnvironment: ANGLE Developer option for 'org.iosclone.keyboard.debug' set to: 'default'
+12-27 11:55:44.793  9620  9620 V GraphicsEnvironment: ANGLE GameManagerService for org.iosclone.keyboard.debug: false
+12-27 11:55:45.177   479   864 E JobScheduler.JobStatus: App org.iosclone.keyboard.debug became active but still in NEVER bucket
+12-27 11:55:45.321   479  1045 W ActivityTaskManager: Current config: {1.3 310mcc260mnc [en_US] ldltr sw411dp w411dp h683dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 1920) mAppBounds=Rect(0, 0 - 1080, 1857) mMaxBounds=Rect(0, 0 - 1080, 1920) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.175 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
+12-27 11:55:45.321   479  1045 W ActivityTaskManager: Current config: {1.3 310mcc260mnc [en_US] ldltr sw411dp w411dp h683dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 1920) mAppBounds=Rect(0, 0 - 1080, 1857) mMaxBounds=Rect(0, 0 - 1080, 1920) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.175 fontWeightAdjustment=0} unchanged for IME proc org.iosclone.keyboard.debug
+12-27 11:55:49.803  9714  9714 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:55:49.806  9714  9714 I AndroidRuntime: Using default boot image
+12-27 11:55:49.806  9714  9714 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:55:49.884  9714  9714 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:55:50.920  9714  9714 D AndroidRuntime: Shutting down VM
+12-27 11:55:51.133  9620  9730 D ProfileInstaller: Skipping profile installation for org.iosclone.keyboard.debug
+12-27 11:55:56.838  9738  9738 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:55:56.841  9738  9738 I AndroidRuntime: Using default boot image
+12-27 11:55:56.841  9738  9738 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:55:56.918  9738  9738 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:55:57.945  9738  9738 D AndroidRuntime: Shutting down VM
+12-27 11:55:59.772   479   864 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@c8ad0f7, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-27 11:56:09.959  9787  9787 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:56:09.961  9787  9787 I AndroidRuntime: Using default boot image
+12-27 11:56:09.961  9787  9787 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:56:10.035  9787  9787 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:56:11.053  9787  9787 D AndroidRuntime: Shutting down VM
+12-27 11:56:19.993  9834  9834 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:56:19.996  9834  9834 I AndroidRuntime: Using default boot image
+12-27 11:56:19.996  9834  9834 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:56:20.071  9834  9834 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:56:21.091  9834  9834 D AndroidRuntime: Shutting down VM
+12-27 11:56:27.025  9858  9858 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:56:27.028  9858  9858 I AndroidRuntime: Using default boot image
+12-27 11:56:27.028  9858  9858 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:56:27.101  9858  9858 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:56:28.126  9858  9858 D AndroidRuntime: Shutting down VM
+12-27 11:56:29.909   479   864 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@c8ad0f7, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-27 11:56:30.158   479   864 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@c8ad0f7, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-27 11:56:40.108  9903  9903 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:56:40.110  9903  9903 I AndroidRuntime: Using default boot image
+12-27 11:56:40.110  9903  9903 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:56:40.183  9903  9903 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:56:41.197  9903  9903 D AndroidRuntime: Shutting down VM
+12-27 11:56:50.130  9935  9935 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:56:50.132  9935  9935 I AndroidRuntime: Using default boot image
+12-27 11:56:50.132  9935  9935 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:56:50.206  9935  9935 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:56:51.226  9935  9935 D AndroidRuntime: Shutting down VM
+12-27 11:56:57.152  9958  9958 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:56:57.155  9958  9958 I AndroidRuntime: Using default boot image
+12-27 11:56:57.155  9958  9958 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:56:57.227  9958  9958 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:56:58.273  9958  9958 D AndroidRuntime: Shutting down VM
+12-27 11:56:59.946   479   959 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@c8ad0f7, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-27 11:57:00.339   479  1803 D AutofillInlineSuggestionsRequestSession: onInlineSuggestionsRequest() received: InlineSuggestionsRequest { maxSuggestionCount = 2147483647, inlinePresentationSpecs = [InlinePresentationSpec { minSize = 84x94, maxSize = 756x94, style = Bundle[mParcelledData.dataSize=2204] }], hostPackageName = org.iosclone.keyboard.debug, supportedLocales = [en_US], extras = Bundle[EMPTY_PARCEL], hostInputToken = android.os.BinderProxy@c8ad0f7, hostDisplayId = 0, inlineTooltipPresentationSpec = null }
+12-27 11:57:10.260 10006 10006 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 11:57:10.262 10006 10006 I AndroidRuntime: Using default boot image
+12-27 11:57:10.262 10006 10006 I AndroidRuntime: Leaving lock profiling enabled
+12-27 11:57:10.335 10006 10006 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 11:57:11.349 10006 10006 D AndroidRuntime: Shutting down VM
