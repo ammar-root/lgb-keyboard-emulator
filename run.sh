@@ -112,17 +112,21 @@ shot "0-first-launch.png"
 # 1) the Gboard preset, no saved rows and no custom page
 seed ARABIC GBOARD ""
 open_field
+open_field   # the first Arabic switch after the app's own first run can land on English
 shot "1-preset-gboard.png"
+adb shell cat $PREFS > "$OUT/prefs-1.xml" 2>&1
 
 # 2) the same letters saved by the Layout Editor
 seed ARABIC GBOARD '    <string name="layout_rows_ARABIC">ضصثقفغعهخحجد|شسيبلاتنمكط|ذئءؤرىةوزظ</string>'
 open_field
 shot "2-saved-rows.png"
+adb shell cat $PREFS > "$OUT/prefs-2.xml" 2>&1
 
 # 3) a Custom Layouts letters page (newline separated rows)
 seed ARABIC GBOARD '    <string name="custom_page_letters_ARABIC">ظ ط ذ د ز ر و ة ء ى&#10;ش س ي ب ل ا ت ن م ك&#10;ض ص ث ق ف غ ع ه خ ح</string>'
 open_field
 shot "3-custom-letters.png"
+adb shell cat $PREFS > "$OUT/prefs-3.xml" 2>&1
 
 # 4) the iOS preset, for comparison with the rows he knows
 seed ARABIC IOS ""
