@@ -1,0 +1,2 @@
+    Bad process com.liquidgboard.kb uid 10167: crashed at time 49382
+        pid: 5330, tid: 5330, name: liquidgboard.kb  >>> com.liquidgboard.kb <<<

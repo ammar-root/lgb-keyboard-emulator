@@ -1,0 +1,43 @@
+--------- beginning of crash
+12-27 14:24:06.483  5237  5237 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5237 (liquidgboard.kb), pid 5237 (liquidgboard.kb)
+12-27 14:24:06.580  5300  5300 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 14:24:06.580  5300  5300 F DEBUG   : Build fingerprint: 'google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys'
+12-27 14:24:06.580  5300  5300 F DEBUG   : Revision: '0'
+12-27 14:24:06.580  5300  5300 F DEBUG   : ABI: 'x86_64'
+12-27 14:24:06.580  5300  5300 F DEBUG   : Timestamp: 2026-12-27 14:24:06+0000
+12-27 14:24:06.580  5300  5300 F DEBUG   : pid: 5237, tid: 5237, name: liquidgboard.kb  >>> com.liquidgboard.kb <<<
+12-27 14:24:06.580  5300  5300 F DEBUG   : uid: 10167
+12-27 14:24:06.580  5300  5300 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-27 14:24:06.580  5300  5300 F DEBUG   :     rax 0000000000000000  rbx 0000710da51b27f0  rcx 0000710da1bb6c77  rdx 0000000000000004
+12-27 14:24:06.581  5300  5300 F DEBUG   :     r8  0000000000000001  r9  0000000000000001  r10 00007ffffd7e20a8  r11 0000000000000206
+12-27 14:24:06.581  5300  5300 F DEBUG   :     r12 000000007ee1b900  r13 00000000007106b2  r14 0000000000000002  r15 0000000000000008
+12-27 14:24:06.581  5300  5300 F DEBUG   :     rdi 0000000000001475  rsi 0000000000001475
+12-27 14:24:06.581  5300  5300 F DEBUG   :     rbp 00007ffffd7914b0  rsp 00007ffffd791258  rip 0000710da1bb6c77
+12-27 14:24:06.584  5300  5300 F DEBUG   : backtrace:
+12-27 14:24:06.584  5300  5300 F DEBUG   :       #00 pc 00000000000b1c77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-27 14:24:06.584  5300  5300 F DEBUG   :       #01 pc 00000000001473a2  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeSimdScalarTwoRegMisc()+642) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:06.584  5300  5300 F DEBUG   :       #02 pc 000000000013f066  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeDataProcessingSimdAndFp()+2374) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:06.584  5300  5300 F DEBUG   :       #03 pc 000000000013b2ca  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::Decode(unsigned int)+1114) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:06.584  5300  5300 F DEBUG   :       #04 pc 000000000013ae26  /system/lib64/libndk_translation.so (ndk_translation::InterpretInsn(ndk_translation::ProcessState*)+118) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:06.584  5300  5300 F DEBUG   :       #05 pc 0000000000170d3e  /system/lib64/libndk_translation.so (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:07.647  5330  5330 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5330 (liquidgboard.kb), pid 5330 (liquidgboard.kb)
+12-27 14:24:07.711  5373  5373 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 14:24:07.711  5373  5373 F DEBUG   : Build fingerprint: 'google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys'
+12-27 14:24:07.711  5373  5373 F DEBUG   : Revision: '0'
+12-27 14:24:07.711  5373  5373 F DEBUG   : ABI: 'x86_64'
+12-27 14:24:07.711  5373  5373 F DEBUG   : Timestamp: 2026-12-27 14:24:07+0000
+12-27 14:24:07.711  5373  5373 F DEBUG   : pid: 5330, tid: 5330, name: liquidgboard.kb  >>> com.liquidgboard.kb <<<
+12-27 14:24:07.711  5373  5373 F DEBUG   : uid: 10167
+12-27 14:24:07.711  5373  5373 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-27 14:24:07.711  5373  5373 F DEBUG   :     rax 0000000000000000  rbx 0000710da51b27f0  rcx 0000710da1bb6c77  rdx 0000000000000004
+12-27 14:24:07.711  5373  5373 F DEBUG   :     r8  0000000000000001  r9  0000000000000001  r10 00007ffffd7e20a8  r11 0000000000000206
+12-27 14:24:07.711  5373  5373 F DEBUG   :     r12 000000007ee1b900  r13 00000000007106b2  r14 0000000000000002  r15 0000000000000008
+12-27 14:24:07.711  5373  5373 F DEBUG   :     rdi 00000000000014d2  rsi 00000000000014d2
+12-27 14:24:07.711  5373  5373 F DEBUG   :     rbp 00007ffffd7914b0  rsp 00007ffffd791258  rip 0000710da1bb6c77
+12-27 14:24:07.713  5373  5373 F DEBUG   : backtrace:
+12-27 14:24:07.713  5373  5373 F DEBUG   :       #00 pc 00000000000b1c77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-27 14:24:07.713  5373  5373 F DEBUG   :       #01 pc 00000000001473a2  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeSimdScalarTwoRegMisc()+642) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:07.713  5373  5373 F DEBUG   :       #02 pc 000000000013f066  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::DecodeDataProcessingSimdAndFp()+2374) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:07.713  5373  5373 F DEBUG   :       #03 pc 000000000013b2ca  /system/lib64/libndk_translation.so (ndk_translation::Decoder<ndk_translation::SemanticsPlayer<ndk_translation::(anonymous namespace)::Interpreter> >::Decode(unsigned int)+1114) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:07.713  5373  5373 F DEBUG   :       #04 pc 000000000013ae26  /system/lib64/libndk_translation.so (ndk_translation::InterpretInsn(ndk_translation::ProcessState*)+118) (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)
+12-27 14:24:07.713  5373  5373 F DEBUG   :       #05 pc 0000000000170d3e  /system/lib64/libndk_translation.so (BuildId: 8d5bb5ddeee9364830ea3d7d46ef98b9)

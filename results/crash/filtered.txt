@@ -1,97 +1,51 @@
-12-27 14:19:02.915   483   824 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.liquidgboard.kb/com.google.android.libraries.inputmethod.launcher.LauncherActivity} from uid 2000
-12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:03.201  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:03.281  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:03.281  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:04.510  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:04.510  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.IoBridge.open(IoBridge.java:574)
-12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.Linux.open(Native Method)
-12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
-12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:05.368  1783  1783 W SnapshotHandler: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:05.619  1791  2133 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:05.619  1791  2133 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:08.868  1282  3224 W libc    : Access denied finding property "ro.hardware.chipname"
-12-27 14:19:10.181  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:10.181  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:269)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:272)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:10.183  1600  1600 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:10.184  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:194)
-12-27 14:19:10.184  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:261)
-12-27 14:19:10.184  1600  1600 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:563)
-12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:447)
-12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:943)
-12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.IoBridge.write(IoBridge.java:646)
-12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:81)
-12-27 14:19:10.185  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
-12-27 14:19:10.186  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
-12-27 14:19:10.186  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
-12-27 14:19:10.188  1600  1600 D StrictMode: 	at libcore.io.BlockGuardOs.remove(BlockGuardOs.java:365)
-12-27 14:19:10.188  1600  1600 D StrictMode: 	at libcore.io.ForwardingOs.remove(ForwardingOs.java:673)
-12-27 14:19:10.273  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:10.273  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:11.634  2716  3252 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:11.649  2716  3252 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:13.173   483  1356 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.liquidgboard.kb} from uid 2000
-12-27 14:19:13.666  1282  3634 W libc    : Access denied finding property "ro.hardware.chipname"
-12-27 14:19:14.309  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:14.310  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:14.405   483   691 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
-12-27 14:19:14.405   483   691 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
-12-27 14:19:14.405   483   691 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:83)
-12-27 14:19:15.310  2716  2796 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:15.310  2716  2796 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:15.705  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:15.705  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:17.673  2716  2796 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:17.673  2716  2796 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:18.563  2716  2796 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:18.564  2716  2796 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
-12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
-12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
-12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:18.848  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
-12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
-12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
-12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:18.927  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
-12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.Linux.open(Native Method)
-12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
-12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:19.172  1049  1304 I SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
-12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
-12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
-12-27 14:19:19.775   483  1587 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:574)
-12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.Linux.open(Native Method)
-12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
-12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
-12-27 14:19:19.942   483  1055 E RecoverySnapshotStorage: 	at libcore.io.IoBridge.open(IoBridge.java:560)
-12-27 14:19:20.060  2716  4497 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:20.060  2716  4497 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:20.225  2981  3043 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
-12-27 14:19:20.225  2981  3043 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
-12-27 14:19:20.603  2716  3482 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:20.603  2716  3482 W libc    : Access denied finding property "service.adb.tls.port"
-12-27 14:19:21.327  2716  2822 W libc    : Access denied finding property "persist.adb.tls_server.enable"
-12-27 14:19:21.327  2716  2822 W libc    : Access denied finding property "service.adb.tls.port"
+12-27 14:24:03.857   421   559 V installd: DexInv: --- END '/data/app/~~IUdur_sv_D3ZmrogNk-WXg==/com.liquidgboard.kb-lZUYSpghdN26Xzl9I_7nNA==/base.apk' (success) ---
+12-27 14:24:04.025   724  5154 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-27 14:24:04.025   724  5154 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+12-27 14:24:04.025   724  5154 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 14:24:04.025   724  5154 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-27 14:24:04.025   724  5154 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 14:24:04.025   724  5154 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-27 14:24:04.183  1897  1897 I MediaProvider: Invalidating LocalCallingIdentity cache for package com.liquidgboard.kb. Reason: package android.intent.action.PACKAGE_ADDED
+12-27 14:24:04.184  1626  1626 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 (has extras) }
+12-27 14:24:04.188   683   683 D AvrcpMediaPlayerList: Name of package changed: com.liquidgboard.kb
+12-27 14:24:04.575  3169  3201 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-27 14:24:04.575  3169  3201 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+12-27 14:24:04.575  3169  3201 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 14:24:04.575  3169  3201 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-27 14:24:04.575  3169  3201 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 14:24:04.575  3169  3201 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-27 14:24:05.257   492  2117 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.liquidgboard.kb/com.google.android.libraries.inputmethod.launcher.LauncherActivity} from uid 2000
+12-27 14:24:05.452   492   532 I ActivityManager: Start proc 5237:com.liquidgboard.kb/u0a167 for pre-top-activity {com.liquidgboard.kb/com.google.android.libraries.inputmethod.launcher.LauncherActivity}
+12-27 14:24:05.542  5237  5237 W liquidgboard.k: Unexpected CPU variant for X86 using defaults: x86_64
+12-27 14:24:05.815  5237  5237 I liquidgboard.k: The ClassLoaderContext is a special shared library.
+12-27 14:24:05.883  5237  5237 W liquidgboard.k: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (greylist-max-o, reflection, denied)
+12-27 14:24:05.883  5237  5237 W liquidgboard.k: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+12-27 14:24:05.883  5237  5237 W liquidgboard.k: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+12-27 14:24:06.483  5237  5237 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5237 (liquidgboard.kb), pid 5237 (liquidgboard.kb)
+12-27 14:24:06.580  5300  5300 F DEBUG   : pid: 5237, tid: 5237, name: liquidgboard.kb  >>> com.liquidgboard.kb <<<
+12-27 14:24:06.584  5300  5300 F DEBUG   :       #00 pc 00000000000b1c77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-27 14:24:06.815  1364  5275 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-27 14:24:06.833  1364  5275 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://owWBcX_62q2aBJlanR4Z27Sc2zMn0xzntEA-fmT5GS0LgfjaGBfy0X-k08BfxLowMcQz9oYor3F5YeUWyYRkDw==@com.liquidgboard.kb/ was not found. Marking affiliation data as stale...
+12-27 14:24:06.886  1148  5306 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-27 14:24:06.886  1148  5306 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-27 14:24:07.129   492  1733 I ActivityManager: Process com.liquidgboard.kb (pid 5237) has died: fg  TOP 
+12-27 14:24:07.160   492   532 I ActivityManager: Start proc 5330:com.liquidgboard.kb/u0a167 for top-activity {com.liquidgboard.kb/com.google.android.libraries.inputmethod.launcher.LauncherActivity}
+12-27 14:24:07.203  5330  5330 W liquidgboard.k: Unexpected CPU variant for X86 using defaults: x86_64
+12-27 14:24:07.304  5330  5330 I liquidgboard.k: The ClassLoaderContext is a special shared library.
+12-27 14:24:07.354  5330  5330 W liquidgboard.k: Accessing hidden field Ljava/util/Collections$SynchronizedCollection;->mutex:Ljava/lang/Object; (greylist-max-o, reflection, denied)
+12-27 14:24:07.354  5330  5330 W liquidgboard.k: Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+12-27 14:24:07.354  5330  5330 W liquidgboard.k: Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (greylist-max-o, reflection, denied)
+12-27 14:24:07.647  5330  5330 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5330 (liquidgboard.kb), pid 5330 (liquidgboard.kb)
+12-27 14:24:07.711  5373  5373 F DEBUG   : pid: 5330, tid: 5330, name: liquidgboard.kb  >>> com.liquidgboard.kb <<<
+12-27 14:24:07.713  5373  5373 F DEBUG   :       #00 pc 00000000000b1c77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-27 14:24:07.853   492  1729 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-27 14:24:07.853   492   531 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-27 14:24:07.853   492   531 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-27 14:24:07.854   492   531 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-27 14:24:07.854   492   531 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-27 14:24:07.854   492   531 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.liquidgboard.kb flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-27 14:24:08.015   492  5401 W ActivityManager: Process com.liquidgboard.kb has crashed too many times: killing!
+12-27 14:24:08.016   492  5401 W WindowManager:   Force finishing activity com.liquidgboard.kb/com.google.android.libraries.inputmethod.launcher.LauncherActivity
+12-27 14:24:08.019   492  5401 I ActivityManager: Killing 5330:com.liquidgboard.kb/u0a167 (adj 0): crash
+12-27 14:24:10.400   414   414 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-27 14:24:15.459   492  2137 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.liquidgboard.kb} from uid 2000

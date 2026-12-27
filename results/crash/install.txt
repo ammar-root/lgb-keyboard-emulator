@@ -1,3 +1,7 @@
-app.apk: 1 file pushed, 0 skipped. 124.2 MB/s (50484339 bytes in 0.388s)
+app.apk: 1 file pushed, 0 skipped. 56.0 MB/s (50484339 bytes in 0.860s)
 Performing Push Install
-Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+Success
+package:com.liquidgboard.kb
+    primaryCpuAbi=arm64-v8a
+    versionCode=205998247 minSdk=23 targetSdk=34
+    versionName=13.7.12.582282722-release-arm64-v8a
