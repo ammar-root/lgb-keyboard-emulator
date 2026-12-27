@@ -1,40 +1,40 @@
-12-27 11:21:53.832  1790  2010 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:21:53.980  1790  2010 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:21:54.777  1059  6011 E bwfc    : Phenotype API error. Event # edax@344761c3, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:21:55.470  1059  6233 I PTCommittedOperation: Receive new configuration for com.google.android.client_error_logging
-12-27 11:21:55.535  1307  6221 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.client_error_logging [CONTEXT service_id=340 ]
-12-27 11:21:57.948  1790  1790 E A       : onError
-12-27 11:21:57.948  1790  1790 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
-12-27 11:21:57.948  1790  1790 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
-12-27 11:21:57.948  1790  1790 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
-12-27 11:21:57.953  1790  2152 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
-12-27 11:22:02.461  6282  6455 E bwfc    : Phenotype API error. Event # edax@5f9e907e, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:04.790  6282  6329 E bwfc    : Phenotype API error. Event # edax@90faa7f7, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:04.913   488  1713 E RecoverySnapshotStorage: Error reading snapshot for 10120 from disk
-12-27 11:22:04.919   150   159 E keystore2: keystore2::error: In import_key.
-12-27 11:22:04.919   150   159 E keystore2:     3: Error::Rc(ResponseCode(4))
-12-27 11:22:05.167   284  2991 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
-12-27 11:22:09.793  6282  6455 E bwfc    : Phenotype API error. Event # edax@3acba6c2, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:09.800  6282  6455 E bwfc    : Phenotype API error. Event # edax@1574b34b, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:09.841  6282  6455 E bwfc    : Phenotype API error. Event # edax@487a8da0, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:09.843  6282  6455 E bwfc    : Phenotype API error. Event # edax@ebbd33a9, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:09.845  6282  6455 E bwfc    : Phenotype API error. Event # edax@52dfecd5, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:09.853  6282  6455 E bwfc    : Phenotype API error. Event # edax@f1ce86e9, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:10.650  1790  2019 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:22:10.905  1790  2019 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:22:11.063  1790  2010 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:22:11.726  6282  6329 E bwfc    : Phenotype API error. Event # edax@e111e926, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:12.055  6858  6874 W NativeCrashHandlerImpl: java.lang.UnsatisfiedLinkError: dlopen failed: library "libnative_crash_handler_jni.so" not found
-12-27 11:22:12.231  6282  6329 E bwfc    : Phenotype API error. Event # edax@8c34a2b4, EventCode: 5 [CONTEXT service_id=51 ]
-12-27 11:22:14.261  1790  2020 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:22:14.578  1790  2010 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:22:24.187   116   116 E prng_seeder:     Try again (os error 11))
-12-27 11:22:24.371     0     0 W         : Try again (os error 11))
-12-27 11:22:24.260  1790  2020 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:22:37.548  1790  2020 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
-12-27 11:22:42.530  1473  1473 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.aurora.store fieldId=-1 fieldName=null extras=null}, false)
-12-27 11:22:46.625   488  1726 D CoreBackPreview: Window{5ea4610 u0 com.aurora.store/com.aurora.store.ComposeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@10bd1c8, mPriority=0}
-12-27 11:22:58.366  1790  1790 E A       : onError
-12-27 11:22:58.366  1790  1790 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
-12-27 11:22:58.366  1790  1790 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
-12-27 11:22:58.366  1790  1790 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-27 11:33:02.952  1059  5879 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.client_error_logging
+12-27 11:33:07.375  6327  6346 W NativeCrashHandlerImpl: java.lang.UnsatisfiedLinkError: dlopen failed: library "libnative_crash_handler_jni.so" not found
+12-27 11:33:08.374  1059  5436 E bwfc    : Phenotype API error. Event # edax@628520b7, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:08.841  1059  5985 E bwfc    : Phenotype API error. Event # edax@faa6f206, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:08.842  1059  5436 E bwfc    : Phenotype API error. Event # edax@71f05daa, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:14.246   283  2302 W resolv  : SSL_connect ssl error =5, mark 0xf0065: Connection refused
+12-27 11:33:18.079   484   509 E RecoverySnapshotStorage: Error reading snapshot for 10120 from disk
+12-27 11:33:18.090   149   158 E keystore2: keystore2::error: In import_key.
+12-27 11:33:18.090   149   158 E keystore2:     3: Error::Rc(ResponseCode(4))
+12-27 11:33:18.176  6495  6562 E bwfc    : Phenotype API error. Event # edax@d8c4a890, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:18.366  1815  1815 E A       : onError
+12-27 11:33:18.366  1815  1815 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-27 11:33:18.366  1815  1815 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-27 11:33:18.366  1815  1815 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-27 11:33:18.436  6495  6562 E bwfc    : Phenotype API error. Event # edax@938729e8, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:18.703  6495  6562 E bwfc    : Phenotype API error. Event # edax@49df1324, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:19.715  6615  6826 I ActiveUnlock: Setting system trigger values from: active_unlock_on_face_errors=[-1] [CONTEXT service_id=327 ]
+12-27 11:33:19.716  1698  4691 I AiAiEcho: Settings cha with uri: content://settings/secure/active_unlock_on_face_errors
+12-27 11:33:19.719  1698  3196 I AiAiEcho: Settings cha with uri: content://settings/secure/active_unlock_on_face_errors
+12-27 11:33:25.727  6495  7066 I PTCommittedOperation: Receive new configuration for com.google.android.client_error_logging
+12-27 11:33:26.535  6615  7096 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.client_error_logging [CONTEXT service_id=340 ]
+12-27 11:33:30.121  6495  6562 E bwfc    : Phenotype API error. Event # edax@645681e9, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:31.999   484   484 E PermissionControllerManager: Error updating user_sensitive flags for uid 10171
+12-27 11:33:35.121  6495  6562 E bwfc    : Phenotype API error. Event # edax@c2865799, EventCode: 5 [CONTEXT service_id=51 ]
+12-27 11:33:36.550  2127  7272 W DownloadManager: [4] Stop requested with status HTTP_DATA_ERROR: Local halt requested; job probably timed out
+12-27 11:33:48.507  6495  6570 E bwfc    : Phenotype API error. Event # edax@63783aa3, EventCode: 4 [CONTEXT service_id=51 ]
+12-27 11:33:50.825  6495  6564 E bwfc    : Phenotype API error. Event # edax@136d9225, EventCode: 4 [CONTEXT service_id=51 ]
+12-27 11:33:52.979   484   512 I ActivityManager: Killing 1017:com.google.android.apps.nexuslauncher/u0a152 (adj 100): user request after error
+12-27 11:33:53.373  1535  1535 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.aurora.store fieldId=-1 fieldName=null extras=null}, false)
+12-27 11:33:53.966  7644  7665 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 11:33:54.407  7644  7681 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-27 11:34:07.621   116   116 E prng_seeder:     Try again (os error 11))
+12-27 11:34:07.835     0     0 W         : Try again (os error 11))
+12-27 11:34:17.899  1698  4691 I AiAiEcho: Settings cha with uri: content://settings/secure/active_unlock_on_face_errors
+12-27 11:34:17.904  6615  7801 I ActiveUnlock: Setting system trigger values from: active_unlock_on_face_errors=[-1] [CONTEXT service_id=327 ]
+12-27 11:34:17.914  1698  4691 I AiAiEcho: Settings cha with uri: content://settings/secure/active_unlock_on_face_errors
+12-27 11:34:18.423  1815  1815 E A       : onError
+12-27 11:34:18.423  1815  1815 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-27 11:34:18.423  1815  1815 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-27 11:34:18.423  1815  1815 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
