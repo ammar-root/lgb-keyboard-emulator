@@ -112,7 +112,8 @@ shot "0-first-launch.png"
 # 1) the Gboard preset, no saved rows and no custom page
 seed ARABIC GBOARD ""
 open_field
-open_field   # the first Arabic switch after the app's own first run can land on English
+seed ARABIC GBOARD ""
+open_field
 shot "1-preset-gboard.png"
 adb shell cat $PREFS > "$OUT/prefs-1.xml" 2>&1
 
